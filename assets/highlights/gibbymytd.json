@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.youtube.com/shorts/_U00tgE95Xw",
+      "player": "Jonathan Taylor",
+      "meta": "RB \u00b7 IND",
+      "date": "2026-11-29",
+      "author": "Colts",
+      "text": "TAYLOR TOUCHDOWN #colts #nfl #football #touchdown \ud83d\udcfaFOX",
+      "verified": true,
+      "faves": 12,
+      "secs": 13,
+      "game_id": "401873088",
+      "game_time": "Q1 11:59",
+      "play_key": "401873088:401873088183",
+      "played_at": "2026-11-29T18:08:54Z",
+      "poster": "https://i.ytimg.com/vi/_U00tgE95Xw/hqdefault.jpg",
+      "published": "2026-11-29T18:16:25Z",
+      "youtube": "_U00tgE95Xw",
+      "author_name": "Indianapolis Colts",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/NFL/status/2126056382353056182",
       "player": "Jahmyr Gibbs",
       "meta": "RB \u00b7 DET",
