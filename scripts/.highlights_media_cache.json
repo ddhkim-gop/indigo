@@ -4683,6 +4683,16 @@
   "published": "2026-11-29T19:10:37Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/ece3e88e-891c-4b18-84cd-a310a8fb4c75/ece3e88e-891c-4b18-84cd-a310a8fb4c75.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50635784/geno-smith-goes-deep-adonai-mitchell-jets-td": {
+  "espn_game": "401873089",
+  "game_id": "401873089",
+  "game_time": "Q2 6:18",
+  "play_key": "401873089:4018730891678",
+  "played_at": "2026-11-29T19:16:51Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/e52a32a5b2a846e99c5aaa83d587cece924/e52a32a5b2a846e99c5aaa83d587cece924.jpg",
+  "published": "2026-11-29T19:26:37Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/e52a32a5-b2a8-46e9-9c5a-aa83d587cece/e52a32a5-b2a8-46e9-9c5a-aa83d587cece.mp4"
+ },
  "https://www.espn.com/video/clip/_/id/50635812/jonathan-taylor-breaks-several-tackles-2nd-td-game": {
   "espn_game": "401873088",
   "game_id": "401873088",
@@ -12289,6 +12299,15 @@
   "published": "2026-11-23T00:45:21Z",
   "video": "https://video.twimg.com/amplify_video/2088683839442788352/vid/avc1/1080x1080/TVU0iXBt1PcfWNvo.mp4"
  },
+ "https://x.com/Jaguars/status/2127140729872932999": {
+  "game_id": "401873090",
+  "game_time": "Q4 7:28",
+  "play_key": "401873090:4018730903740",
+  "played_at": "2026-11-29T20:40:15Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2088683839442788352/img/XISorwuu9TI2iLQz.jpg",
+  "published": "2026-11-29T20:40:45Z",
+  "video": "https://video.twimg.com/amplify_video/2088683839442788352/vid/avc1/1080x1080/TVU0iXBt1PcfWNvo.mp4"
+ },
  "https://x.com/JamesCookMuse/status/2095517719374307408": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/1843002707139051520/img/WK7_x035YPNSDl7d.jpg?name=orig",
   "video": "https://video.twimg.com/amplify_video/1843002707139051520/vid/avc1/1920x1080/FriD7pvsCoKiiAh7.mp4?tag=16"
@@ -17492,6 +17511,56 @@
   "published": "2026-11-29T21:20:36Z",
   "video": "https://video.twimg.com/amplify_video/2127150696462241792/vid/avc1/1920x1080/RYRTMu9P2k7eNc2y.mp4"
  },
+ "https://x.com/NFL/status/2127153399145939361": {
+  "game_id": "401873093",
+  "game_time": "Q1 5:22",
+  "play_key": "401873093:401873093648",
+  "played_at": "2026-11-29T21:29:41Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2127153194937835520/img/e4z9grFWZGockWrb.jpg",
+  "published": "2026-11-29T21:31:05Z",
+  "video": "https://video.twimg.com/amplify_video/2127153194937835520/vid/avc1/1920x1080/69EDsuj5UpF8tRJD.mp4"
+ },
+ "https://x.com/NFL/status/2127153876956799460": {
+  "game_id": "401873093",
+  "game_time": "Q1 3:23",
+  "play_key": "401873093:401873093717",
+  "played_at": "2026-11-29T21:31:44Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2127153735994634240/img/pZbyCCNfYwdSZhSk.jpg",
+  "published": "2026-11-29T21:32:59Z",
+  "video": "https://video.twimg.com/amplify_video/2127153735994634240/vid/avc1/1920x1080/rEMKCvTzSwFlVATB.mp4"
+ },
+ "https://x.com/NFL/status/2127157950867439855": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2127157737830400000/img/ycWRiIfkjkgfxqZg.jpg",
+  "published": "2026-11-29T21:49:10Z",
+  "video": "https://video.twimg.com/amplify_video/2127157737830400000/vid/avc1/1920x1080/MXNxGaOCx-3X00Fe.mp4"
+ },
+ "https://x.com/NFL/status/2127159746000208309": {
+  "game_id": "401873093",
+  "game_time": "Q2 12:30",
+  "play_key": "401873093:4018730931258",
+  "played_at": "2026-11-29T21:54:53Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2127159551405572096/img/mArlT-hD4-eg203n.jpg",
+  "published": "2026-11-29T21:56:18Z",
+  "video": "https://video.twimg.com/amplify_video/2127159551405572096/vid/avc1/1920x1080/f2hDqfGjW0RvGDAa.mp4"
+ },
+ "https://x.com/NFL/status/2127161901427929192": {
+  "game_id": "401873091",
+  "game_time": "Q2 13:11",
+  "play_key": "401873091:401873091955",
+  "played_at": "2026-11-29T22:03:55Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2127161787087032320/img/vwWZScChEJBAayke.jpg",
+  "published": "2026-11-29T22:04:52Z",
+  "video": "https://video.twimg.com/amplify_video/2127161787087032320/vid/avc1/1920x1080/psllTUBEM5ZEB3Qy.mp4"
+ },
+ "https://x.com/NFL/status/2127164218000728405": {
+  "game_id": "401873092",
+  "game_time": "Q2 7:04",
+  "play_key": "401873092:4018730921250",
+  "played_at": "2026-11-29T22:12:47Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2127164082868674560/img/fbhk4YkzGVjoqFr8.jpg",
+  "published": "2026-11-29T22:14:05Z",
+  "video": "https://video.twimg.com/amplify_video/2127164082868674560/vid/avc1/1920x1080/tznZhNfBU4qibS7B.mp4"
+ },
  "https://x.com/NFLBrasil/status/2093514185812431184": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2093514163834269696/img/j7GWyppCmf8GOls3.jpg?name=orig",
   "video": "https://video.twimg.com/amplify_video/2093514163834269696/vid/avc1/1280x720/y5dLJwg1_3YNaVlG.mp4?tag=16"
@@ -19311,6 +19380,15 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2119562573951451137/img/qQSngsL9BkIvX6cM.jpg",
   "published": "2026-11-08T22:49:54Z",
   "video": "https://video.twimg.com/amplify_video/2119562573951451137/vid/avc1/1920x1080/JfAwgbEo6507umD7.mp4"
+ },
+ "https://x.com/Seahawks/status/2127162186879668266": {
+  "game_id": "401873091",
+  "game_time": "Q2 13:11",
+  "play_key": "401873091:401873091955",
+  "played_at": "2026-11-29T22:03:55Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2127161916024078336/img/yN8Evh3hq_qbrnwv.jpg",
+  "published": "2026-11-29T22:06:00Z",
+  "video": "https://video.twimg.com/amplify_video/2127161916024078336/vid/avc1/1920x1080/Yn15DH9UVT14l0d-.mp4"
  },
  "https://x.com/SleeperCarolina/status/2089450832764850182": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2089443433836355584/img/oNfTvSMGW-b9Qagj.jpg?name=orig",
