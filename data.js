@@ -3701,6 +3701,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 523
         },
         {
+          "player_id": "13394",
+          "espn_id": null,
+          "name": "Josh Cameron",
+          "position": "WR",
+          "team": "JAX",
+          "birth_date": "2003-03-18",
+          "college": "Baylor",
+          "height": "73",
+          "weight": "224",
+          "years_exp": 0,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 656
+        },
+        {
           "player_id": "3214",
           "espn_id": 3046439,
           "name": "Hunter Henry",
@@ -3804,21 +3819,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 177
-        },
-        {
-          "player_id": "8111",
-          "espn_id": null,
-          "name": "Cade Otton",
-          "position": "TE",
-          "team": "TB",
-          "birth_date": "1999-04-15",
-          "college": "Washington",
-          "height": "77",
-          "weight": "247",
-          "years_exp": 4,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 148
         },
         {
           "player_id": "8137",
@@ -4167,8 +4167,8 @@ window.__STATIC_DATA__ = {
           "height": "73",
           "weight": "226",
           "years_exp": 7,
-          "status": "Active",
-          "injury_status": "Out",
+          "status": "Inactive",
+          "injury_status": "IR",
           "search_rank": 17
         },
         {
@@ -8074,6 +8074,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 12,
+      "created": "Nov 28, 2026 • 12:23 PM PT",
+      "transaction_id": "1432501321855934464",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "PattyMahomiee"
+      ],
+      "added": [
+        {
+          "name": "Josh Cameron",
+          "position": "WR",
+          "team": "JAX"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Cade Otton",
+          "position": "TE",
+          "team": "TB"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 12,
