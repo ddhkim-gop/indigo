@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.youtube.com/shorts/2WpomrU8lvQ",
+      "player": "T.J. Hockenson & Kirk Cousins",
+      "meta": "QB \u00b7 MIN",
+      "date": "2026-11-29",
+      "author": "Vikings",
+      "text": "Kirk Cousins finds T.J. Hockenson for a TOUCHDOWN \ud83d\ude4c | \ud83d\udcfa: NFL on FOX",
+      "verified": true,
+      "faves": 115,
+      "secs": 20,
+      "game_id": "401873084",
+      "game_time": "Q1 4:47",
+      "play_key": "401873084:401873084628",
+      "played_at": "2026-11-29T18:23:01Z",
+      "poster": "https://i.ytimg.com/vi/2WpomrU8lvQ/hqdefault.jpg",
+      "published": "2026-11-29T18:42:09Z",
+      "youtube": "2WpomrU8lvQ",
+      "author_name": "Minnesota Vikings",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/ChicagoBears/status/2126045547739910512",
       "player": "Kyle Monangai",
       "meta": "RB \u00b7 CHI",
@@ -145,6 +166,23 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1122/98af5b4c-2ada-4f46-9a46-a7ad2cf9411d/98af5b4c-2ada-4f46-9a46-a7ad2cf9411d.jpg",
       "published": "2026-11-22T19:25:55Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1122/98af5b4c-2ada-4f46-9a46-a7ad2cf9411d/98af5b4c-2ada-4f46-9a46-a7ad2cf9411d.mp4"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/h_U4I8DL5qA",
+      "player": "Malik Nabers",
+      "meta": "WR \u00b7 NYG",
+      "date": "2026-11-29",
+      "author": "NYGiants",
+      "text": "OKAY MALIK NABERS \ud83e\udd2b  #shorts #nygiants #giants #nfl #gameday #highlights #maliknabers",
+      "verified": false,
+      "faves": 116,
+      "secs": 18,
+      "poster": "https://i.ytimg.com/vi/h_U4I8DL5qA/hqdefault.jpg",
+      "published": "2026-11-29T18:42:19Z",
+      "youtube": "h_U4I8DL5qA",
+      "author_name": "New York Giants",
+      "avatar": "",
+      "author_verified": true
     },
     {
       "url": "https://x.com/rannyxkmj/status/2097884866348216770",

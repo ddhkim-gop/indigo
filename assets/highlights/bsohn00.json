@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.youtube.com/shorts/-wjMfWCadqY",
+      "player": "Carnell Tate",
+      "meta": "WR \u00b7 TEN",
+      "date": "2026-11-29",
+      "author": "Titans",
+      "text": "Cam with a DIME to Carnell",
+      "verified": true,
+      "faves": 15,
+      "secs": 36,
+      "game_id": "401873090",
+      "game_time": "Q2 0:51",
+      "play_key": "401873090:4018730902237",
+      "played_at": "2026-11-29T19:27:43Z",
+      "poster": "https://i.ytimg.com/vi/-wjMfWCadqY/hqdefault.jpg",
+      "published": "2026-11-29T19:27:51Z",
+      "youtube": "-wjMfWCadqY",
+      "author_name": "Tennessee Titans",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50608653/chiefs-take-lead-emmett-johnson-td",
       "player": "Emmett Johnson",
       "meta": "RB \u00b7 KC",
