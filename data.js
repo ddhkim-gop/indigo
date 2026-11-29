@@ -3881,6 +3881,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 27
         },
         {
+          "player_id": "9482",
+          "espn_id": null,
+          "name": "Michael Mayer",
+          "position": "TE",
+          "team": "LV",
+          "birth_date": "2001-07-06",
+          "college": "Notre Dame",
+          "height": "76",
+          "weight": "256",
+          "years_exp": 3,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 418
+        },
+        {
           "player_id": "9486",
           "espn_id": null,
           "name": "Dontayvion Wicks",
@@ -3894,21 +3909,6 @@ window.__STATIC_DATA__ = {
           "status": "Inactive",
           "injury_status": "IR",
           "search_rank": 203
-        },
-        {
-          "player_id": "9501",
-          "espn_id": null,
-          "name": "DeMario Douglas",
-          "position": "WR",
-          "team": "NE",
-          "birth_date": "2000-12-08",
-          "college": "Liberty",
-          "height": "68",
-          "weight": "185",
-          "years_exp": 3,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 484
         },
         {
           "player_id": "9509",
@@ -4108,7 +4108,7 @@ window.__STATIC_DATA__ = {
           "weight": "240",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "search_rank": 412
         },
         {
@@ -5281,7 +5281,7 @@ window.__STATIC_DATA__ = {
           "weight": "220",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 36
         },
         {
@@ -6815,6 +6815,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 167
         },
         {
+          "player_id": "11647",
+          "espn_id": null,
+          "name": "Kimani Vidal",
+          "position": "RB",
+          "team": "LAC",
+          "birth_date": "2001-08-28",
+          "college": "Troy",
+          "height": "68",
+          "weight": "215",
+          "years_exp": 2,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 141
+        },
+        {
           "player_id": "12462",
           "espn_id": null,
           "name": "Damien Martinez",
@@ -6873,21 +6888,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 12
-        },
-        {
-          "player_id": "13268",
-          "espn_id": null,
-          "name": "Elijah Sarratt",
-          "position": "WR",
-          "team": "BAL",
-          "birth_date": "2003-05-28",
-          "college": "Indiana",
-          "height": "74",
-          "weight": "215",
-          "years_exp": 0,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 201
         },
         {
           "player_id": "13274",
@@ -8074,6 +8074,78 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 12,
+      "created": "Nov 29, 2026 • 9:38 AM PT",
+      "transaction_id": "1432822157934604288",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "PattyMahomiee"
+      ],
+      "added": [
+        {
+          "name": "Michael Mayer",
+          "position": "TE",
+          "team": "LV"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 12,
+      "created": "Nov 29, 2026 • 9:38 AM PT",
+      "transaction_id": "1432822129404964864",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "PattyMahomiee"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "DeMario Douglas",
+          "position": "WR",
+          "team": "NE"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 12,
+      "created": "Nov 29, 2026 • 6:43 AM PT",
+      "transaction_id": "1432778001065476096",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "bsohn00"
+      ],
+      "added": [
+        {
+          "name": "Kimani Vidal",
+          "position": "RB",
+          "team": "LAC"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Elijah Sarratt",
+          "position": "WR",
+          "team": "BAL"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 12,
@@ -11962,7 +12034,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jaleel McLaughlin",
           "position": "RB",
-          "team": "CLE"
+          "team": null
         }
       ],
       "faab": 0,
@@ -12346,7 +12418,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jaleel McLaughlin",
           "position": "RB",
-          "team": "CLE"
+          "team": null
         }
       ],
       "dropped": [
