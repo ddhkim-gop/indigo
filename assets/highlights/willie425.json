@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Bengals/status/2127119225231691859",
+      "player": "Evan McPherson",
+      "meta": "K \u00b7 CIN",
+      "date": "2026-11-29",
+      "author": "Bengals",
+      "text": "Evan for three.\n\n#NOvsCIN on CBS/Paramount+",
+      "verified": true,
+      "faves": 517,
+      "secs": 7,
+      "game_id": "401873087",
+      "game_time": "Q2 1:01",
+      "play_key": "401873087:4018730871775",
+      "played_at": "2026-11-29T19:16:09Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2127119006351970304/img/eKeBkG6PCf1LeLru.jpg",
+      "published": "2026-11-29T19:15:17Z",
+      "video": "https://video.twimg.com/amplify_video/2127119006351970304/vid/avc1/1920x1080/tDvLIpooMSVeT6HE.mp4",
+      "author_name": "Cincinnati Bengals",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50606077/caleb-williams-finds-rome-odunze-40-yard-dart-bears-td",
       "player": "Rome Odunze & Caleb Williams",
       "meta": "QB \u00b7 CHI",
