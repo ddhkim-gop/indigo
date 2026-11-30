@@ -10896,7 +10896,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Dameon Pierce",
           "position": "RB",
-          "team": null
+          "team": "CHI"
         }
       ],
       "faab": 0,
@@ -12118,7 +12118,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jaleel McLaughlin",
           "position": "RB",
-          "team": null
+          "team": "LAC"
         }
       ],
       "faab": 0,
@@ -12453,7 +12453,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Daniel Jones",
           "position": "QB",
-          "team": null
+          "team": "ATL"
         }
       ],
       "faab": 0,
@@ -12502,7 +12502,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jaleel McLaughlin",
           "position": "RB",
-          "team": null
+          "team": "LAC"
         }
       ],
       "dropped": [
@@ -13359,7 +13359,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Dameon Pierce",
           "position": "RB",
-          "team": null
+          "team": "CHI"
         }
       ],
       "dropped": [
@@ -15968,7 +15968,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Daniel Jones",
           "position": "QB",
-          "team": null
+          "team": "ATL"
         }
       ],
       "dropped": [
@@ -16025,7 +16025,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Daniel Jones",
           "position": "QB",
-          "team": null
+          "team": "ATL"
         }
       ],
       "faab": 0,
