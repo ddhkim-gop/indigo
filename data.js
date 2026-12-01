@@ -4004,7 +4004,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 2,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 63
+          "search_rank": 65
         },
         {
           "player_id": "11655",
@@ -4214,7 +4214,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 5,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 155
+          "search_rank": 153
         },
         {
           "player_id": "8130",
@@ -5072,7 +5072,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 2,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 22
+          "search_rank": 20
         },
         {
           "player_id": "11618",
@@ -5162,7 +5162,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 1,
           "status": "Active",
           "injury_status": "Questionable",
-          "search_rank": 383
+          "search_rank": 385
         },
         {
           "player_id": "12533",
@@ -5483,7 +5483,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 1,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 48
+          "search_rank": 49
         },
         {
           "player_id": "13272",
@@ -5513,7 +5513,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 0,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 199
+          "search_rank": 201
         },
         {
           "player_id": "13286",
@@ -6028,7 +6028,7 @@ window.__STATIC_DATA__ = {
           "weight": "207",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 13
         },
         {
@@ -6080,7 +6080,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 3,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 127
+          "search_rank": 125
         },
         {
           "player_id": "11576",
@@ -6626,7 +6626,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 0,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 162
+          "search_rank": 161
         },
         {
           "player_id": "13421",
@@ -6641,7 +6641,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 0,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 365
+          "search_rank": 363
         },
         {
           "player_id": "1945",
@@ -6746,7 +6746,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 3,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 63
+          "search_rank": 65
         },
         {
           "player_id": "9511",
@@ -7022,7 +7022,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 7,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 87
+          "search_rank": 89
         },
         {
           "player_id": "5947",
@@ -7066,7 +7066,7 @@ window.__STATIC_DATA__ = {
           "weight": "200",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 86
         },
         {
@@ -7178,7 +7178,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 2,
           "status": "Active",
           "injury_status": "Out",
-          "search_rank": 176
+          "search_rank": 177
         },
         {
           "player_id": "11783",
@@ -7358,7 +7358,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 6,
           "status": "Inactive",
           "injury_status": "IR",
-          "search_rank": 29
+          "search_rank": 27
         },
         {
           "player_id": "7553",
@@ -7559,7 +7559,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 11,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 104
+          "search_rank": 105
         },
         {
           "player_id": "3198",
@@ -30826,100 +30826,100 @@ window.__STATIC_DATA__ = {
     ],
     "2026": [
       {
-        "name": "Paul_Yoon",
-        "wins": 8,
-        "losses": 3,
-        "ties": 0,
-        "pf": 1594.57,
-        "pa": 1410.06
-      },
-      {
         "name": "GibbyMyTD",
-        "wins": 8,
+        "wins": 9,
         "losses": 3,
         "ties": 0,
-        "pf": 1519.43,
-        "pa": 1330.63
-      },
-      {
-        "name": "willie425",
-        "wins": 8,
-        "losses": 3,
-        "ties": 0,
-        "pf": 1485.3,
-        "pa": 1249.34
+        "pf": 1704.19,
+        "pa": 1476.2
       },
       {
         "name": "jay0jay1jay2",
-        "wins": 8,
+        "wins": 9,
         "losses": 3,
         "ties": 0,
-        "pf": 1474.11,
-        "pa": 1319.79
+        "pf": 1620.17,
+        "pa": 1416.97
+      },
+      {
+        "name": "willie425",
+        "wins": 9,
+        "losses": 3,
+        "ties": 0,
+        "pf": 1606.71,
+        "pa": 1365.57
+      },
+      {
+        "name": "Paul_Yoon",
+        "wins": 8,
+        "losses": 4,
+        "ties": 0,
+        "pf": 1740.14,
+        "pa": 1594.82
       },
       {
         "name": "cheigh",
-        "wins": 7,
+        "wins": 8,
         "losses": 4,
         "ties": 0,
-        "pf": 1356.21,
-        "pa": 1261.21
+        "pf": 1487.76,
+        "pa": 1328.17
+      },
+      {
+        "name": "PattyMahomiee",
+        "wins": 6,
+        "losses": 6,
+        "ties": 0,
+        "pf": 1482.3,
+        "pa": 1424.15
       },
       {
         "name": "jamescho0829",
         "wins": 6,
-        "losses": 5,
-        "ties": 0,
-        "pf": 1283.49,
-        "pa": 1235.36
-      },
-      {
-        "name": "PattyMahomiee",
-        "wins": 5,
         "losses": 6,
         "ties": 0,
-        "pf": 1358.33,
-        "pa": 1315.18
+        "pf": 1392.46,
+        "pa": 1359.33
+      },
+      {
+        "name": "bsohn00",
+        "wins": 5,
+        "losses": 7,
+        "ties": 0,
+        "pf": 1303.04,
+        "pa": 1391.78
       },
       {
         "name": "SeunghoSama",
         "wins": 5,
-        "losses": 6,
-        "ties": 0,
-        "pf": 1111.79,
-        "pa": 1290.83
-      },
-      {
-        "name": "bsohn00",
-        "wins": 4,
         "losses": 7,
         "ties": 0,
-        "pf": 1182.19,
-        "pa": 1310.7
+        "pf": 1228.02,
+        "pa": 1412.24
       },
       {
         "name": "daevn",
         "wins": 3,
-        "losses": 8,
+        "losses": 9,
         "ties": 0,
-        "pf": 1203.53,
-        "pa": 1275.19
+        "pf": 1270.49,
+        "pa": 1406.74
       },
       {
         "name": "justinpark99",
         "wins": 3,
-        "losses": 8,
+        "losses": 9,
         "ties": 0,
-        "pf": 956.41,
-        "pa": 1256.52
+        "pf": 1053.59,
+        "pa": 1402.58
       },
       {
         "name": "natepark99",
         "wins": 1,
-        "losses": 10,
+        "losses": 11,
         "ties": 0,
-        "pf": 951.9,
-        "pa": 1222.45
+        "pf": 1032.98,
+        "pa": 1343.3
       }
     ]
   },
