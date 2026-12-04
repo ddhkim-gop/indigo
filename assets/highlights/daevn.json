@@ -1,6 +1,6 @@
 {
   "team": "daevn",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -103,6 +103,23 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/e1b8df91-289b-47ca-9b92-20b5c2d1fae4/e1b8df91-289b-47ca-9b92-20b5c2d1fae4.jpg",
       "published": "2026-11-29T18:29:05Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/e1b8df91-289b-47ca-9b92-20b5c2d1fae4/e1b8df91-289b-47ca-9b92-20b5c2d1fae4.mp4"
+    },
+    {
+      "url": "https://x.com/RamsNFL/status/2128625326586564852",
+      "player": "Matthew Stafford",
+      "meta": "QB \u00b7 LAR",
+      "date": "2026-12-03",
+      "author": "RamsNFL",
+      "text": "First rapper to catch a pass from Matthew Stafford before Thursday Night Football. \ud83d\udce0",
+      "verified": false,
+      "faves": 1788,
+      "secs": 14,
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2128617719700553728/img/qpK01nUEa7RaZ7Gl.jpg",
+      "published": "2026-12-03T23:00:00Z",
+      "video": "https://video.twimg.com/amplify_video/2128617719700553728/vid/avc1/1080x1350/dp4MUCOhknNWS8Oa.mp4",
+      "author_name": "Los Angeles Rams",
+      "avatar": "https://pbs.twimg.com/profile_images/2127291714780184576/S3ylJHhO_normal.jpg",
+      "author_verified": true
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50636049/ravens-pull-trick-play-big-gain-justice-hill",
