@@ -3847,7 +3847,7 @@ window.__STATIC_DATA__ = {
           "weight": "235",
           "years_exp": 7,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 73
         },
         {
@@ -4041,7 +4041,7 @@ window.__STATIC_DATA__ = {
           "espn_id": null,
           "name": "Jaydon Blue",
           "position": "RB",
-          "team": null,
+          "team": "PHI",
           "birth_date": "2004-01-08",
           "college": "Texas",
           "height": "69",
@@ -5161,7 +5161,7 @@ window.__STATIC_DATA__ = {
           "weight": "225",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 385
         },
         {
@@ -5527,7 +5527,7 @@ window.__STATIC_DATA__ = {
           "weight": "209",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 52
         },
         {
@@ -5649,6 +5649,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": "Questionable",
           "search_rank": 33
+        },
+        {
+          "player_id": "7531",
+          "espn_id": null,
+          "name": "Feleipe Franks",
+          "position": "TE",
+          "team": "CAR",
+          "birth_date": "1997-12-22",
+          "college": "Arkansas",
+          "height": "78",
+          "weight": "252",
+          "years_exp": 5,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 678
         },
         {
           "player_id": "8121",
@@ -5916,7 +5931,7 @@ window.__STATIC_DATA__ = {
           "espn_id": 4241985,
           "name": "J.K. Dobbins",
           "position": "RB",
-          "team": "DEN",
+          "team": null,
           "birth_date": "1998-12-17",
           "college": "Ohio State",
           "height": "70",
@@ -5938,7 +5953,7 @@ window.__STATIC_DATA__ = {
           "weight": "223",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 107
         },
         {
@@ -6244,7 +6259,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 15
         },
         {
@@ -6319,7 +6334,7 @@ window.__STATIC_DATA__ = {
           "weight": "190",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 5
         },
         {
@@ -6916,7 +6931,7 @@ window.__STATIC_DATA__ = {
           "weight": "180",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 185
         },
         {
@@ -6976,7 +6991,7 @@ window.__STATIC_DATA__ = {
           "weight": "205",
           "years_exp": 9,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 196
         },
         {
@@ -7297,7 +7312,7 @@ window.__STATIC_DATA__ = {
           "weight": "214",
           "years_exp": 17,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 65
         },
         {
@@ -7498,7 +7513,7 @@ window.__STATIC_DATA__ = {
           "weight": "208",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "search_rank": 242
         },
         {
@@ -7663,7 +7678,7 @@ window.__STATIC_DATA__ = {
           "weight": "258",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 230
         },
         {
@@ -8059,6 +8074,28 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 3, 2026 • 12:23 PM PT",
+      "transaction_id": "1434313247233675264",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "natepark99"
+      ],
+      "added": [
+        {
+          "name": "Feleipe Franks",
+          "position": "TE",
+          "team": "CAR"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 13,
