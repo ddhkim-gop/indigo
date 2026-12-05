@@ -3977,6 +3977,21 @@ window.__STATIC_DATA__ = {
       "roster_id": 2,
       "players": [
         {
+          "player_id": "11435",
+          "espn_id": null,
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "team": "SEA",
+          "birth_date": "1999-05-08",
+          "college": "Fort Valley State",
+          "height": "70",
+          "weight": "226",
+          "years_exp": 3,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 161
+        },
+        {
           "player_id": "11559",
           "espn_id": null,
           "name": "Michael Penix Jr.",
@@ -4312,21 +4327,6 @@ window.__STATIC_DATA__ = {
           "name": "Houston Texans",
           "position": "DEF",
           "team": "HOU",
-          "birth_date": null,
-          "college": null,
-          "height": null,
-          "weight": null,
-          "years_exp": null,
-          "status": null,
-          "injury_status": null,
-          "search_rank": null
-        },
-        {
-          "player_id": "NYG",
-          "espn_id": null,
-          "name": "New York Giants",
-          "position": "DEF",
-          "team": "NYG",
           "birth_date": null,
           "college": null,
           "height": null,
@@ -4780,7 +4780,7 @@ window.__STATIC_DATA__ = {
           "weight": "241",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 63
         },
         {
@@ -5085,8 +5085,8 @@ window.__STATIC_DATA__ = {
           "height": "73",
           "weight": "192",
           "years_exp": 2,
-          "status": "Inactive",
-          "injury_status": "IR",
+          "status": "Active",
+          "injury_status": "Questionable",
           "search_rank": 165
         },
         {
@@ -5205,8 +5205,8 @@ window.__STATIC_DATA__ = {
           "height": "73",
           "weight": "196",
           "years_exp": 1,
-          "status": "Active",
-          "injury_status": "Out",
+          "status": "Inactive",
+          "injury_status": "IR",
           "search_rank": 175
         },
         {
@@ -5527,7 +5527,7 @@ window.__STATIC_DATA__ = {
           "weight": "209",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 52
         },
         {
@@ -5676,8 +5676,8 @@ window.__STATIC_DATA__ = {
           "height": "74",
           "weight": "210",
           "years_exp": 4,
-          "status": "Inactive",
-          "injury_status": "IR",
+          "status": "Active",
+          "injury_status": "Questionable",
           "search_rank": 117
         },
         {
@@ -6519,8 +6519,8 @@ window.__STATIC_DATA__ = {
           "height": "68",
           "weight": "205",
           "years_exp": 1,
-          "status": "Inactive",
-          "injury_status": "IR",
+          "status": "Active",
+          "injury_status": "Questionable",
           "search_rank": 56
         },
         {
@@ -6991,7 +6991,7 @@ window.__STATIC_DATA__ = {
           "weight": "205",
           "years_exp": 9,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 196
         },
         {
@@ -7693,7 +7693,7 @@ window.__STATIC_DATA__ = {
           "weight": "250",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 97
         },
         {
@@ -8074,6 +8074,62 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 5, 2026 • 12:43 PM PT",
+      "transaction_id": "1435042849627324416",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "willie425"
+      ],
+      "added": [
+        {
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "team": "SEA"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Mac Jones",
+          "position": "QB",
+          "team": "SF"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 5, 2026 • 11:02 AM PT",
+      "transaction_id": "1435017623715737600",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "willie425"
+      ],
+      "added": [
+        {
+          "name": "Mac Jones",
+          "position": "QB",
+          "team": "SF"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "New York Giants",
+          "position": "DEF",
+          "team": "NYG"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 13,
