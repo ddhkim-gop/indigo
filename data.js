@@ -7391,19 +7391,19 @@ window.__STATIC_DATA__ = {
           "search_rank": 67
         },
         {
-          "player_id": "8122",
+          "player_id": "9506",
           "espn_id": null,
-          "name": "Zonovan Knight",
+          "name": "Sean Tucker",
           "position": "RB",
-          "team": "ARI",
-          "birth_date": "2001-04-11",
-          "college": "NC State",
-          "height": "71",
-          "weight": "210",
-          "years_exp": 4,
+          "team": "TB",
+          "birth_date": "2001-10-25",
+          "college": "Syracuse",
+          "height": "70",
+          "weight": "205",
+          "years_exp": 3,
           "status": "Active",
-          "injury_status": "Out",
-          "search_rank": 669
+          "injury_status": null,
+          "search_rank": 155
         },
         {
           "player_id": "KC",
@@ -8074,6 +8074,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 5, 2026 • 11:49 PM PT",
+      "transaction_id": "1435210589436645376",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "daevn"
+      ],
+      "added": [
+        {
+          "name": "Sean Tucker",
+          "position": "RB",
+          "team": "TB"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Zonovan Knight",
+          "position": "RB",
+          "team": "ARI"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 13,
