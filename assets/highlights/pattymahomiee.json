@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.youtube.com/shorts/-AoRnEMjgCw",
+      "player": "Bijan Robinson",
+      "meta": "RB \u00b7 ATL",
+      "date": "2026-12-06",
+      "author": "AtlantaFalcons",
+      "text": "HOW did Bijan catch this \ud83d\ude31 CBS | NFL+ #nfl #atlantafalcons",
+      "verified": true,
+      "faves": 31,
+      "secs": 17,
+      "game_id": "401873098",
+      "game_time": "Q4 3:16",
+      "play_key": "401873098:4018730984035",
+      "played_at": "2026-12-06T20:58:21Z",
+      "poster": "https://i.ytimg.com/vi/-AoRnEMjgCw/hqdefault.jpg",
+      "published": "2026-12-06T21:12:34Z",
+      "youtube": "-AoRnEMjgCw",
+      "author_name": "Atlanta Falcons",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/NFL/status/2129667712318369844",
       "player": "Shedeur Sanders",
       "meta": "QB \u00b7 CLE",
@@ -25,25 +46,23 @@
       "author_verified": true
     },
     {
-      "url": "https://x.com/NFL/status/2129656597525729770",
+      "url": "https://www.espn.com/video/clip/_/id/50705127/baker-mayfield-connects-bucky-irving-bucs-td",
       "player": "Bucky Irving",
       "meta": "RB \u00b7 TB",
       "date": "2026-12-06",
-      "author": "NFL",
-      "text": "Bucky Irving TD!\n\nLACvsTB on CBS/Paramount+\nStream on @NFLPlus",
+      "author": "ESPN",
+      "text": "Baker Mayfield connects with Bucky Irving for Bucs TD",
       "verified": true,
-      "faves": 651,
-      "secs": 10,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873101",
       "game_id": "401873101",
       "game_time": "Q2 0:35",
       "play_key": "401873101:4018731011814",
       "played_at": "2026-12-06T19:16:53Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2129656504441769984/img/EWdNZq_U4kT5NAhR.jpg",
-      "published": "2026-12-06T19:17:54Z",
-      "video": "https://video.twimg.com/amplify_video/2129656504441769984/vid/avc1/1920x1080/MbbP0nCFXZrZZYUR.mp4",
-      "author_name": "NFL",
-      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-      "author_verified": true
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/41e81dccbe764658ac7af9a874dac6f3897/41e81dccbe764658ac7af9a874dac6f3897.jpg",
+      "published": "2026-12-06T19:33:31Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/41e81dcc-be76-4658-ac7a-f9a874dac6f3/41e81dcc-be76-4658-ac7a-f9a874dac6f3.mp4"
     },
     {
       "url": "https://x.com/NFL/status/2129654929493004343",
@@ -185,40 +204,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/e6a1400b-0d0d-4c22-a428-2304351f2c17/e6a1400b-0d0d-4c22-a428-2304351f2c17.jpg",
       "published": "2026-11-29T18:51:57Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/e6a1400b-0d0d-4c22-a428-2304351f2c17/e6a1400b-0d0d-4c22-a428-2304351f2c17.mp4"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/7N_A0YEcZ8A",
-      "player": "Shedeur Sanders",
-      "meta": "QB \u00b7 CLE",
-      "date": "2026-12-06",
-      "author": "Browns",
-      "text": "Run out of the tunnel with Shedeur Sanders! \ud83d\udd25\u202a@sonyelectronics\u202c | #ShotOnSony FX3",
-      "verified": false,
-      "faves": 57,
-      "secs": 18,
-      "poster": "https://i.ytimg.com/vi/7N_A0YEcZ8A/hqdefault.jpg",
-      "published": "2026-12-06T18:07:13Z",
-      "youtube": "7N_A0YEcZ8A",
-      "author_name": "Cleveland Browns",
-      "avatar": "https://pbs.twimg.com/profile_images/2127497964771807232/1YfTTRXL_normal.jpg",
-      "author_verified": true
-    },
-    {
-      "url": "https://x.com/NFL/status/2127583177174884583",
-      "player": "Bucky Irving",
-      "meta": "RB \u00b7 TB",
-      "date": "2026-12-01",
-      "author": "NFL",
-      "text": "Bucky Irving's turn for a long run!\n\nCARvsTB on ESPN\u2028Stream on @NFLPlus",
-      "verified": false,
-      "faves": 645,
-      "secs": 14,
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2127583092525391872/img/CULJMrcTTKJ96xHY.jpg",
-      "published": "2026-12-01T01:58:52Z",
-      "video": "https://video.twimg.com/amplify_video/2127583092525391872/vid/avc1/1920x1080/xU891AEKmRELyNg-.mp4",
-      "author_name": "NFL",
-      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-      "author_verified": true
     }
   ]
 }
