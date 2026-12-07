@@ -1,8 +1,29 @@
 {
   "team": "PattyMahomiee",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
+    {
+      "url": "https://x.com/Patriots/status/2129700240282341841",
+      "player": "Hunter Henry",
+      "meta": "TE \u00b7 NE",
+      "date": "2026-12-06",
+      "author": "Patriots",
+      "text": "HUNT DAWG TD @Hunter_Henry84 \n\n\ud83d\udcfa CBS",
+      "verified": true,
+      "faves": 1142,
+      "secs": 11,
+      "game_id": "401873105",
+      "game_time": "Q2 13:19",
+      "play_key": "401873105:4018731051144",
+      "played_at": "2026-12-06T22:10:35Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2129700163132248064/img/fSLgeSQoBxO_OJ_q.jpg",
+      "published": "2026-12-06T22:11:19Z",
+      "video": "https://video.twimg.com/amplify_video/2129700163132248064/vid/avc1/1920x1080/FieDoG9ikN2MmppW.mp4",
+      "author_name": "New England Patriots",
+      "avatar": "https://pbs.twimg.com/profile_images/2128187055658217472/qU2hFTD9_normal.jpg",
+      "author_verified": true
+    },
     {
       "url": "https://www.youtube.com/shorts/-AoRnEMjgCw",
       "player": "Bijan Robinson",
@@ -164,46 +185,6 @@
       "author_name": "Tampa Bay Buccaneers",
       "avatar": "",
       "author_verified": true
-    },
-    {
-      "url": "https://x.com/NFL/status/2127132639421509720",
-      "player": "Dalton Schultz",
-      "meta": "TE \u00b7 HOU",
-      "date": "2026-11-29",
-      "author": "NFL",
-      "text": "Stroud to Schultz! One-score game in Houston\n\nBALvsHOU on CBS/Paramount+\nStream on @NFLPlus",
-      "verified": true,
-      "faves": 331,
-      "secs": 13,
-      "game_id": "401873085",
-      "game_time": "Q3 3:32",
-      "play_key": "401873085:4018730852860",
-      "played_at": "2026-11-29T20:07:35Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2127132529409069056/img/tkV5zbu6zZdSc0UN.jpg",
-      "published": "2026-11-29T20:08:36Z",
-      "video": "https://video.twimg.com/amplify_video/2127132529409069056/vid/avc1/1920x1080/uQqlAtW04DxZVxCA.mp4",
-      "author_name": "NFL",
-      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-      "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50635268/bijan-robinson-breaks-away-falcons-touchdown",
-      "player": "Bijan Robinson",
-      "meta": "RB \u00b7 ATL",
-      "date": "2026-11-29",
-      "author": "ESPN",
-      "text": "Live on FOX: Bijan Robinson breaks away for a Falcons touchdown",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873084",
-      "game_id": "401873084",
-      "game_time": "Q2 13:36",
-      "play_key": "401873084:401873084935",
-      "played_at": "2026-11-29T18:36:47Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/e6a1400b-0d0d-4c22-a428-2304351f2c17/e6a1400b-0d0d-4c22-a428-2304351f2c17.jpg",
-      "published": "2026-11-29T18:51:57Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/e6a1400b-0d0d-4c22-a428-2304351f2c17/e6a1400b-0d0d-4c22-a428-2304351f2c17.mp4"
     }
   ]
 }

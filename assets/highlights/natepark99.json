@@ -1,6 +1,6 @@
 {
   "team": "natepark99",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -166,63 +166,6 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1130/c3a0f2c1-560d-45b1-9431-8110ba45f42b/c3a0f2c1-560d-45b1-9431-8110ba45f42b.mp4"
     },
     {
-      "url": "https://www.espn.com/video/clip/_/id/50637585/omarion-hampton-gets-chargers-board-4-yard-td",
-      "player": "Omarion Hampton",
-      "meta": "RB \u00b7 LAC",
-      "date": "2026-11-29",
-      "author": "ESPN",
-      "text": "Omarion Hampton gets the Chargers on the board with a 4-yard TD. Omarion Hampton gets the Chargers on the board with a 4-yard TD ",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873093",
-      "game_id": "401873093",
-      "game_time": "Q1 3:23",
-      "play_key": "401873093:401873093717",
-      "played_at": "2026-11-29T21:31:44Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/42576931ce1c4061aa9370a1ec790d151159/42576931ce1c4061aa9370a1ec790d151159.jpg",
-      "published": "2026-11-29T21:39:58Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/42576931-ce1c-4061-aa93-70a1ec790d15/42576931-ce1c-4061-aa93-70a1ec790d15.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50636206/zay-flowers-burns-defender-double-move-75-yard-td",
-      "player": "Lamar Jackson",
-      "meta": "QB \u00b7 BAL",
-      "date": "2026-11-29",
-      "author": "ESPN",
-      "text": "Zay Flowers burns defender with double move for 75-yard TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873085",
-      "game_id": "401873085",
-      "game_time": "Q3 14:44",
-      "play_key": "401873085:4018730852337",
-      "played_at": "2026-11-29T19:46:16Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/9e5ecb29-641f-405c-aebc-9be8450fb6a0/9e5ecb29-641f-405c-aebc-9be8450fb6a0.jpg",
-      "published": "2026-11-29T20:01:54Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/9e5ecb29-641f-405c-aebc-9be8450fb6a0/9e5ecb29-641f-405c-aebc-9be8450fb6a0.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50635307/giants-convert-4th-2-malachi-fields-td-grab",
-      "player": "Malachi Fields",
-      "meta": "WR \u00b7 NYG",
-      "date": "2026-11-29",
-      "author": "ESPN",
-      "text": "Giants convert on 4th-and-2 with Malachi Fields' TD grab",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873088",
-      "game_id": "401873088",
-      "game_time": "Q2 14:15",
-      "play_key": "401873088:401873088958",
-      "played_at": "2026-11-29T18:43:33Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/217c1d1e-8f8a-4e8b-a408-f2154a45e207/217c1d1e-8f8a-4e8b-a408-f2154a45e207.jpg",
-      "published": "2026-11-29T18:56:00Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/217c1d1e-8f8a-4e8b-a408-f2154a45e207/217c1d1e-8f8a-4e8b-a408-f2154a45e207.mp4"
-    },
-    {
       "url": "https://www.espn.com/video/clip/_/id/50705981/justin-herbert-throws-second-pick-vs-bucs",
       "player": "Justin Herbert",
       "meta": "QB \u00b7 LAC",
@@ -253,21 +196,6 @@
       "author_name": "NFL",
       "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
       "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50636530/tyler-shough-misses-mark-saints-turn-downs",
-      "player": "Josh Downs",
-      "meta": "WR \u00b7 KC",
-      "date": "2026-11-29",
-      "author": "ESPN",
-      "text": "Tyler Shough misses the mark as Saints turn it over on downs",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873087",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/839579ec-5c9c-47d5-8978-0e1b8d1e2cf6/839579ec-5c9c-47d5-8978-0e1b8d1e2cf6.jpg",
-      "published": "2026-11-29T20:26:15Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/839579ec-5c9c-47d5-8978-0e1b8d1e2cf6/839579ec-5c9c-47d5-8978-0e1b8d1e2cf6.mp4"
     }
   ]
 }
