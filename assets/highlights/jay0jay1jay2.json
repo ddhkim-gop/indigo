@@ -1,6 +1,6 @@
 {
   "team": "jay0jay1jay2",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -185,27 +185,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/de6dad75b803419c8e456f50053301541287/de6dad75b803419c8e456f50053301541287.jpg",
       "published": "2026-12-01T02:00:07Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/de6dad75-b803-419c-8e45-6f5005330154/de6dad75-b803-419c-8e45-6f5005330154.mp4"
-    },
-    {
-      "url": "https://x.com/NFL/status/2127145164917686412",
-      "player": "Devaughn Vele",
-      "meta": "WR \u00b7 NO",
-      "date": "2026-11-29",
-      "author": "NFL",
-      "text": "Late strike from Shough to Vele for a Saints TD\n\nNOvsCIN on CBS/Paramount+\nStream on @NFLPlus",
-      "verified": true,
-      "faves": 204,
-      "secs": 11,
-      "game_id": "401873087",
-      "game_time": "Q4 0:45",
-      "play_key": "401873087:4018730873955",
-      "played_at": "2026-11-29T20:57:22Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2127145045065441280/img/P47bC4-q3xP1aV20.jpg",
-      "published": "2026-11-29T20:58:22Z",
-      "video": "https://video.twimg.com/amplify_video/2127145045065441280/vid/avc1/1920x1080/jMy9_KfRfO-UtsX0.mp4",
-      "author_name": "NFL",
-      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-      "author_verified": true
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50681349/walker-iii-leaps-td-kelce-gets-2-point-conversion-delight-t-swift",
