@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/NFL/status/2129758540546126209",
+      "player": "C.J. Stroud",
+      "meta": "QB \u00b7 HOU",
+      "date": "2026-12-07",
+      "author": "NFL",
+      "text": "Stroud launches it down field to Hutchinson \ud83c\udfaf\n\nHOUvsPIT on NBC/Peacock\nStream on @NFLPlus",
+      "verified": true,
+      "faves": 130,
+      "secs": 8,
+      "game_id": "401873107",
+      "game_time": "Q2 15:00",
+      "play_key": "401873107:4018731071056",
+      "played_at": "2026-12-07T02:01:05Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2129758220696895488/img/C7NTVNb6VVWgUsHY.jpg",
+      "published": "2026-12-07T02:02:59Z",
+      "video": "https://video.twimg.com/amplify_video/2129758220696895488/vid/avc1/1920x1080/o1rLmrF70fnf71KB.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/NFL/status/2129678292135645316",
       "player": "Isaiah Likely",
       "meta": "TE \u00b7 NYG",
