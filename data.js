@@ -3821,21 +3821,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 49
         },
         {
-          "player_id": "5001",
-          "espn_id": 3117256,
-          "name": "Dalton Schultz",
-          "position": "TE",
-          "team": "HOU",
-          "birth_date": "1996-07-11",
-          "college": "Stanford",
-          "height": "77",
-          "weight": "242",
-          "years_exp": 8,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 98
-        },
-        {
           "player_id": "5846",
           "espn_id": 4047650,
           "name": "DK Metcalf",
@@ -8059,6 +8044,28 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 8, 2026 • 5:57 AM PT",
+      "transaction_id": "1436028005737598976",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "PattyMahomiee"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Dalton Schultz",
+          "position": "TE",
+          "team": "HOU"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 13,
@@ -31703,100 +31710,100 @@ window.__STATIC_DATA__ = {
     ],
     "2026": [
       {
-        "name": "GibbyMyTD",
-        "wins": 9,
+        "name": "willie425",
+        "wins": 10,
         "losses": 3,
         "ties": 0,
-        "pf": 1704.19,
-        "pa": 1476.2
+        "pf": 1789.57,
+        "pa": 1464.93
+      },
+      {
+        "name": "Paul_Yoon",
+        "wins": 9,
+        "losses": 4,
+        "ties": 0,
+        "pf": 1876.36,
+        "pa": 1693.22
+      },
+      {
+        "name": "GibbyMyTD",
+        "wins": 9,
+        "losses": 4,
+        "ties": 0,
+        "pf": 1782.84,
+        "pa": 1565.86
       },
       {
         "name": "jay0jay1jay2",
         "wins": 9,
-        "losses": 3,
-        "ties": 0,
-        "pf": 1620.17,
-        "pa": 1416.97
-      },
-      {
-        "name": "willie425",
-        "wins": 9,
-        "losses": 3,
-        "ties": 0,
-        "pf": 1606.71,
-        "pa": 1365.57
-      },
-      {
-        "name": "Paul_Yoon",
-        "wins": 8,
         "losses": 4,
         "ties": 0,
-        "pf": 1740.14,
-        "pa": 1594.82
+        "pf": 1719.53,
+        "pa": 1599.83
       },
       {
         "name": "cheigh",
         "wins": 8,
-        "losses": 4,
+        "losses": 5,
         "ties": 0,
-        "pf": 1487.76,
-        "pa": 1328.17
+        "pf": 1568.67,
+        "pa": 1413.43
       },
       {
         "name": "PattyMahomiee",
-        "wins": 6,
+        "wins": 7,
         "losses": 6,
         "ties": 0,
-        "pf": 1482.3,
-        "pa": 1424.15
+        "pf": 1567.56,
+        "pa": 1505.06
       },
       {
         "name": "jamescho0829",
-        "wins": 6,
+        "wins": 7,
         "losses": 6,
         "ties": 0,
-        "pf": 1392.46,
-        "pa": 1359.33
+        "pf": 1501.53,
+        "pa": 1449.48
       },
       {
         "name": "bsohn00",
-        "wins": 5,
+        "wins": 6,
         "losses": 7,
         "ties": 0,
-        "pf": 1303.04,
-        "pa": 1391.78
+        "pf": 1392.7,
+        "pa": 1470.43
       },
       {
         "name": "SeunghoSama",
-        "wins": 5,
+        "wins": 6,
         "losses": 7,
         "ties": 0,
-        "pf": 1228.02,
-        "pa": 1412.24
+        "pf": 1343.41,
+        "pa": 1500.16
       },
       {
         "name": "daevn",
         "wins": 3,
-        "losses": 9,
+        "losses": 10,
         "ties": 0,
-        "pf": 1270.49,
-        "pa": 1406.74
+        "pf": 1360.64,
+        "pa": 1515.81
       },
       {
         "name": "justinpark99",
         "wins": 3,
-        "losses": 9,
+        "losses": 10,
         "ties": 0,
-        "pf": 1053.59,
-        "pa": 1402.58
+        "pf": 1141.51,
+        "pa": 1517.97
       },
       {
         "name": "natepark99",
         "wins": 1,
-        "losses": 11,
+        "losses": 12,
         "ties": 0,
-        "pf": 1032.98,
-        "pa": 1343.3
+        "pf": 1131.38,
+        "pa": 1479.52
       }
     ]
   },
