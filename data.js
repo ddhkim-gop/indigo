@@ -4041,7 +4041,7 @@ window.__STATIC_DATA__ = {
           "espn_id": null,
           "name": "Jaydon Blue",
           "position": "RB",
-          "team": "PHI",
+          "team": null,
           "birth_date": "2004-01-08",
           "college": "Texas",
           "height": "69",
@@ -4579,7 +4579,7 @@ window.__STATIC_DATA__ = {
           "weight": "222",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 30
         },
         {
@@ -5636,21 +5636,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 33
         },
         {
-          "player_id": "7531",
-          "espn_id": null,
-          "name": "Feleipe Franks",
-          "position": "TE",
-          "team": "CAR",
-          "birth_date": "1997-12-22",
-          "college": "Arkansas",
-          "height": "78",
-          "weight": "252",
-          "years_exp": 5,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 678
-        },
-        {
           "player_id": "8121",
           "espn_id": null,
           "name": "Romeo Doubs",
@@ -6259,7 +6244,7 @@ window.__STATIC_DATA__ = {
           "weight": "198",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 10
         },
         {
@@ -8044,6 +8029,28 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 8, 2026 • 10:01 AM PT",
+      "transaction_id": "1436089313480699904",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "natepark99"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Feleipe Franks",
+          "position": "TE",
+          "team": "CAR"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 13,
