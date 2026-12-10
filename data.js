@@ -7391,6 +7391,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 67
         },
         {
+          "player_id": "8121",
+          "espn_id": null,
+          "name": "Romeo Doubs",
+          "position": "WR",
+          "team": "NE",
+          "birth_date": "2000-04-13",
+          "college": "Nevada",
+          "height": "74",
+          "weight": "210",
+          "years_exp": 4,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 117
+        },
+        {
           "player_id": "8205",
           "espn_id": null,
           "name": "Isiah Pacheco",
@@ -7411,21 +7426,6 @@ window.__STATIC_DATA__ = {
           "name": "Kansas City Chiefs",
           "position": "DEF",
           "team": "KC",
-          "birth_date": null,
-          "college": null,
-          "height": null,
-          "weight": null,
-          "years_exp": null,
-          "status": null,
-          "injury_status": null,
-          "search_rank": null
-        },
-        {
-          "player_id": "NE",
-          "espn_id": null,
-          "name": "New England Patriots",
-          "position": "DEF",
-          "team": "NE",
           "birth_date": null,
           "college": null,
           "height": null,
@@ -8182,6 +8182,34 @@ window.__STATIC_DATA__ = {
       "faab": 0,
       "waiver_bid": 0,
       "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 12:22 AM PT",
+      "transaction_id": "1436306122939043840",
+      "type": "waiver",
+      "status": "complete",
+      "teams": [
+        "daevn"
+      ],
+      "added": [
+        {
+          "name": "Romeo Doubs",
+          "position": "WR",
+          "team": "NE"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "New England Patriots",
+          "position": "DEF",
+          "team": "NE"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": "Your waiver claim was processed successfully!"
     },
     {
       "season": "2026",
