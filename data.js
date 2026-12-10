@@ -3716,21 +3716,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 212
         },
         {
-          "player_id": "13322",
-          "espn_id": null,
-          "name": "Sam Roush",
-          "position": "TE",
-          "team": "CHI",
-          "birth_date": "2003-09-06",
-          "college": "Stanford",
-          "height": "77",
-          "weight": "267",
-          "years_exp": 0,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 630
-        },
-        {
           "player_id": "13338",
           "espn_id": null,
           "name": "Kevin Coleman Jr.",
@@ -3926,6 +3911,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 1
         },
         {
+          "player_id": "9754",
+          "espn_id": null,
+          "name": "Quentin Johnston",
+          "position": "WR",
+          "team": "LAC",
+          "birth_date": "2001-09-06",
+          "college": "TCU",
+          "height": "74",
+          "weight": "208",
+          "years_exp": 3,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 104
+        },
+        {
           "player_id": "BUF",
           "espn_id": null,
           "name": "Buffalo Bills",
@@ -3954,6 +3954,21 @@ window.__STATIC_DATA__ = {
           "status": null,
           "injury_status": null,
           "search_rank": null
+        },
+        {
+          "player_id": "LV",
+          "espn_id": null,
+          "name": "Las Vegas Raiders",
+          "position": "DEF",
+          "team": "LV",
+          "birth_date": null,
+          "college": null,
+          "height": null,
+          "weight": null,
+          "years_exp": null,
+          "status": null,
+          "injury_status": null,
+          "search_rank": null
         }
       ]
     },
@@ -3973,7 +3988,7 @@ window.__STATIC_DATA__ = {
           "weight": "226",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 161
         },
         {
@@ -3988,7 +4003,7 @@ window.__STATIC_DATA__ = {
           "weight": "226",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 22
         },
         {
@@ -4534,7 +4549,7 @@ window.__STATIC_DATA__ = {
           "weight": "223",
           "years_exp": 7,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 20
         },
         {
@@ -4609,7 +4624,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 64
         },
         {
@@ -4765,7 +4780,7 @@ window.__STATIC_DATA__ = {
           "weight": "241",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 63
         },
         {
@@ -4795,7 +4810,7 @@ window.__STATIC_DATA__ = {
           "weight": "221",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 45
         },
         {
@@ -4990,7 +5005,7 @@ window.__STATIC_DATA__ = {
           "weight": "185",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 484
         },
         {
@@ -5236,7 +5251,7 @@ window.__STATIC_DATA__ = {
           "weight": "231",
           "years_exp": 12,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 60
         },
         {
@@ -5251,7 +5266,7 @@ window.__STATIC_DATA__ = {
           "weight": "204",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 46
         },
         {
@@ -5437,7 +5452,7 @@ window.__STATIC_DATA__ = {
           "weight": "191",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 118
         },
         {
@@ -5511,8 +5526,8 @@ window.__STATIC_DATA__ = {
           "height": "71",
           "weight": "209",
           "years_exp": 0,
-          "status": "Active",
-          "injury_status": "Out",
+          "status": "Inactive",
+          "injury_status": "IR",
           "search_rank": 52
         },
         {
@@ -5572,7 +5587,7 @@ window.__STATIC_DATA__ = {
           "weight": "190",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 111
         },
         {
@@ -5632,7 +5647,7 @@ window.__STATIC_DATA__ = {
           "weight": "191",
           "years_exp": 10,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Sus",
           "search_rank": 145
         },
         {
@@ -5692,7 +5707,7 @@ window.__STATIC_DATA__ = {
           "weight": "165",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 187
         },
         {
@@ -6124,7 +6139,7 @@ window.__STATIC_DATA__ = {
           "weight": "210",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 179
         },
         {
@@ -6244,7 +6259,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 15
         },
         {
@@ -6304,7 +6319,7 @@ window.__STATIC_DATA__ = {
           "weight": "170",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 33
         },
         {
@@ -6460,7 +6475,7 @@ window.__STATIC_DATA__ = {
           "weight": "200",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 27
         },
         {
@@ -6901,7 +6916,7 @@ window.__STATIC_DATA__ = {
           "weight": "180",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 185
         },
         {
@@ -6931,7 +6946,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 153
         },
         {
@@ -7312,23 +7327,8 @@ window.__STATIC_DATA__ = {
           "weight": "214",
           "years_exp": 17,
           "status": "Active",
-          "injury_status": "Questionable",
-          "search_rank": 65
-        },
-        {
-          "player_id": "4663",
-          "espn_id": 3068267,
-          "name": "Austin Ekeler",
-          "position": "RB",
-          "team": "WAS",
-          "birth_date": "1995-05-17",
-          "college": "Western Colorado",
-          "height": "70",
-          "weight": "200",
-          "years_exp": 9,
-          "status": "Active",
           "injury_status": null,
-          "search_rank": 632
+          "search_rank": 65
         },
         {
           "player_id": "5927",
@@ -7387,8 +7387,23 @@ window.__STATIC_DATA__ = {
           "weight": "250",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 67
+        },
+        {
+          "player_id": "8205",
+          "espn_id": null,
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "team": "DET",
+          "birth_date": "1999-03-02",
+          "college": "Rutgers",
+          "height": "70",
+          "weight": "210",
+          "years_exp": 4,
+          "status": "Inactive",
+          "injury_status": "IR",
+          "search_rank": 151
         },
         {
           "player_id": "KC",
@@ -7528,7 +7543,7 @@ window.__STATIC_DATA__ = {
           "weight": "199",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 151
         },
         {
@@ -7602,8 +7617,8 @@ window.__STATIC_DATA__ = {
           "height": "71",
           "weight": "230",
           "years_exp": 7,
-          "status": "Active",
-          "injury_status": null,
+          "status": "Inactive",
+          "injury_status": "IR",
           "search_rank": 42
         },
         {
@@ -8074,6 +8089,100 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 4:09 PM PT",
+      "transaction_id": "1436544219224244224",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "PattyMahomiee"
+      ],
+      "added": [
+        {
+          "name": "Las Vegas Raiders",
+          "position": "DEF",
+          "team": "LV"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 4:08 PM PT",
+      "transaction_id": "1436544165843320832",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "PattyMahomiee"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Sam Roush",
+          "position": "TE",
+          "team": "CHI"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 4:05 PM PT",
+      "transaction_id": "1436543279934996480",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "PattyMahomiee"
+      ],
+      "added": [
+        {
+          "name": "Quentin Johnston",
+          "position": "WR",
+          "team": "LAC"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 1:10 PM PT",
+      "transaction_id": "1436499341412954112",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "daevn"
+      ],
+      "added": [
+        {
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "team": "DET"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Austin Ekeler",
+          "position": "RB",
+          "team": "WAS"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 14,
