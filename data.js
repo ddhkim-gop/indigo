@@ -4915,7 +4915,7 @@ window.__STATIC_DATA__ = {
           "weight": "177",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": "Doubtful",
+          "injury_status": "Out",
           "search_rank": 452
         },
         {
@@ -4990,7 +4990,7 @@ window.__STATIC_DATA__ = {
           "weight": "264",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 471
         },
         {
@@ -5071,7 +5071,7 @@ window.__STATIC_DATA__ = {
           "weight": "210",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 20
         },
         {
@@ -5281,7 +5281,7 @@ window.__STATIC_DATA__ = {
           "weight": "220",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 36
         },
         {
@@ -5356,7 +5356,7 @@ window.__STATIC_DATA__ = {
           "weight": "253",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 104
         },
         {
@@ -5380,21 +5380,6 @@ window.__STATIC_DATA__ = {
       "owner": "natepark99",
       "roster_id": 6,
       "players": [
-        {
-          "player_id": "10955",
-          "espn_id": null,
-          "name": "Chad Ryland",
-          "position": "K",
-          "team": "ARI",
-          "birth_date": "1999-10-15",
-          "college": "Maryland",
-          "height": "72",
-          "weight": "195",
-          "years_exp": 3,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 324
-        },
         {
           "player_id": "11638",
           "espn_id": null,
@@ -5664,6 +5649,21 @@ window.__STATIC_DATA__ = {
           "status": "Inactive",
           "injury_status": "IR",
           "search_rank": 11
+        },
+        {
+          "player_id": "5095",
+          "espn_id": 3051909,
+          "name": "Daniel Carlson",
+          "position": "K",
+          "team": "MIA",
+          "birth_date": "1995-01-23",
+          "college": "Auburn",
+          "height": "77",
+          "weight": "213",
+          "years_exp": 8,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 663
         },
         {
           "player_id": "6797",
@@ -6259,7 +6259,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 15
         },
         {
@@ -7051,7 +7051,7 @@ window.__STATIC_DATA__ = {
           "weight": "200",
           "years_exp": 7,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 77
         },
         {
@@ -7592,21 +7592,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 7
         },
         {
-          "player_id": "4137",
-          "espn_id": 3045147,
-          "name": "James Conner",
-          "position": "RB",
-          "team": "ARI",
-          "birth_date": "1995-05-05",
-          "college": "Pittsburgh",
-          "height": "73",
-          "weight": "233",
-          "years_exp": 9,
-          "status": "Inactive",
-          "injury_status": "IR",
-          "search_rank": 92
-        },
-        {
           "player_id": "5892",
           "espn_id": 4035538,
           "name": "David Montgomery",
@@ -8089,6 +8074,56 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 10, 2026 • 9:48 PM PT",
+      "transaction_id": "1436992069766742016",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "natepark99"
+      ],
+      "added": [
+        {
+          "name": "Daniel Carlson",
+          "position": "K",
+          "team": "MIA"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Chad Ryland",
+          "position": "K",
+          "team": "ARI"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 10, 2026 • 1:23 PM PT",
+      "transaction_id": "1436865078677766144",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "jay0jay1jay2"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "James Conner",
+          "position": "RB",
+          "team": "ARI"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 14,
