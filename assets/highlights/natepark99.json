@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.youtube.com/shorts/QS9-e04n5F8",
+      "player": "Jalen Coker",
+      "meta": "WR \u00b7 CAR",
+      "date": "2026-12-13",
+      "author": "CarolinaPanthers",
+      "text": "Bryce Young \ud83e\udd1d Jalen Coker \ud83e\udd1d TMac handshakes #nfl #carolinapanthers #NOvsCAR",
+      "verified": true,
+      "faves": 121,
+      "secs": 13,
+      "game_id": "401873115",
+      "game_time": "Q1 12:34",
+      "play_key": "401873115:401873115230",
+      "played_at": "2026-12-13T18:07:53Z",
+      "poster": "https://i.ytimg.com/vi/QS9-e04n5F8/hqdefault.jpg",
+      "published": "2026-12-13T18:06:16Z",
+      "youtube": "QS9-e04n5F8",
+      "author_name": "Carolina Panthers",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/NFL/status/2131197885345886246",
       "player": "Jordan Addison",
       "meta": "WR \u00b7 MIN",

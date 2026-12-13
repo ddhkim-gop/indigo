@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.youtube.com/shorts/vUa3dWOOGf0",
+      "player": "Bo Nix",
+      "meta": "QB \u00b7 DEN",
+      "date": "2026-12-13",
+      "author": "Broncos",
+      "text": "\ud83d\udd1f\u27a1\ufe0f1\ufe0f\u20e33\ufe0f\u20e3 \ud83d\ude24 #touchdown #patbryant #bonix #nfl #broncos",
+      "verified": true,
+      "faves": 152,
+      "secs": 13,
+      "game_id": "401873112",
+      "game_time": "Q1 2:13",
+      "play_key": "401873112:401873112791",
+      "played_at": "2026-12-13T18:35:47Z",
+      "poster": "https://i.ytimg.com/vi/vUa3dWOOGf0/hqdefault.jpg",
+      "published": "2026-12-13T18:49:53Z",
+      "youtube": "vUa3dWOOGf0",
+      "author_name": "Denver Broncos",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/MiamiDolphins/status/2129723257326547404",
       "player": "Chris Bell",
       "meta": "WR \u00b7 MIA",
