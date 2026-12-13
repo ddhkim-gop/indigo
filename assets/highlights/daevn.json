@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/NFL/status/2132218847273058640",
+      "player": "Cam Ward",
+      "meta": "QB \u00b7 TEN",
+      "date": "2026-12-13",
+      "author": "NFL",
+      "text": "Tony Pollard\u2019s 2nd trip to the end zone and it\u2019s a one score game with 1:56 to go\n\nTENvsDET on FOX/FOX One\nStream on @NFLPlus",
+      "verified": true,
+      "faves": 220,
+      "secs": 11,
+      "game_id": "401873117",
+      "game_time": "Q4 1:56",
+      "play_key": "401873117:4018731174296",
+      "played_at": "2026-12-13T20:57:24Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132218541458038784/img/VvgDmc5XNaABzXCT.jpg",
+      "published": "2026-12-13T20:59:22Z",
+      "video": "https://video.twimg.com/amplify_video/2132218541458038784/vid/avc1/1920x1080/EZBcWQhgyIXwdEit.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/NFL/status/2132197768198607273",
       "player": "Jordyn Tyson",
       "meta": "WR \u00b7 NO",
@@ -170,27 +191,6 @@
       "author_verified": true
     },
     {
-      "url": "https://x.com/Saints/status/2129643785155981537",
-      "player": "Jordyn Tyson",
-      "meta": "WR \u00b7 NO",
-      "date": "2026-12-06",
-      "author": "Saints",
-      "text": "Rattler to Tyson for 20 yards \u27a1\ufe0f\n\n#Saints | \ud83d\udcfa: FOX",
-      "verified": true,
-      "faves": 343,
-      "secs": 12,
-      "game_id": "401873099",
-      "game_time": "Q1 8:30",
-      "play_key": "401873099:401873099577",
-      "played_at": "2026-12-06T18:25:46Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2129643681112272896/img/w4qmQLxxOvX3AW_l.jpg",
-      "published": "2026-12-06T18:26:59Z",
-      "video": "https://video.twimg.com/amplify_video/2129643681112272896/vid/avc1/1920x1080/l5G5drHPkg9TFTKc.mp4",
-      "author_name": "New Orleans Saints",
-      "avatar": "https://pbs.twimg.com/profile_images/2056742674477035520/4azt0iTz_normal.jpg",
-      "author_verified": true
-    },
-    {
       "url": "https://www.espn.com/video/clip/_/id/50704500/samaje-perine-plows-goal-line-bengals-td",
       "player": "Samaje Perine",
       "meta": "RB \u00b7 CIN",
@@ -228,23 +228,6 @@
       "video": "https://video.twimg.com/amplify_video/2129638199412834304/vid/avc1/1920x1080/lY4zWwwcxk2bSeE-.mp4",
       "author_name": "NFL",
       "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-      "author_verified": true
-    },
-    {
-      "url": "https://www.youtube.com/shorts/w_2JESJkMgk",
-      "player": "Cam Ward",
-      "meta": "QB \u00b7 TEN",
-      "date": "2026-12-06",
-      "author": "Titans",
-      "text": "Cam Ward's best plays from 3-TD, 292-yard game vs. Commanders | Week 13",
-      "verified": false,
-      "faves": 1464,
-      "secs": 167,
-      "poster": "https://i.ytimg.com/vi/w_2JESJkMgk/hqdefault.jpg",
-      "published": "2026-12-06T21:33:09Z",
-      "youtube": "w_2JESJkMgk",
-      "author_name": "Tennessee Titans",
-      "avatar": "",
       "author_verified": true
     }
   ]
