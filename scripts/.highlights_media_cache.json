@@ -6203,6 +6203,16 @@
   "published": "2026-12-15T03:53:05Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/a1bb1464-4cb7-4c24-a613-46ec8935303f/a1bb1464-4cb7-4c24-a613-46ec8935303f.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50785990/jakobi-meyers-scores-td-jaguars-continue-rout-steelers": {
+  "espn_game": "401873123",
+  "game_id": "401873123",
+  "game_time": "Q4 7:27",
+  "play_key": "401873123:4018731233402",
+  "played_at": "2026-12-15T03:45:51Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/b2a2202a-307e-4024-9df3-79459f51074f/b2a2202a-307e-4024-9df3-79459f51074f.jpg",
+  "published": "2026-12-15T04:02:17Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/b2a2202a-307e-4024-9df3-79459f51074f/b2a2202a-307e-4024-9df3-79459f51074f.mp4"
+ },
  "https://www.youtube.com/shorts/-3eIqRHdETk": {
   "game_id": "401873019",
   "game_time": "Q2 3:43",
@@ -8806,10 +8816,6 @@
   "youtube": "LetvwZlD1M8"
  },
  "https://www.youtube.com/shorts/LgxzOQthBZE": {
-  "game_id": "401873108",
-  "game_time": "Q1 10:28",
-  "play_key": "401873108:401873108375",
-  "played_at": "2026-12-08T01:27:48Z",
   "poster": "https://i.ytimg.com/vi/LgxzOQthBZE/hqdefault.jpg",
   "published": "2026-12-08T01:40:24Z",
   "youtube": "LgxzOQthBZE"
@@ -10918,10 +10924,6 @@
   "youtube": "emjILSWVrxA"
  },
  "https://www.youtube.com/shorts/emwCLm6k294": {
-  "game_id": "401873108",
-  "game_time": "Q1 13:32",
-  "play_key": "401873108:401873108116",
-  "played_at": "2026-12-08T01:17:58Z",
   "poster": "https://i.ytimg.com/vi/emwCLm6k294/hqdefault.jpg",
   "published": "2026-12-08T01:45:43Z",
   "youtube": "emwCLm6k294"
@@ -12292,6 +12294,11 @@
   "poster": "https://i.ytimg.com/vi/q_IuoCci8w0/hqdefault.jpg",
   "published": "2026-10-26T22:36:19Z",
   "youtube": "q_IuoCci8w0"
+ },
+ "https://www.youtube.com/shorts/qbEk0ps07yM": {
+  "poster": "https://i.ytimg.com/vi/qbEk0ps07yM/hqdefault.jpg",
+  "published": "2026-12-15T03:11:20Z",
+  "youtube": "qbEk0ps07yM"
  },
  "https://www.youtube.com/shorts/qbGeiIjJhYI": {
   "poster": "https://i.ytimg.com/vi/qbGeiIjJhYI/hqdefault.jpg",
@@ -15957,6 +15964,16 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2132683037414735872/img/1W4-QCTAPCguvkFJ.jpg",
   "published": "2026-12-15T03:47:31Z",
   "video": "https://video.twimg.com/amplify_video/2132683037414735872/vid/avc1/1920x1080/ayJn_EmLtxnwkH41.mp4"
+ },
+ "https://x.com/Jaguars/status/2132695819648213201": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132695046763720704/img/jQELa3JvySUbfDFG.jpg",
+  "published": "2026-12-15T04:34:41Z",
+  "video": "https://video.twimg.com/amplify_video/2132695046763720704/vid/avc1/1920x1080/zhrQynduCYmdel8U.mp4"
+ },
+ "https://x.com/Jaguars/status/2132702739385975171": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132701991335784448/img/XNstiFq9E9nWfsbP.jpg",
+  "published": "2026-12-15T05:02:11Z",
+  "video": "https://video.twimg.com/amplify_video/2132701991335784448/vid/avc1/1920x1080/3q9isKnulu6XOxQE.mp4"
  },
  "https://x.com/JamesCookMuse/status/2095517719374307408": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/1843002707139051520/img/WK7_x035YPNSDl7d.jpg?name=orig",
@@ -22609,6 +22626,16 @@
   "published": "2026-12-15T03:44:34Z",
   "video": "https://video.twimg.com/amplify_video/2132683037414735872/vid/avc1/1920x1080/ayJn_EmLtxnwkH41.mp4"
  },
+ "https://x.com/NFL/status/2132694609277186466": {
+  "poster": "https://pbs.twimg.com/media/HZjabhNaEAEU1aF.jpg",
+  "published": "2026-12-15T04:29:53Z",
+  "video": "https://video.twimg.com/amplify_video/2132694364510138368/vid/avc1/1080x1920/Lz496E8emHbWUPSR.mp4"
+ },
+ "https://x.com/NFL/status/2132695999672102946": {
+  "poster": "https://pbs.twimg.com/media/HZjbmzpaYAAAjRK.jpg",
+  "published": "2026-12-15T04:35:24Z",
+  "video": "https://video.twimg.com/amplify_video/2132695598604406784/vid/avc1/1080x1920/O2VB6L_86AXKA-xk.mp4"
+ },
  "https://x.com/NFLBrasil/status/2093514185812431184": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2093514163834269696/img/j7GWyppCmf8GOls3.jpg?name=orig",
   "video": "https://video.twimg.com/amplify_video/2093514163834269696/vid/avc1/1280x720/y5dLJwg1_3YNaVlG.mp4?tag=16"
@@ -23623,6 +23650,11 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2132275383198486528/img/qxULBashguOybp2x.jpg",
   "published": "2026-12-14T00:48:31Z",
   "video": "https://video.twimg.com/amplify_video/2132275383198486528/vid/avc1/1920x1080/7V95-NYPxcz6aSYc.mp4"
+ },
+ "https://x.com/NFLonFOX/status/2132602827038208499": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132602714328813568/img/N8tHTCFdQ6oRcNU-.jpg",
+  "published": "2026-12-14T22:25:10Z",
+  "video": "https://video.twimg.com/amplify_video/2132602714328813568/vid/avc1/1080x1920/Bc4Znf2vWefNGYVH.mp4"
  },
  "https://x.com/NFLonPrime/status/2090544447800946897": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2090544419824947200/img/IAqeOOBA6vJxNq06.jpg?name=orig",
