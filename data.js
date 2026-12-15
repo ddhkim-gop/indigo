@@ -4213,7 +4213,7 @@ window.__STATIC_DATA__ = {
           "weight": "220",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 42
         },
         {
@@ -4564,7 +4564,7 @@ window.__STATIC_DATA__ = {
           "weight": "218",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 65
         },
         {
@@ -5251,7 +5251,7 @@ window.__STATIC_DATA__ = {
           "weight": "231",
           "years_exp": 12,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 60
         },
         {
@@ -5893,7 +5893,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 7,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 130
         },
         {
@@ -6079,7 +6079,7 @@ window.__STATIC_DATA__ = {
           "weight": "224",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "search_rank": 125
         },
         {
@@ -7222,7 +7222,7 @@ window.__STATIC_DATA__ = {
           "weight": "209",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 44
         },
         {
@@ -11524,7 +11524,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Gregory Desrosiers Jr.",
           "position": "RB",
-          "team": null
+          "team": "LAC"
         }
       ],
       "faab": 0,
@@ -11545,7 +11545,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Gregory Desrosiers Jr.",
           "position": "RB",
-          "team": null
+          "team": "LAC"
         }
       ],
       "dropped": [
@@ -32285,99 +32285,99 @@ window.__STATIC_DATA__ = {
     "2026": [
       {
         "name": "willie425",
-        "wins": 10,
+        "wins": 11,
         "losses": 3,
         "ties": 0,
-        "pf": 1789.57,
-        "pa": 1464.93
+        "pf": 1898.16,
+        "pa": 1569.4
       },
       {
         "name": "Paul_Yoon",
-        "wins": 9,
+        "wins": 10,
         "losses": 4,
         "ties": 0,
-        "pf": 1876.36,
-        "pa": 1693.22
+        "pf": 2024.9,
+        "pa": 1792.73
+      },
+      {
+        "name": "jay0jay1jay2",
+        "wins": 10,
+        "losses": 4,
+        "ties": 0,
+        "pf": 1892.75,
+        "pa": 1730.18
       },
       {
         "name": "GibbyMyTD",
         "wins": 9,
-        "losses": 4,
+        "losses": 5,
         "ties": 0,
-        "pf": 1782.84,
-        "pa": 1565.86
-      },
-      {
-        "name": "jay0jay1jay2",
-        "wins": 9,
-        "losses": 4,
-        "ties": 0,
-        "pf": 1719.53,
-        "pa": 1599.83
+        "pf": 1905.96,
+        "pa": 1691.74
       },
       {
         "name": "cheigh",
-        "wins": 8,
+        "wins": 9,
         "losses": 5,
         "ties": 0,
-        "pf": 1568.67,
-        "pa": 1413.43
+        "pf": 1687.56,
+        "pa": 1514.38
       },
       {
         "name": "PattyMahomiee",
         "wins": 7,
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
-        "pf": 1567.56,
-        "pa": 1505.06
+        "pf": 1663.71,
+        "pa": 1609.06
       },
       {
         "name": "jamescho0829",
         "wins": 7,
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
-        "pf": 1501.53,
-        "pa": 1449.48
+        "pf": 1602.48,
+        "pa": 1568.37
       },
       {
         "name": "bsohn00",
         "wins": 6,
-        "losses": 7,
+        "losses": 8,
         "ties": 0,
-        "pf": 1392.7,
-        "pa": 1470.43
+        "pf": 1492.21,
+        "pa": 1618.97
       },
       {
         "name": "SeunghoSama",
         "wins": 6,
-        "losses": 7,
+        "losses": 8,
         "ties": 0,
-        "pf": 1343.41,
-        "pa": 1500.16
+        "pf": 1473.76,
+        "pa": 1673.38
       },
       {
         "name": "daevn",
-        "wins": 3,
+        "wins": 4,
         "losses": 10,
         "ties": 0,
-        "pf": 1360.64,
-        "pa": 1515.81
+        "pf": 1464.64,
+        "pa": 1611.96
       },
       {
         "name": "justinpark99",
         "wins": 3,
-        "losses": 10,
+        "losses": 11,
         "ties": 0,
-        "pf": 1141.51,
-        "pa": 1517.97
+        "pf": 1245.98,
+        "pa": 1626.56
       },
       {
         "name": "natepark99",
-        "wins": 1,
+        "wins": 2,
         "losses": 12,
         "ties": 0,
-        "pf": 1131.38,
-        "pa": 1479.52
+        "pf": 1257.26,
+        "pa": 1602.64
       }
     ]
   },
