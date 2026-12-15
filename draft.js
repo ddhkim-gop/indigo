@@ -1,5 +1,5 @@
-import { api } from "./dataService.js?v=202611051441";
-import { renderNav } from "./components/nav.js?v=202611051441";
+import { api } from "./dataService.js?v=202612141817";
+import { renderNav } from "./components/nav.js?v=202612141817";
 
 const PLAYER_PROFILES = {
   // 2026
