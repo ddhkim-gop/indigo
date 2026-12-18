@@ -5251,7 +5251,7 @@ window.__STATIC_DATA__ = {
           "weight": "231",
           "years_exp": 12,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "search_rank": 60
         },
         {
@@ -5471,6 +5471,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 49
         },
         {
+          "player_id": "12961",
+          "espn_id": null,
+          "name": "Ryan Fitzgerald",
+          "position": "K",
+          "team": "CAR",
+          "birth_date": "2000-08-13",
+          "college": "Florida State",
+          "height": "71",
+          "weight": "201",
+          "years_exp": 1,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 327
+        },
+        {
           "player_id": "13272",
           "espn_id": null,
           "name": "Carson Beck",
@@ -5651,21 +5666,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 11
         },
         {
-          "player_id": "5095",
-          "espn_id": 3051909,
-          "name": "Daniel Carlson",
-          "position": "K",
-          "team": "MIA",
-          "birth_date": "1995-01-23",
-          "college": "Auburn",
-          "height": "77",
-          "weight": "213",
-          "years_exp": 8,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 663
-        },
-        {
           "player_id": "6797",
           "espn_id": 4038941,
           "name": "Justin Herbert",
@@ -5726,11 +5726,11 @@ window.__STATIC_DATA__ = {
           "search_rank": 99
         },
         {
-          "player_id": "TEN",
+          "player_id": "NO",
           "espn_id": null,
-          "name": "Tennessee Titans",
+          "name": "New Orleans Saints",
           "position": "DEF",
-          "team": "TEN",
+          "team": "NO",
           "birth_date": null,
           "college": null,
           "height": null,
@@ -5893,7 +5893,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 7,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 130
         },
         {
@@ -8089,6 +8089,62 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 15,
+      "created": "Dec 17, 2026 • 5:55 PM PT",
+      "transaction_id": "1439469995997290496",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "natepark99"
+      ],
+      "added": [
+        {
+          "name": "Ryan Fitzgerald",
+          "position": "K",
+          "team": "CAR"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Daniel Carlson",
+          "position": "K",
+          "team": "MIA"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 15,
+      "created": "Dec 17, 2026 • 5:53 PM PT",
+      "transaction_id": "1439469687804002304",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "natepark99"
+      ],
+      "added": [
+        {
+          "name": "New Orleans Saints",
+          "position": "DEF",
+          "team": "NO"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Tennessee Titans",
+          "position": "DEF",
+          "team": "TEN"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 15,
