@@ -6138,7 +6138,7 @@ window.__STATIC_DATA__ = {
           "height": "71",
           "weight": "191",
           "years_exp": 1,
-          "status": "Inactive",
+          "status": "Active",
           "injury_status": "IR",
           "search_rank": 150
         },
