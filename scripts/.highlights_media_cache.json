@@ -6225,6 +6225,12 @@
   "published": "2026-12-15T05:09:01Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1215/ss_20261215_000902166_3791536/ss_20261215_000902166_3791536.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50809249/why-taylor-lewan-adam-schefter-counting-patrick-mahomes": {
+  "espn_game": "401873139",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_094711451_3794836/ss_20261217_094711451_3794836.jpg",
+  "published": "2026-12-17T14:47:10Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1217/ss_20261217_094711451_3794836/ss_20261217_094711451_3794836.mp4"
+ },
  "https://www.espn.com/video/clip/_/id/50814195/christian-mccaffrey-races-sideline-50-yard-td": {
   "espn_game": "401873124",
   "game_id": "401873124",
@@ -15138,6 +15144,33 @@
   "published": "2026-11-29T19:18:11Z",
   "video": "https://video.twimg.com/amplify_video/2127119869845843968/vid/avc1/1920x1080/pZkwojAiQp1Sb3o9.mp4"
  },
+ "https://x.com/Colts/status/2132190973169926239": {
+  "game_id": "401873114",
+  "game_time": "Q2 4:03",
+  "play_key": "401873114:4018731141725",
+  "played_at": "2026-12-13T19:06:56Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132190865875484672/img/R0f-9D4C0WP2nCgr.jpg",
+  "published": "2026-12-13T19:08:36Z",
+  "video": "https://video.twimg.com/amplify_video/2132190865875484672/vid/avc1/1920x1080/2BC-P3lj37IZxb3y.mp4"
+ },
+ "https://x.com/Colts/status/2132193365265416295": {
+  "game_id": "401873114",
+  "game_time": "Q2 0:47",
+  "play_key": "401873114:4018731141941",
+  "played_at": "2026-12-13T19:16:42Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132193119651143681/img/8YsHxtYo9x_FLwBe.jpg",
+  "published": "2026-12-13T19:18:07Z",
+  "video": "https://video.twimg.com/amplify_video/2132193119651143681/vid/avc1/1920x1080/XfaYjZCglj4Ki-ua.mp4"
+ },
+ "https://x.com/Colts/status/2132193810323255662": {
+  "game_id": "401873114",
+  "game_time": "Q2 0:47",
+  "play_key": "401873114:4018731141941",
+  "played_at": "2026-12-13T19:16:42Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132193687119474688/img/VyOL5RWPnLYY6Xuc.jpg",
+  "published": "2026-12-13T19:19:53Z",
+  "video": "https://video.twimg.com/amplify_video/2132193687119474688/vid/avc1/1920x1080/R20ijhv-bZ-xHHUz.mp4"
+ },
  "https://x.com/Colts/status/2132204708462813259": {
   "game_id": "401873114",
   "game_time": "Q3 9:13",
@@ -22966,6 +22999,29 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2133760114645778432/img/RKwijiMTo0iPf75R.jpg",
   "published": "2026-12-18T03:05:01Z",
   "video": "https://video.twimg.com/amplify_video/2133760114645778432/vid/avc1/1920x1080/UbKO8HRdtxkcJlU1.mp4"
+ },
+ "https://x.com/NFL/status/2134415395264311717": {
+  "game_id": "401873125",
+  "game_time": "Q1 1:03",
+  "play_key": "401873125:401873125699",
+  "played_at": "2026-12-19T22:25:47Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2134415149335486464/img/VPxEY9Kph0xJQOiD.jpg",
+  "published": "2026-12-19T22:27:40Z",
+  "video": "https://video.twimg.com/amplify_video/2134415149335486464/vid/avc1/1920x1080/Qn_t4PbMS3rjBY3b.mp4"
+ },
+ "https://x.com/NFL/status/2134417479946658215": {
+  "game_id": "401873125",
+  "game_time": "Q2 11:13",
+  "play_key": "401873125:401873125936",
+  "played_at": "2026-12-19T22:34:09Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2134417178741088256/img/GJwJlL_q6L9YFx4F.jpg",
+  "published": "2026-12-19T22:35:57Z",
+  "video": "https://video.twimg.com/amplify_video/2134417178741088256/vid/avc1/1920x1080/ivL4d9MTY2ab5Jba.mp4"
+ },
+ "https://x.com/NFL/status/2134417965781303767": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2134417248505004032/img/Jxv2UYIj_IJpcJs-.jpg",
+  "published": "2026-12-19T22:37:53Z",
+  "video": "https://video.twimg.com/amplify_video/2134417248505004032/vid/avc1/1920x1080/7TkD6RAxfnve3iRg.mp4"
  },
  "https://x.com/NFLBrasil/status/2093514185812431184": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2093514163834269696/img/j7GWyppCmf8GOls3.jpg?name=orig",
