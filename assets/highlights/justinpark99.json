@@ -4,6 +4,48 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/NFL/status/2134724063541215577",
+      "player": "Treylon Burks",
+      "meta": "WR \u00b7 WAS",
+      "date": "2026-12-20",
+      "author": "NFL",
+      "text": "Jayden Daniels to Treylon Burks for a TD!\n\nATLvsWAS on FOX/FOX One\nStream on @NFLPlus",
+      "verified": true,
+      "faves": 486,
+      "secs": 10,
+      "game_id": "401873127",
+      "game_time": "Q2 5:15",
+      "play_key": "401873127:4018731271346",
+      "played_at": "2026-12-20T18:53:21Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134723973955129344/img/7RYRTk2t2F64V73u.jpg",
+      "published": "2026-12-20T18:54:12Z",
+      "video": "https://video.twimg.com/amplify_video/2134723973955129344/vid/avc1/1920x1080/iRTdjrrr6ud7wuV8.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
+      "url": "https://www.youtube.com/shorts/Gc4qVPuQmMI",
+      "player": "Malik Willis",
+      "meta": "QB \u00b7 MIA",
+      "date": "2026-12-20",
+      "author": "MiamiDolphins",
+      "text": "Malik Willis \u27a1\ufe0f Kevin Coleman Jr | \ud83d\udcfa @NFLonFOX",
+      "verified": true,
+      "faves": 17,
+      "secs": 10,
+      "game_id": "401873133",
+      "game_time": "Q2 9:24",
+      "play_key": "401873133:4018731331204",
+      "played_at": "2026-12-20T18:50:17Z",
+      "poster": "https://i.ytimg.com/vi/Gc4qVPuQmMI/hqdefault.jpg",
+      "published": "2026-12-20T19:10:38Z",
+      "youtube": "Gc4qVPuQmMI",
+      "author_name": "Miami Dolphins",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50833043/kyle-monangai-goes-untouched-bears-td",
       "player": "Kyle Monangai",
       "meta": "RB \u00b7 CHI",
@@ -101,7 +143,7 @@
       "published": "2026-12-13T21:23:41Z",
       "video": "https://video.twimg.com/amplify_video/2101691549092380672/vid/avc1/1080x1350/2-GzIgv5SGIgIbxh.mp4",
       "author_name": "Tampa Bay Buccaneers",
-      "avatar": "",
+      "avatar": "https://pbs.twimg.com/profile_images/2130675260953329665/j92-vnPB_normal.jpg",
       "author_verified": true
     },
     {
@@ -183,7 +225,7 @@
       "published": "2026-12-13T19:03:23Z",
       "youtube": "Y4lnJDZAm9A",
       "author_name": "Tampa Bay Buccaneers",
-      "avatar": "",
+      "avatar": "https://pbs.twimg.com/profile_images/2130675260953329665/j92-vnPB_normal.jpg",
       "author_verified": true
     },
     {
