@@ -5221,7 +5221,7 @@ window.__STATIC_DATA__ = {
           "weight": "192",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "search_rank": 392
         },
         {
@@ -6139,7 +6139,7 @@ window.__STATIC_DATA__ = {
           "weight": "191",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 150
         },
         {
@@ -6214,7 +6214,7 @@ window.__STATIC_DATA__ = {
           "weight": "233",
           "years_exp": 8,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "search_rank": 10
         },
         {
@@ -6319,7 +6319,7 @@ window.__STATIC_DATA__ = {
           "weight": "170",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 33
         },
         {
@@ -6715,7 +6715,7 @@ window.__STATIC_DATA__ = {
           "weight": "225",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 122
         },
         {
@@ -7181,6 +7181,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 148
         },
         {
+          "player_id": "11762",
+          "espn_id": null,
+          "name": "Anthony Gould",
+          "position": "WR",
+          "team": "IND",
+          "birth_date": "2001-04-06",
+          "college": "Oregon State",
+          "height": "68",
+          "weight": "174",
+          "years_exp": 2,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 573
+        },
+        {
           "player_id": "11783",
           "espn_id": null,
           "name": "Ryan Flournoy",
@@ -7284,21 +7299,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": "Questionable",
           "search_rank": 456
-        },
-        {
-          "player_id": "4177",
-          "espn_id": 2991662,
-          "name": "Mack Hollins",
-          "position": "WR",
-          "team": "NE",
-          "birth_date": "1993-09-16",
-          "college": "North Carolina",
-          "height": "76",
-          "weight": "221",
-          "years_exp": 9,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 697
         },
         {
           "player_id": "421",
@@ -8089,6 +8089,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 15,
+      "created": "Dec 19, 2026 • 3:06 PM PT",
+      "transaction_id": "1440152420184227840",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "daevn"
+      ],
+      "added": [
+        {
+          "name": "Anthony Gould",
+          "position": "WR",
+          "team": "IND"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Mack Hollins",
+          "position": "WR",
+          "team": "NE"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 15,
@@ -14157,7 +14185,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jaleel McLaughlin",
           "position": "RB",
-          "team": null
+          "team": "LAC"
         }
       ],
       "faab": 0,
@@ -14541,7 +14569,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jaleel McLaughlin",
           "position": "RB",
-          "team": null
+          "team": "LAC"
         }
       ],
       "dropped": [
