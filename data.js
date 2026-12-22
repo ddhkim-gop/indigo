@@ -20442,7 +20442,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Darius Slayton",
           "position": "WR",
-          "team": null
+          "team": "MIN"
         }
       ],
       "faab": 0,
