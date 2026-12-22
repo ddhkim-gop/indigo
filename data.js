@@ -6128,21 +6128,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 179
         },
         {
-          "player_id": "12711",
-          "espn_id": null,
-          "name": "Tyler Loop",
-          "position": "K",
-          "team": "BAL",
-          "birth_date": "2001-08-04",
-          "college": "Arizona",
-          "height": "71",
-          "weight": "191",
-          "years_exp": 1,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 150
-        },
-        {
           "player_id": "13411",
           "espn_id": null,
           "name": "Zavion Thomas",
@@ -8089,6 +8074,28 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 15,
+      "created": "Dec 21, 2026 • 11:47 PM PT",
+      "transaction_id": "1441008352384524288",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "Paul_Yoon"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Tyler Loop",
+          "position": "K",
+          "team": "BAL"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 15,
