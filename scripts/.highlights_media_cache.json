@@ -6905,6 +6905,36 @@
   "published": "2026-12-21T03:41:52Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/b19a5227-284b-4a20-bdbb-5556e7be2ca4/b19a5227-284b-4a20-bdbb-5556e7be2ca4.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50853467/tommy-devito-finds-wide-open-eli-raridon-opening-patriots-td": {
+  "espn_game": "401873139",
+  "game_id": "401873139",
+  "game_time": "Q1 9:49",
+  "play_key": "401873139:401873139329",
+  "played_at": "2026-12-22T01:23:53Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/eac9f205b40b41aa8c55663a7a65942a1262/eac9f205b40b41aa8c55663a7a65942a1262.jpg",
+  "published": "2026-12-22T01:36:26Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/eac9f205-b40b-41aa-8c55-663a7a65942a/eac9f205-b40b-41aa-8c55-663a7a65942a.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50853556/kenneth-walker-iii-runs-a-chiefs-touchdown": {
+  "espn_game": "401873139",
+  "game_id": "401873139",
+  "game_time": "Q1 4:08",
+  "play_key": "401873139:401873139719",
+  "played_at": "2026-12-22T01:39:21Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/d2ad95678b24429f94b1f1da02ca3b7f1261/d2ad95678b24429f94b1f1da02ca3b7f1261.jpg",
+  "published": "2026-12-22T01:48:33Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/d2ad9567-8b24-429f-94b1-f1da02ca3b7f/d2ad9567-8b24-429f-94b1-f1da02ca3b7f.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50853739/kenneth-walker-iii-runs-again-put-chiefs-ahead": {
+  "espn_game": "401873139",
+  "game_id": "401873139",
+  "game_time": "Q2 8:51",
+  "play_key": "401873139:4018731391335",
+  "played_at": "2026-12-22T02:03:07Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1222/7e303824-eb43-4334-bcdd-9801e6ce49c8/7e303824-eb43-4334-bcdd-9801e6ce49c8.jpg",
+  "published": "2026-12-22T02:12:38Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/7e303824-eb43-4334-bcdd-9801e6ce49c8/7e303824-eb43-4334-bcdd-9801e6ce49c8.mp4"
+ },
  "https://www.youtube.com/shorts/-3eIqRHdETk": {
   "game_id": "401873019",
   "game_time": "Q2 3:43",
@@ -10321,6 +10351,11 @@
   "published": "2026-09-30T00:15:28Z",
   "youtube": "QTC-gd2bYM4"
  },
+ "https://www.youtube.com/shorts/QTRhDfCYYXA": {
+  "poster": "https://i.ytimg.com/vi/QTRhDfCYYXA/hqdefault.jpg",
+  "published": "2026-12-21T16:27:38Z",
+  "youtube": "QTRhDfCYYXA"
+ },
  "https://www.youtube.com/shorts/QVceyLAibT0": {
   "poster": "https://i.ytimg.com/vi/QVceyLAibT0/hqdefault.jpg",
   "published": "2026-12-01T18:30:17Z",
@@ -10330,6 +10365,11 @@
   "poster": "https://i.ytimg.com/vi/QW32umpZe6Y/hqdefault.jpg",
   "published": "2026-10-04T17:52:09Z",
   "youtube": "QW32umpZe6Y"
+ },
+ "https://www.youtube.com/shorts/QigtNdQu-hw": {
+  "poster": "https://i.ytimg.com/vi/QigtNdQu-hw/hqdefault.jpg",
+  "published": "2026-12-22T00:00:18Z",
+  "youtube": "QigtNdQu-hw"
  },
  "https://www.youtube.com/shorts/Ql5ebIR8x7Y": {
   "game_id": "401873038",
@@ -10671,6 +10711,15 @@
   "poster": "https://i.ytimg.com/vi/TR9nXMLXQ3U/hqdefault.jpg",
   "published": "2026-12-20T03:29:31Z",
   "youtube": "TR9nXMLXQ3U"
+ },
+ "https://www.youtube.com/shorts/TRdeFmGO8q0": {
+  "game_id": "401873139",
+  "game_time": "Q1 9:49",
+  "play_key": "401873139:401873139329",
+  "played_at": "2026-12-22T01:23:53Z",
+  "poster": "https://i.ytimg.com/vi/TRdeFmGO8q0/hqdefault.jpg",
+  "published": "2026-12-22T01:27:34Z",
+  "youtube": "TRdeFmGO8q0"
  },
  "https://www.youtube.com/shorts/TSqxb6U64b0": {
   "poster": "https://i.ytimg.com/vi/TSqxb6U64b0/hqdefault.jpg",
@@ -13153,6 +13202,11 @@
   "poster": "https://i.ytimg.com/vi/nDK3C6tqwHw/hqdefault.jpg",
   "published": "2026-12-21T00:00:59Z",
   "youtube": "nDK3C6tqwHw"
+ },
+ "https://www.youtube.com/shorts/nIXTuK5PKQA": {
+  "poster": "https://i.ytimg.com/vi/nIXTuK5PKQA/hqdefault.jpg",
+  "published": "2026-12-21T21:48:28Z",
+  "youtube": "nIXTuK5PKQA"
  },
  "https://www.youtube.com/shorts/nKtUzMOTabA": {
   "poster": "https://i.ytimg.com/vi/nKtUzMOTabA/hqdefault.jpg",
@@ -26529,6 +26583,15 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2131241986485075968/img/7uiiEMBJTiC6nj8k.jpg",
   "published": "2026-12-11T04:17:53Z",
   "video": "https://video.twimg.com/amplify_video/2131241986485075968/vid/avc1/1920x1080/sb9cj1c9hWVn_koH.mp4"
+ },
+ "https://x.com/Patriots/status/2135184821752082912": {
+  "game_id": "401873139",
+  "game_time": "Q1 9:49",
+  "play_key": "401873139:401873139329",
+  "played_at": "2026-12-22T01:23:53Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2135184678768250880/img/e6kpuuw0rB0V0QD8.jpg",
+  "published": "2026-12-22T01:25:05Z",
+  "video": "https://video.twimg.com/amplify_video/2135184678768250880/vid/avc1/1920x1080/lHKvVQrSgWG91k4N.mp4"
  },
  "https://x.com/Philouimette_/status/2098217922950783404": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2098216643352825856/img/o8BeyMqfmS6L3a4B.jpg?name=orig",
