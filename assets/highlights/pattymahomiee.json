@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.youtube.com/shorts/PIi1MjaSJmw",
+      "player": "Hunter Henry",
+      "meta": "TE \u00b7 NE",
+      "date": "2026-12-22",
+      "author": "Patriots",
+      "text": "HUNTER HENRY\u203c\ufe0f\u203c\ufe0f \ud83d\udcfaESPN #patriots #nfl #shorts",
+      "verified": true,
+      "faves": 158,
+      "secs": 10,
+      "game_id": "401873139",
+      "game_time": "Q4 0:08",
+      "play_key": "401873139:4018731394374",
+      "played_at": "2026-12-22T04:17:50Z",
+      "poster": "https://i.ytimg.com/vi/PIi1MjaSJmw/hqdefault.jpg",
+      "published": "2026-12-22T04:21:30Z",
+      "youtube": "PIi1MjaSJmw",
+      "author_name": "New England Patriots",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50853947/pat-mahomes-connects-travis-kelce-move-chains",
       "player": "Patrick Mahomes",
       "meta": "QB \u00b7 KC",
