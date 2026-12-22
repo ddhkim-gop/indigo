@@ -1,6 +1,6 @@
 {
   "team": "PattyMahomiee",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -47,7 +47,7 @@
       "meta": "QB \u00b7 DAL",
       "date": "2026-12-20",
       "author": "ESPN",
-      "text": "Live on CBS: Dak Prescott keeps it himself for a Cowboys TD",
+      "text": "Dak Prescott keeps it himself for a Cowboys TD",
       "verified": true,
       "faves": 0,
       "secs": 0,
@@ -75,7 +75,7 @@
       "game_time": "Q2 12:12",
       "play_key": "401873137:4018731371087",
       "played_at": "2026-12-20T22:05:26Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/2200f743-81a6-4048-b6cf-611f5b1ab728/2200f743-81a6-4048-b6cf-611f5b1ab728.jpg",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/2200f74381a64048b6cf611f5b1ab7281226/2200f74381a64048b6cf611f5b1ab7281226.jpg",
       "published": "2026-12-20T22:17:40Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/2200f743-81a6-4048-b6cf-611f5b1ab728/2200f743-81a6-4048-b6cf-611f5b1ab728.mp4"
     },
@@ -177,6 +177,21 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/a1bb1464-4cb7-4c24-a613-46ec8935303f/a1bb1464-4cb7-4c24-a613-46ec8935303f.jpg",
       "published": "2026-12-15T03:53:05Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/a1bb1464-4cb7-4c24-a613-46ec8935303f/a1bb1464-4cb7-4c24-a613-46ec8935303f.mp4"
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50843289/george-pickens-rises-filthy-snag-two-defenders",
+      "player": "George Pickens",
+      "meta": "WR \u00b7 DAL",
+      "date": "2026-12-21",
+      "author": "ESPN",
+      "text": "George Pickens rises for a filthy snag over two defenders. George Pickens rises for a filthy snag over two defenders ",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873136",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1221/402e6a61-5c87-43cb-9946-225c91b4af78/402e6a61-5c87-43cb-9946-225c91b4af78.jpg",
+      "published": "2026-12-21T00:29:04Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/402e6a61-5c87-43cb-9946-225c91b4af78/402e6a61-5c87-43cb-9946-225c91b4af78.mp4"
     },
     {
       "url": "https://x.com/NFL/status/2134471129146544188",
