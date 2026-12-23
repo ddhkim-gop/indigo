@@ -3667,7 +3667,7 @@ window.__STATIC_DATA__ = {
           "weight": "195",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Doubtful",
           "search_rank": 32
         },
         {
@@ -6950,21 +6950,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 46
         },
         {
-          "player_id": "2359",
-          "espn_id": 2576336,
-          "name": "Ameer Abdullah",
-          "position": "RB",
-          "team": "JAX",
-          "birth_date": "1993-06-13",
-          "college": "Nebraska",
-          "height": "69",
-          "weight": "203",
-          "years_exp": 11,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 599
-        },
-        {
           "player_id": "4039",
           "espn_id": 2977187,
           "name": "Cooper Kupp",
@@ -6978,6 +6963,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 196
+        },
+        {
+          "player_id": "4177",
+          "espn_id": 2991662,
+          "name": "Mack Hollins",
+          "position": "WR",
+          "team": "NE",
+          "birth_date": "1993-09-16",
+          "college": "North Carolina",
+          "height": "76",
+          "weight": "221",
+          "years_exp": 9,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 697
         },
         {
           "player_id": "4993",
@@ -7678,7 +7678,7 @@ window.__STATIC_DATA__ = {
           "weight": "250",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "IR",
           "search_rank": 97
         },
         {
@@ -8059,6 +8059,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 23, 2026 • 8:05 AM PT",
+      "transaction_id": "1441495954195746816",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "bsohn00"
+      ],
+      "added": [
+        {
+          "name": "Mack Hollins",
+          "position": "WR",
+          "team": "NE"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Ameer Abdullah",
+          "position": "RB",
+          "team": "JAX"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 16,
