@@ -1,6 +1,6 @@
 {
   "team": "daevn",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -40,6 +40,27 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/4116eb5e-742b-4a4f-ae6a-71a9510705e0/4116eb5e-742b-4a4f-ae6a-71a9510705e0.jpg",
       "published": "2026-12-20T23:44:52Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/4116eb5e-742b-4a4f-ae6a-71a9510705e0/4116eb5e-742b-4a4f-ae6a-71a9510705e0.mp4"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/mR1NsPwu2vk",
+      "player": "Jahan Dotson",
+      "meta": "WR \u00b7 ATL",
+      "date": "2026-12-20",
+      "author": "AtlantaFalcons",
+      "text": "Jahan Dotson gets the WIDE open TD \ud83d\ude31 FOX | NFL+ #nfl #atlantafalcons",
+      "verified": true,
+      "faves": 15,
+      "secs": 14,
+      "game_id": "401873127",
+      "game_time": "Q3 0:58",
+      "play_key": "401873127:4018731272815",
+      "played_at": "2026-12-20T20:05:35Z",
+      "poster": "https://i.ytimg.com/vi/mR1NsPwu2vk/hqdefault.jpg",
+      "published": "2026-12-20T20:14:02Z",
+      "youtube": "mR1NsPwu2vk",
+      "author_name": "Atlanta Falcons",
+      "avatar": "",
+      "author_verified": true
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50839591/kyle-pitts-sr-1st-catch-game-td-grab",
