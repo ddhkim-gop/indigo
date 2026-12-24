@@ -28,7 +28,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: scripts/players_cache.json
-          key: sleeper-players-${{ hashFiles('scripts/players_cache.json') }}
+          key: sleeper-players-${{ github.run_id }}
           restore-keys: |
             sleeper-players-
 
@@ -48,7 +48,7 @@ jobs:
             python3 scripts/refresh_transactions.py || refresh_status=$?
             case "$refresh_status" in
               0) ;;
-              1) echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0 ;;
+              3) echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0 ;;
               *) exit "$refresh_status" ;;
             esac
 
