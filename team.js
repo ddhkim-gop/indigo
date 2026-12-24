@@ -1,5 +1,5 @@
-import { api } from "./dataService.js?v=202612240018";
-import { renderNav } from "./components/nav.js?v=202612240018";
+import { api, SEASONS, SEASONS_DESC, COMPLETED, CURRENT } from "./dataService.js?v=202612240122";
+import { renderNav } from "./components/nav.js?v=202612240122";
 
 renderNav();
 
@@ -36,19 +36,16 @@ async function init() {
 
     try {
         const [rosters, leagueUsers, tradedPicks, allTransactions, seasonHistory,
-               draft2023, draft2024, draft2025, draft2026, playerValues] = await Promise.all([
-            api.getRosters("2026"),
+               draftsByYear, playerValues] = await Promise.all([
+            api.getRosters(CURRENT),
             api.getLeagueUsers(),
             api.getTradedPicks(),
             api.getTransactions(),
             api.getSeasonHistory(),
-            api.getDraft("2023"),
-            api.getDraft("2024"),
-            api.getDraft("2025"),
-            api.getDraft("2026"),
+            Promise.all(SEASONS.map(y => api.getDraft(y).catch(() => []))),
             api.getPlayerValues(),
         ]);
-        const draftByYear = { "2023": draft2023, "2024": draft2024, "2025": draft2025, "2026": draft2026 };
+        const draftByYear = Object.fromEntries(SEASONS.map((y, i) => [y, draftsByYear[i]]));
 
         // Avatar
         (leagueUsers || []).forEach(u => {
@@ -59,7 +56,7 @@ async function init() {
         const accent = accentFor(teamName);
 
         // ── Compute cross-season stats ────────────────────────────────────────
-        const HIST_YEARS = ["2025"];
+        const HIST_YEARS = COMPLETED;
         let totalRegWins = 0, totalRegLosses = 0;
         let playoffApps = 0, championships = 0, firstRdByes = 0;
         let playoffWins = 0, playoffLosses = 0;
@@ -93,7 +90,7 @@ async function init() {
         }
 
         // Trades by season
-        ["2025","2026"].forEach(yr => {
+        SEASONS.forEach(yr => {
             tradesBySeason[yr] = allTransactions.filter(tx =>
                 tx.type === "trade" && tx.season === yr &&
                 (tx.teams || []).includes(teamName)
@@ -103,7 +100,7 @@ async function init() {
 
         // Transactions (non-trade: waiver + FA) by season
         const txBySeason = {};
-        ["2025","2026"].forEach(yr => {
+        SEASONS.forEach(yr => {
             txBySeason[yr] = allTransactions.filter(tx =>
                 (tx.type === "waiver" || tx.type === "free_agent") &&
                 tx.season === yr && tx.status === "complete" &&
@@ -114,7 +111,7 @@ async function init() {
 
         // Transaction rank per season
         const txRankBySeason = {};
-        ["2025","2026"].forEach(yr => {
+        SEASONS.forEach(yr => {
             const counts = {};
             allTransactions.filter(tx =>
                 (tx.type === "waiver" || tx.type === "free_agent") &&
@@ -210,7 +207,7 @@ async function init() {
 
         // Trade rank per season
         const tradeRankBySeason = {};
-        ["2025","2026"].forEach(yr => {
+        SEASONS.forEach(yr => {
             const teamTradeCounts = {};
             allTransactions.filter(tx => tx.type === "trade" && tx.season === yr)
                 .forEach(tx => { (tx.teams || []).forEach(t => { teamTradeCounts[t] = (teamTradeCounts[t]||0) + 0.5; }); });
@@ -222,7 +219,7 @@ async function init() {
 
         // Transaction bars
         const maxTx = Math.max(...Object.values(txBySeason), 1);
-        const txBars = ["2026","2025"].map(yr => {
+        const txBars = SEASONS_DESC.map(yr => {
             const n = txBySeason[yr] || 0;
             const pct = Math.round(n / maxTx * 100);
             const rank = txRankBySeason[yr];
@@ -239,7 +236,7 @@ async function init() {
 
         // Trade bars
         const maxTrades = Math.max(...Object.values(tradesBySeason), 1);
-        const tradeBars = ["2026","2025"].map(yr => {
+        const tradeBars = SEASONS_DESC.map(yr => {
             const n = tradesBySeason[yr] || 0;
             const pct = Math.round(n / maxTrades * 100);
             const rank = tradeRankBySeason[yr];
@@ -403,10 +400,10 @@ async function init() {
         function buildDraftYearHtml(year) {
             const allPicks = (draftByYear[year] || []).filter(p => p.picked_by === teamName);
             if (!allPicks.length) return `<div style="color:#5a6070;font-size:13px;padding:12px 0;">No picks in this draft.</div>`;
-            const isStartup = year === "2023";
+            const isStartup = year === SEASONS[0];
             const totalTeams = 12;
             const revisitYear = parseInt(year) + 2;
-            const canRevisit = revisitYear <= 2026; // current season
+            const canRevisit = revisitYear <= +CURRENT; // current season
 
             // Group by round
             const byRound = {};
@@ -495,7 +492,7 @@ async function init() {
                 : `${pickRows}${recapCard}${revisitedHtml}`;
         }
 
-        const draftYears = ["2026","2025"];
+        const draftYears = SEASONS_DESC;
         const activeYears = draftYears.filter(yr => (draftByYear[yr]||[]).some(p => p.picked_by === teamName));
 
         const draftSections = activeYears.map((yr, i) =>
@@ -510,11 +507,11 @@ async function init() {
         const draftSummaryRows = draftYears.map(yr => {
             const allPicks = (draftByYear[yr] || []).filter(p => p.picked_by === teamName);
             if (!allPicks.length) return '';
-            const isStartup = yr === "2023";
+            const isStartup = yr === SEASONS[0];
             const score = recapScore(allPicks, isStartup);
             const scoreColor = score >= 7 ? "#3ecf8e" : score >= 5 ? "#f6ad55" : "#e74c82";
             const revisitYear = parseInt(yr) + 2;
-            const canRevisit = revisitYear <= 2026;
+            const canRevisit = revisitYear <= +CURRENT;
             const grade = canRevisit ? revisitedGrade(allPicks) : null;
             const onRosterCnt = allPicks.filter(p => playerStatus(p.player) === "roster").length;
             const retentionPct = Math.round(onRosterCnt / allPicks.length * 100);

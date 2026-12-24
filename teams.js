@@ -1,7 +1,7 @@
-import { api } from "./dataService.js?v=202612240018";
-import { renderNav } from "./components/nav.js?v=202612240018";
+import { api, SEASONS, SEASONS_DESC, COMPLETED, CURRENT, yearOptions } from "./dataService.js?v=202612240122";
+import { renderNav } from "./components/nav.js?v=202612240122";
 
-const YEARS = ["2025", "2026"];
+const YEARS = SEASONS;
 const FUTURE_YEARS = [];
 const ROUNDS = [1, 2, 3];
 const POS_ORDER = ["QB", "RB", "WR", "TE", "K", "DEF"];
@@ -54,16 +54,18 @@ const POS_COLORS = {
 function posColor(pos) { return POS_COLORS[(pos||"").toUpperCase()] || "#5a6070"; }
 
 function playerValueScore(p) {
-    // Sort by 2025 pts_half_ppr desc; fallback to 2024, then 0
+    // Sort by the most recent season's points, walking back through earlier years
     const pid = p.player_id;
-    if (statsCache["2025"]?.[pid]?.pts_half_ppr > 0) return statsCache["2025"][pid].pts_half_ppr;
-    if (statsCache["2024"]?.[pid]?.pts_half_ppr > 0) return statsCache["2024"][pid].pts_half_ppr;
+    for (const yr of SEASONS_DESC) {
+        const v = statsCache[yr]?.[pid]?.pts_half_ppr;
+        if (v > 0) return v;
+    }
     return 0;
 }
 
 function posRankStr(p) {
     const pid = p.player_id;
-    for (const yr of ["2025"]) {
+    for (const yr of COMPLETED) {
         const s = statsCache[yr]?.[pid];
         if (s?.rank > 0) return `${s.position || p.position}${s.rank}`;
     }
@@ -84,7 +86,7 @@ async function init() {
     container.innerHTML = `<div style="color:#8b9099;padding:20px;">Loading...</div>`;
 
     const [rosters, tradedPicks, leagueUsers, txData, playerValues] = await Promise.all([
-        api.getRosters("2026"),
+        api.getRosters(CURRENT),
         api.getTradedPicks(),
         api.getLeagueUsers(),
         api.getTransactions(),
@@ -625,7 +627,7 @@ async function openPopover(element, player) {
             const gtdPct = pv.total_value ? Math.round((pv.guaranteed / pv.total_value) * 100) : null;
             const yrs = pv.years || '?';
             const span = pv.year_signed ? `${yrs} yr (${pv.year_signed}–${pv.year_end})` : `${yrs} yr`;
-            const curYear = 2026;
+            const curYear = +CURRENT;
             const remYrs = pv.year_end ? Math.max(0, pv.year_end - curYear + 1) : null;
             const remMoney = (remYrs !== null && pv.apy) ? pv.apy * remYrs : null;
             const remStr = remMoney !== null ? `${fmt(remMoney)}<span style="font-size:10px;color:#5a6070;font-weight:400;margin-left:4px;">(${remYrs} yr${remYrs !== 1 ? 's' : ''})</span>` : '—';
@@ -652,7 +654,7 @@ async function openPopover(element, player) {
                     <div style="font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:#5a6070;font-weight:700;">Career</div>
                     <select id="pc-stats-year" style="background:#252830;border:1px solid #2d3139;border-radius:6px;color:#f0f1f3;font-size:12px;padding:3px 8px;cursor:pointer;">
                         <option value="all">All</option>
-                        <option value="2025">2025</option>
+                        ${yearOptions()}
                     </select>
                 </div>
                 <div id="pc-stats-body"><div style="color:#5a6070;font-size:12px;">Loading...</div></div>
@@ -661,7 +663,7 @@ async function openPopover(element, player) {
                 <div style="display:flex;align-items:center;gap:8px;margin-bottom:10px;">
                     <div style="font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:#5a6070;font-weight:700;">Season</div>
                     <select id="pc-gamelog-year" style="background:#252830;border:1px solid #2d3139;border-radius:6px;color:#f0f1f3;font-size:12px;padding:3px 8px;cursor:pointer;">
-                        <option value="2025">2025</option>
+                        ${yearOptions()}
                     </select>
                 </div>
                 <div id="pc-gamelog-body"><div style="color:#5a6070;font-size:12px;">Loading...</div></div>

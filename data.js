@@ -139,8 +139,8 @@ window.__STATIC_DATA__ = {
         "player": "Brian Thomas",
         "position": "WR",
         "team": "JAX",
-        "picked_by": "seunghosama",
-        "original_owner": "seunghosama",
+        "picked_by": "SeunghoSama",
+        "original_owner": "SeunghoSama",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2002-10-08"
@@ -151,8 +151,8 @@ window.__STATIC_DATA__ = {
         "player": "Ladd McConkey",
         "position": "WR",
         "team": "LAC",
-        "picked_by": "seunghosama",
-        "original_owner": "seunghosama",
+        "picked_by": "SeunghoSama",
+        "original_owner": "SeunghoSama",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2001-11-11"
@@ -427,8 +427,8 @@ window.__STATIC_DATA__ = {
         "player": "RJ Harvey",
         "position": "RB",
         "team": "DEN",
-        "picked_by": "seunghosama",
-        "original_owner": "seunghosama",
+        "picked_by": "SeunghoSama",
+        "original_owner": "SeunghoSama",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2001-02-04"
@@ -439,8 +439,8 @@ window.__STATIC_DATA__ = {
         "player": "Joe Burrow",
         "position": "QB",
         "team": "CIN",
-        "picked_by": "seunghosama",
-        "original_owner": "seunghosama",
+        "picked_by": "SeunghoSama",
+        "original_owner": "SeunghoSama",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1996-12-10"
@@ -715,8 +715,8 @@ window.__STATIC_DATA__ = {
         "player": "Tyreek Hill",
         "position": "WR",
         "team": "MIA",
-        "picked_by": "seunghosama",
-        "original_owner": "seunghosama",
+        "picked_by": "SeunghoSama",
+        "original_owner": "SeunghoSama",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1994-03-01"
@@ -727,8 +727,8 @@ window.__STATIC_DATA__ = {
         "player": "Ricky Pearsall",
         "position": "WR",
         "team": "SF",
-        "picked_by": "seunghosama",
-        "original_owner": "seunghosama",
+        "picked_by": "SeunghoSama",
+        "original_owner": "SeunghoSama",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2000-09-09"
@@ -1003,8 +1003,8 @@ window.__STATIC_DATA__ = {
         "player": "Tucker Kraft",
         "position": "TE",
         "team": "GB",
-        "picked_by": "seunghosama",
-        "original_owner": "seunghosama",
+        "picked_by": "SeunghoSama",
+        "original_owner": "SeunghoSama",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2000-11-03"
@@ -1015,8 +1015,8 @@ window.__STATIC_DATA__ = {
         "player": "Trey Benson",
         "position": "RB",
         "team": "ARI",
-        "picked_by": "seunghosama",
-        "original_owner": "seunghosama",
+        "picked_by": "SeunghoSama",
+        "original_owner": "SeunghoSama",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2002-07-23"
@@ -1291,8 +1291,8 @@ window.__STATIC_DATA__ = {
         "player": "Michael Pittman",
         "position": "WR",
         "team": "IND",
-        "picked_by": "seunghosama",
-        "original_owner": "seunghosama",
+        "picked_by": "SeunghoSama",
+        "original_owner": "SeunghoSama",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1997-10-05"
@@ -1303,8 +1303,8 @@ window.__STATIC_DATA__ = {
         "player": "Tank Bigsby",
         "position": "RB",
         "team": "JAX",
-        "picked_by": "seunghosama",
-        "original_owner": "seunghosama",
+        "picked_by": "SeunghoSama",
+        "original_owner": "SeunghoSama",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2002-08-30"
@@ -1579,8 +1579,8 @@ window.__STATIC_DATA__ = {
         "player": "Denver Broncos",
         "position": "DEF",
         "team": "DEN",
-        "picked_by": "seunghosama",
-        "original_owner": "seunghosama",
+        "picked_by": "SeunghoSama",
+        "original_owner": "SeunghoSama",
         "traded": false,
         "is_keeper": false,
         "birth_date": null
@@ -1591,8 +1591,8 @@ window.__STATIC_DATA__ = {
         "player": "Cam Little",
         "position": "K",
         "team": "JAX",
-        "picked_by": "seunghosama",
-        "original_owner": "seunghosama",
+        "picked_by": "SeunghoSama",
+        "original_owner": "SeunghoSama",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2003-08-17"
@@ -1867,8 +1867,8 @@ window.__STATIC_DATA__ = {
         "player": "Jaxson Dart",
         "position": "QB",
         "team": "NYG",
-        "picked_by": "seunghosama",
-        "original_owner": "seunghosama",
+        "picked_by": "SeunghoSama",
+        "original_owner": "SeunghoSama",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2003-05-13"
@@ -1879,8 +1879,8 @@ window.__STATIC_DATA__ = {
         "player": "Cade Otton",
         "position": "TE",
         "team": "TB",
-        "picked_by": "seunghosama",
-        "original_owner": "seunghosama",
+        "picked_by": "SeunghoSama",
+        "original_owner": "SeunghoSama",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1999-04-15"
@@ -2155,8 +2155,8 @@ window.__STATIC_DATA__ = {
         "player": "Kendre Miller",
         "position": "RB",
         "team": "NO",
-        "picked_by": "seunghosama",
-        "original_owner": "seunghosama",
+        "picked_by": "SeunghoSama",
+        "original_owner": "SeunghoSama",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2002-06-11"
@@ -2167,8 +2167,8 @@ window.__STATIC_DATA__ = {
         "player": "DeMario Douglas",
         "position": "WR",
         "team": "NE",
-        "picked_by": "seunghosama",
-        "original_owner": "seunghosama",
+        "picked_by": "SeunghoSama",
+        "original_owner": "SeunghoSama",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2000-12-08"
@@ -2443,8 +2443,8 @@ window.__STATIC_DATA__ = {
         "player": "Keenan Allen",
         "position": "WR",
         "team": "LAC",
-        "picked_by": "seunghosama",
-        "original_owner": "seunghosama",
+        "picked_by": "SeunghoSama",
+        "original_owner": "SeunghoSama",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1992-04-27"
@@ -2455,8 +2455,8 @@ window.__STATIC_DATA__ = {
         "player": "Keaton Mitchell",
         "position": "RB",
         "team": "BAL",
-        "picked_by": "seunghosama",
-        "original_owner": "seunghosama",
+        "picked_by": "SeunghoSama",
+        "original_owner": "SeunghoSama",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2002-01-17"
@@ -2731,8 +2731,8 @@ window.__STATIC_DATA__ = {
         "player": "Theo Johnson",
         "position": "TE",
         "team": "NYG",
-        "picked_by": "seunghosama",
-        "original_owner": "seunghosama",
+        "picked_by": "SeunghoSama",
+        "original_owner": "SeunghoSama",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2001-02-26"
@@ -2743,8 +2743,8 @@ window.__STATIC_DATA__ = {
         "player": "Jalen Milroe",
         "position": "QB",
         "team": "SEA",
-        "picked_by": "seunghosama",
-        "original_owner": "seunghosama",
+        "picked_by": "SeunghoSama",
+        "original_owner": "SeunghoSama",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2002-12-13"
@@ -3019,8 +3019,8 @@ window.__STATIC_DATA__ = {
         "player": "Michael Wilson",
         "position": "WR",
         "team": "ARI",
-        "picked_by": "seunghosama",
-        "original_owner": "seunghosama",
+        "picked_by": "SeunghoSama",
+        "original_owner": "SeunghoSama",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2000-02-23"
@@ -3031,8 +3031,8 @@ window.__STATIC_DATA__ = {
         "player": "Tre Tucker",
         "position": "WR",
         "team": "LV",
-        "picked_by": "seunghosama",
-        "original_owner": "seunghosama",
+        "picked_by": "SeunghoSama",
+        "original_owner": "SeunghoSama",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2001-03-08"
@@ -3213,9 +3213,9 @@ window.__STATIC_DATA__ = {
         "player": "Makai Lemon",
         "position": "WR",
         "team": "PHI",
-        "picked_by": "seunghosama",
-        "original_owner": "seunghosama",
-        "traded": false,
+        "picked_by": "natepark99",
+        "original_owner": "SeunghoSama",
+        "traded": true,
         "is_keeper": false,
         "birth_date": "2004-06-02"
       },
@@ -3225,9 +3225,9 @@ window.__STATIC_DATA__ = {
         "player": "Jadarian Price",
         "position": "RB",
         "team": "SEA",
-        "picked_by": "justinpark99",
+        "picked_by": "SeunghoSama",
         "original_owner": "justinpark99",
-        "traded": false,
+        "traded": true,
         "is_keeper": false,
         "birth_date": "2003-10-09"
       },
@@ -3237,9 +3237,9 @@ window.__STATIC_DATA__ = {
         "player": "KC Concepcion",
         "position": "WR",
         "team": "CLE",
-        "picked_by": "GibbyMyTD",
+        "picked_by": "natepark99",
         "original_owner": "GibbyMyTD",
-        "traded": false,
+        "traded": true,
         "is_keeper": false,
         "birth_date": "2004-09-23"
       },
@@ -3285,9 +3285,9 @@ window.__STATIC_DATA__ = {
         "player": "Denzel Boston",
         "position": "WR",
         "team": "CLE",
-        "picked_by": "PattyMahomiee",
+        "picked_by": "bsohn00",
         "original_owner": "PattyMahomiee",
-        "traded": false,
+        "traded": true,
         "is_keeper": false,
         "birth_date": "2003-12-06"
       },
@@ -3309,9 +3309,9 @@ window.__STATIC_DATA__ = {
         "player": "De'Zhaun Stribling",
         "position": "WR",
         "team": "SF",
-        "picked_by": "willie425",
+        "picked_by": "SeunghoSama",
         "original_owner": "willie425",
-        "traded": false,
+        "traded": true,
         "is_keeper": false,
         "birth_date": "2002-12-18"
       },
@@ -3333,9 +3333,9 @@ window.__STATIC_DATA__ = {
         "player": "Antonio Williams",
         "position": "WR",
         "team": "WAS",
-        "picked_by": "Paul_Yoon",
+        "picked_by": "SeunghoSama",
         "original_owner": "Paul_Yoon",
-        "traded": false,
+        "traded": true,
         "is_keeper": false,
         "birth_date": "2004-07-14"
       },
@@ -3357,9 +3357,9 @@ window.__STATIC_DATA__ = {
         "player": "Kaytron Allen",
         "position": "RB",
         "team": "WAS",
-        "picked_by": "seunghosama",
-        "original_owner": "seunghosama",
-        "traded": false,
+        "picked_by": "justinpark99",
+        "original_owner": "SeunghoSama",
+        "traded": true,
         "is_keeper": false,
         "birth_date": "2003-01-08"
       },
@@ -3381,9 +3381,9 @@ window.__STATIC_DATA__ = {
         "player": "Elijah Sarratt",
         "position": "WR",
         "team": "BAL",
-        "picked_by": "GibbyMyTD",
+        "picked_by": "bsohn00",
         "original_owner": "GibbyMyTD",
-        "traded": false,
+        "traded": true,
         "is_keeper": false,
         "birth_date": "2003-05-28"
       },
@@ -3405,9 +3405,9 @@ window.__STATIC_DATA__ = {
         "player": "Germie Bernard",
         "position": "WR",
         "team": "PIT",
-        "picked_by": "jay0jay1jay2",
+        "picked_by": "bsohn00",
         "original_owner": "jay0jay1jay2",
-        "traded": false,
+        "traded": true,
         "is_keeper": false,
         "birth_date": "2003-12-02"
       },
@@ -3441,9 +3441,9 @@ window.__STATIC_DATA__ = {
         "player": "Malachi Fields",
         "position": "WR",
         "team": "NYG",
-        "picked_by": "cheigh",
+        "picked_by": "natepark99",
         "original_owner": "cheigh",
-        "traded": false,
+        "traded": true,
         "is_keeper": false,
         "birth_date": "2003-08-26"
       },
@@ -3453,9 +3453,9 @@ window.__STATIC_DATA__ = {
         "player": "Nicholas Singleton",
         "position": "RB",
         "team": "TEN",
-        "picked_by": "willie425",
+        "picked_by": "SeunghoSama",
         "original_owner": "willie425",
-        "traded": false,
+        "traded": true,
         "is_keeper": false,
         "birth_date": "2004-01-06"
       },
@@ -3501,9 +3501,9 @@ window.__STATIC_DATA__ = {
         "player": "Ty Simpson",
         "position": "QB",
         "team": "LAR",
-        "picked_by": "seunghosama",
-        "original_owner": "seunghosama",
-        "traded": false,
+        "picked_by": "jay0jay1jay2",
+        "original_owner": "SeunghoSama",
+        "traded": true,
         "is_keeper": false,
         "birth_date": "2002-12-21"
       },
@@ -3597,9 +3597,9 @@ window.__STATIC_DATA__ = {
         "player": "Kevin Coleman",
         "position": "WR",
         "team": "MIA",
-        "picked_by": "willie425",
+        "picked_by": "PattyMahomiee",
         "original_owner": "willie425",
-        "traded": false,
+        "traded": true,
         "is_keeper": false,
         "birth_date": "2003-09-10"
       }
@@ -8012,12 +8012,12 @@ window.__STATIC_DATA__ = {
     {
       "user_id": "1136281197090480128",
       "username": "PattyMahomiee",
-      "avatar_url": "https://sleepercdn.com/avatars/thumbs/3aa819d83da90fd1ad68deaec5b9d4ac",
+      "avatar_url": "https://sleepercdn.com/avatars/thumbs/9756ce85c93f2faa0e566e3b0200d32f",
       "is_active": true
     },
     {
       "user_id": "1149789244035219456",
-      "username": "seunghosama",
+      "username": "SeunghoSama",
       "avatar_url": "https://sleepercdn.com/avatars/thumbs/4b497865b72cac32f7c250f948326a9c",
       "is_active": true
     },
@@ -8048,7 +8048,7 @@ window.__STATIC_DATA__ = {
     {
       "user_id": "1267141287522357248",
       "username": "daevn",
-      "avatar_url": "https://sleepercdn.com/avatars/thumbs/d55d1f7075eda01948318de4af616075",
+      "avatar_url": "https://sleepercdn.com/avatars/thumbs/18c41d9ea4889ec3129db1fb2d1b9694",
       "is_active": true
     },
     {
@@ -22185,7 +22185,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -22791,7 +22791,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -23063,7 +23063,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -23091,7 +23091,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -23487,7 +23487,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -23509,7 +23509,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -23609,7 +23609,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -23693,7 +23693,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [],
       "dropped": [
@@ -23843,7 +23843,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -24049,7 +24049,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -24183,7 +24183,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -24205,7 +24205,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -24474,7 +24474,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -24930,7 +24930,7 @@ window.__STATIC_DATA__ = {
       "type": "trade",
       "status": "complete",
       "teams": [
-        "seunghosama",
+        "SeunghoSama",
         "GibbyMyTD"
       ],
       "assets_received": {
@@ -24941,7 +24941,7 @@ window.__STATIC_DATA__ = {
             "team": "SF"
           }
         ],
-        "seunghosama": [
+        "SeunghoSama": [
           {
             "name": "$50 FAAB",
             "position": "FAAB",
@@ -25136,7 +25136,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -25164,7 +25164,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -25929,7 +25929,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -25951,7 +25951,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -25973,7 +25973,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -25995,7 +25995,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -26017,7 +26017,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -26117,7 +26117,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -26217,7 +26217,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -26396,7 +26396,7 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "PattyMahomiee",
-        "seunghosama"
+        "SeunghoSama"
       ],
       "assets_received": {
         "PattyMahomiee": [
@@ -26421,7 +26421,7 @@ window.__STATIC_DATA__ = {
             "team": "ARI"
           }
         ],
-        "seunghosama": [
+        "SeunghoSama": [
           {
             "name": "Matthew Golden",
             "position": "WR",
@@ -26477,7 +26477,7 @@ window.__STATIC_DATA__ = {
       "type": "trade",
       "status": "complete",
       "teams": [
-        "seunghosama",
+        "SeunghoSama",
         "justinpark99"
       ],
       "assets_received": {
@@ -26511,10 +26511,10 @@ window.__STATIC_DATA__ = {
             "name": "2026 Round 2",
             "position": "PICK",
             "team": null,
-            "original_owner": "seunghosama"
+            "original_owner": "SeunghoSama"
           }
         ],
-        "seunghosama": [
+        "SeunghoSama": [
           {
             "name": "Jordan Mason",
             "position": "RB",
@@ -26576,7 +26576,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -27045,7 +27045,7 @@ window.__STATIC_DATA__ = {
             "name": "2026 Round 3",
             "position": "PICK",
             "team": null,
-            "original_owner": "seunghosama"
+            "original_owner": "SeunghoSama"
           }
         ],
         "willie425": [
@@ -27778,7 +27778,7 @@ window.__STATIC_DATA__ = {
             "name": "2026 Round 1",
             "position": "PICK",
             "team": null,
-            "original_owner": "seunghosama"
+            "original_owner": "SeunghoSama"
           },
           {
             "name": "2028 Round 3",
@@ -28116,7 +28116,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -28528,11 +28528,11 @@ window.__STATIC_DATA__ = {
       "type": "trade",
       "status": "complete",
       "teams": [
-        "seunghosama",
+        "SeunghoSama",
         "GibbyMyTD"
       ],
       "assets_received": {
-        "seunghosama": [
+        "SeunghoSama": [
           {
             "name": "J.K. Dobbins",
             "position": "RB",
@@ -28935,7 +28935,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -28991,7 +28991,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -29247,7 +29247,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -29269,7 +29269,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -29297,7 +29297,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -29319,7 +29319,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -29675,7 +29675,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -29975,7 +29975,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -30147,7 +30147,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -30259,7 +30259,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -30681,7 +30681,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -30814,10 +30814,10 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "willie425",
-        "seunghosama"
+        "SeunghoSama"
       ],
       "assets_received": {
-        "seunghosama": [
+        "SeunghoSama": [
           {
             "name": "Jeremy McNichols",
             "position": "RB",
@@ -30840,7 +30840,7 @@ window.__STATIC_DATA__ = {
             "name": "2026 Round 3",
             "position": "PICK",
             "team": null,
-            "original_owner": "seunghosama"
+            "original_owner": "SeunghoSama"
           }
         ]
       }
@@ -30853,7 +30853,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -31037,7 +31037,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -31516,7 +31516,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [
         {
@@ -31888,7 +31888,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [],
       "dropped": [
@@ -32277,11 +32277,11 @@ window.__STATIC_DATA__ = {
       "type": "trade",
       "status": "complete",
       "teams": [
-        "seunghosama",
+        "SeunghoSama",
         "Paul_Yoon"
       ],
       "assets_received": {
-        "seunghosama": [
+        "SeunghoSama": [
           {
             "name": "2026 Round 2",
             "position": "PICK",
@@ -32306,7 +32306,7 @@ window.__STATIC_DATA__ = {
       "type": "trade",
       "status": "complete",
       "teams": [
-        "seunghosama",
+        "SeunghoSama",
         "Paul_Yoon"
       ],
       "assets_received": {
@@ -32320,10 +32320,10 @@ window.__STATIC_DATA__ = {
             "name": "2026 Round 1",
             "position": "PICK",
             "team": null,
-            "original_owner": "seunghosama"
+            "original_owner": "SeunghoSama"
           }
         ],
-        "seunghosama": [
+        "SeunghoSama": [
           {
             "name": "Harold Fannin",
             "position": "TE",
@@ -32921,7 +32921,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [],
       "dropped": [
@@ -32943,7 +32943,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "seunghosama"
+        "SeunghoSama"
       ],
       "added": [],
       "dropped": [
@@ -33232,7 +33232,7 @@ window.__STATIC_DATA__ = {
         "pa": 1813.45
       },
       {
-        "name": "seunghosama",
+        "name": "SeunghoSama",
         "wins": 4,
         "losses": 10,
         "pf": 1441.54,
@@ -33342,7 +33342,7 @@ window.__STATIC_DATA__ = {
     "seasons": {
       "2025": {
         "PattyMahomiee": {
-          "seunghosama": {
+          "SeunghoSama": {
             "wins": 1,
             "losses": 1,
             "ties": 0,
@@ -33420,7 +33420,7 @@ window.__STATIC_DATA__ = {
             "pa": 63.55
           }
         },
-        "seunghosama": {
+        "SeunghoSama": {
           "PattyMahomiee": {
             "wins": 1,
             "losses": 1,
@@ -33507,7 +33507,7 @@ window.__STATIC_DATA__ = {
             "pf": 238.21,
             "pa": 242.98
           },
-          "seunghosama": {
+          "SeunghoSama": {
             "wins": 2,
             "losses": 0,
             "ties": 0,
@@ -33593,7 +33593,7 @@ window.__STATIC_DATA__ = {
             "pf": 206.63,
             "pa": 281.54
           },
-          "seunghosama": {
+          "SeunghoSama": {
             "wins": 1,
             "losses": 1,
             "ties": 0,
@@ -33693,7 +33693,7 @@ window.__STATIC_DATA__ = {
             "pf": 155.41,
             "pa": 149.66
           },
-          "seunghosama": {
+          "SeunghoSama": {
             "wins": 1,
             "losses": 0,
             "ties": 0,
@@ -33779,7 +33779,7 @@ window.__STATIC_DATA__ = {
             "pf": 85.49,
             "pa": 157.73
           },
-          "seunghosama": {
+          "SeunghoSama": {
             "wins": 1,
             "losses": 0,
             "ties": 0,
@@ -33879,7 +33879,7 @@ window.__STATIC_DATA__ = {
             "pf": 137.21,
             "pa": 99.56
           },
-          "seunghosama": {
+          "SeunghoSama": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -33965,7 +33965,7 @@ window.__STATIC_DATA__ = {
             "pf": 91.0,
             "pa": 103.43
           },
-          "seunghosama": {
+          "SeunghoSama": {
             "wins": 1,
             "losses": 0,
             "ties": 0,
@@ -34023,7 +34023,7 @@ window.__STATIC_DATA__ = {
             "pf": 73.91,
             "pa": 111.49
           },
-          "seunghosama": {
+          "SeunghoSama": {
             "wins": 1,
             "losses": 0,
             "ties": 0,
@@ -34109,7 +34109,7 @@ window.__STATIC_DATA__ = {
             "pf": 97.2,
             "pa": 101.69
           },
-          "seunghosama": {
+          "SeunghoSama": {
             "wins": 1,
             "losses": 0,
             "ties": 0,
@@ -34160,7 +34160,7 @@ window.__STATIC_DATA__ = {
             "pf": 113.3,
             "pa": 170.53
           },
-          "seunghosama": {
+          "SeunghoSama": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -34232,7 +34232,7 @@ window.__STATIC_DATA__ = {
             "pf": 262.08,
             "pa": 213.08
           },
-          "seunghosama": {
+          "SeunghoSama": {
             "wins": 1,
             "losses": 0,
             "ties": 0,
@@ -34293,1901 +34293,1901 @@ window.__STATIC_DATA__ = {
       "2026": {
         "PattyMahomiee": {
           "jamescho0829": {
-            "wins": 0,
+            "wins": 2,
             "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 256.64,
+            "pa": 223.75
           },
           "cheigh": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 193.08,
+            "pa": 231.82
           },
           "daevn": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 234.98,
+            "pa": 228.07
           },
           "bsohn00": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 105.71,
+            "pa": 128.44
           },
           "natepark99": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 116.14,
+            "pa": 97.84
           },
           "GibbyMyTD": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 98.06,
+            "pa": 113.78
           },
           "Paul_Yoon": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 123.65,
+            "pa": 129.94
           },
-          "seunghosama": {
-            "wins": 0,
+          "SeunghoSama": {
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 108.22,
+            "pa": 85.09
           },
           "willie425": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 131.47,
+            "pa": 172.84
           },
           "justinpark99": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 159.81,
+            "pa": 40.24
           },
           "jay0jay1jay2": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 135.95,
+            "pa": 157.25
           }
         },
         "jamescho0829": {
           "PattyMahomiee": {
             "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 2,
+            "ties": 0,
+            "pf": 223.75,
+            "pa": 256.64
           },
           "daevn": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 199.58,
+            "pa": 213.2
           },
           "cheigh": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 243.75,
+            "pa": 216.82
           },
           "natepark99": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 104.8,
+            "pa": 65.57
           },
           "bsohn00": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 138.71,
+            "pa": 102.75
           },
           "Paul_Yoon": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 111.74,
+            "pa": 114.23
           },
           "GibbyMyTD": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 120.67,
+            "pa": 126.53
           },
           "willie425": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 137.78,
+            "pa": 131.31
           },
-          "seunghosama": {
-            "wins": 0,
+          "SeunghoSama": {
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "jay0jay1jay2": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "justinpark99": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          }
-        },
-        "willie425": {
-          "seunghosama": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 147.95,
+            "pa": 80.52
           },
           "jay0jay1jay2": {
             "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 85.46,
+            "pa": 179.68
           },
           "justinpark99": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "daevn": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "cheigh": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "natepark99": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "bsohn00": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "jamescho0829": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "PattyMahomiee": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "Paul_Yoon": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "GibbyMyTD": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          }
-        },
-        "seunghosama": {
-          "willie425": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "justinpark99": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "jay0jay1jay2": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "cheigh": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "daevn": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "bsohn00": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "natepark99": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "PattyMahomiee": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "jamescho0829": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "GibbyMyTD": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "Paul_Yoon": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          }
-        },
-        "GibbyMyTD": {
-          "Paul_Yoon": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "bsohn00": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "natepark99": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "justinpark99": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "jay0jay1jay2": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "PattyMahomiee": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "jamescho0829": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "cheigh": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "daevn": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "seunghosama": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "willie425": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          }
-        },
-        "Paul_Yoon": {
-          "GibbyMyTD": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "natepark99": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "bsohn00": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "jay0jay1jay2": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "justinpark99": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "jamescho0829": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "PattyMahomiee": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "daevn": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "cheigh": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "willie425": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "seunghosama": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          }
-        },
-        "natepark99": {
-          "bsohn00": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "Paul_Yoon": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "GibbyMyTD": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "jamescho0829": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "PattyMahomiee": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "willie425": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "seunghosama": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "jay0jay1jay2": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "justinpark99": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "daevn": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "cheigh": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          }
-        },
-        "bsohn00": {
-          "natepark99": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "GibbyMyTD": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "Paul_Yoon": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "PattyMahomiee": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "jamescho0829": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "seunghosama": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "willie425": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "justinpark99": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "jay0jay1jay2": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "cheigh": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "daevn": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 88.29,
+            "pa": 81.12
           }
         },
         "cheigh": {
           "daevn": {
-            "wins": 0,
+            "wins": 2,
             "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 262.98,
+            "pa": 190.03
           },
           "PattyMahomiee": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 231.82,
+            "pa": 193.08
           },
           "jamescho0829": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 216.82,
+            "pa": 243.75
           },
-          "seunghosama": {
-            "wins": 0,
+          "SeunghoSama": {
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 131.48,
+            "pa": 103.73
           },
           "willie425": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 101.6,
+            "pa": 143.29
           },
           "justinpark99": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 95.0,
+            "pa": 110.51
           },
           "jay0jay1jay2": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 165.23,
+            "pa": 108.6
           },
           "GibbyMyTD": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 162.26,
+            "pa": 134.52
           },
           "Paul_Yoon": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 102.18,
+            "pa": 142.22
           },
           "bsohn00": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 147.01,
+            "pa": 97.07
           },
           "natepark99": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 71.18,
+            "pa": 47.58
           }
         },
         "daevn": {
           "cheigh": {
             "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 2,
+            "ties": 0,
+            "pf": 190.03,
+            "pa": 262.98
           },
           "jamescho0829": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 213.2,
+            "pa": 199.58
           },
           "PattyMahomiee": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 228.07,
+            "pa": 234.98
           },
           "willie425": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 109.36,
+            "pa": 125.97
           },
-          "seunghosama": {
+          "SeunghoSama": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 108.92,
+            "pa": 110.16
           },
           "jay0jay1jay2": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 128.05,
+            "pa": 93.78
           },
           "justinpark99": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 89.15,
+            "pa": 119.46
           },
           "Paul_Yoon": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 125.17,
+            "pa": 134.64
           },
           "GibbyMyTD": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 78.92,
+            "pa": 118.68
           },
           "natepark99": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 107.22,
+            "pa": 75.52
           },
           "bsohn00": {
             "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 86.55,
+            "pa": 136.21
+          }
+        },
+        "natepark99": {
+          "bsohn00": {
+            "wins": 0,
+            "losses": 2,
+            "ties": 0,
+            "pf": 150.66,
+            "pa": 218.55
+          },
+          "Paul_Yoon": {
+            "wins": 0,
+            "losses": 2,
+            "ties": 0,
+            "pf": 216.51,
+            "pa": 279.18
+          },
+          "GibbyMyTD": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 217.1,
+            "pa": 267.81
+          },
+          "jamescho0829": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 65.57,
+            "pa": 104.8
+          },
+          "PattyMahomiee": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 97.84,
+            "pa": 116.14
+          },
+          "willie425": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 97.17,
+            "pa": 121.43
+          },
+          "SeunghoSama": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 104.83,
+            "pa": 123.53
+          },
+          "jay0jay1jay2": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 78.2,
+            "pa": 116.86
+          },
+          "justinpark99": {
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 106.28,
+            "pa": 75.94
+          },
+          "daevn": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 75.52,
+            "pa": 107.22
+          },
+          "cheigh": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 47.58,
+            "pa": 71.18
+          }
+        },
+        "bsohn00": {
+          "natepark99": {
+            "wins": 2,
+            "losses": 0,
+            "ties": 0,
+            "pf": 218.55,
+            "pa": 150.66
+          },
+          "GibbyMyTD": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 206.26,
+            "pa": 224.54
+          },
+          "Paul_Yoon": {
+            "wins": 0,
+            "losses": 2,
+            "ties": 0,
+            "pf": 201.26,
+            "pa": 298.89
+          },
+          "PattyMahomiee": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 128.44,
+            "pa": 105.71
+          },
+          "jamescho0829": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 102.75,
+            "pa": 138.71
+          },
+          "SeunghoSama": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 114.57,
+            "pa": 83.61
+          },
+          "willie425": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 79.51,
+            "pa": 114.02
+          },
+          "justinpark99": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 101.58,
+            "pa": 117.35
+          },
+          "jay0jay1jay2": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 106.01,
+            "pa": 151.92
+          },
+          "cheigh": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 97.07,
+            "pa": 147.01
+          },
+          "daevn": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 136.21,
+            "pa": 86.55
+          }
+        },
+        "GibbyMyTD": {
+          "Paul_Yoon": {
+            "wins": 2,
+            "losses": 0,
+            "ties": 0,
+            "pf": 369.12,
+            "pa": 323.1
+          },
+          "bsohn00": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 224.54,
+            "pa": 206.26
+          },
+          "natepark99": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 267.81,
+            "pa": 217.1
+          },
+          "justinpark99": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 153.8,
+            "pa": 115.67
+          },
+          "jay0jay1jay2": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 148.13,
+            "pa": 151.66
+          },
+          "PattyMahomiee": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 113.78,
+            "pa": 98.06
+          },
+          "jamescho0829": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 126.53,
+            "pa": 120.67
+          },
+          "cheigh": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 134.52,
+            "pa": 162.26
+          },
+          "daevn": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 118.68,
+            "pa": 78.92
+          },
+          "SeunghoSama": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 110.42,
+            "pa": 114.24
+          },
+          "willie425": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 138.63,
+            "pa": 103.8
+          }
+        },
+        "Paul_Yoon": {
+          "GibbyMyTD": {
+            "wins": 0,
+            "losses": 2,
+            "ties": 0,
+            "pf": 323.1,
+            "pa": 369.12
+          },
+          "natepark99": {
+            "wins": 2,
+            "losses": 0,
+            "ties": 0,
+            "pf": 279.18,
+            "pa": 216.51
+          },
+          "bsohn00": {
+            "wins": 2,
+            "losses": 0,
+            "ties": 0,
+            "pf": 298.89,
+            "pa": 201.26
+          },
+          "jay0jay1jay2": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 145.17,
+            "pa": 149.61
+          },
+          "justinpark99": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 150.97,
+            "pa": 108.63
+          },
+          "jamescho0829": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 114.23,
+            "pa": 111.74
+          },
+          "PattyMahomiee": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 129.94,
+            "pa": 123.65
+          },
+          "daevn": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 134.64,
+            "pa": 125.17
+          },
+          "cheigh": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 142.22,
+            "pa": 102.18
+          },
+          "willie425": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 184.53,
+            "pa": 148.87
+          },
+          "SeunghoSama": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 122.03,
+            "pa": 135.99
+          }
+        },
+        "willie425": {
+          "SeunghoSama": {
+            "wins": 2,
+            "losses": 0,
+            "ties": 0,
+            "pf": 277.69,
+            "pa": 218.87
+          },
+          "jay0jay1jay2": {
+            "wins": 2,
+            "losses": 0,
+            "ties": 0,
+            "pf": 317.21,
+            "pa": 226.05
+          },
+          "justinpark99": {
+            "wins": 2,
+            "losses": 0,
+            "ties": 0,
+            "pf": 241.73,
+            "pa": 144.43
+          },
+          "daevn": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 125.97,
+            "pa": 109.36
+          },
+          "cheigh": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 143.29,
+            "pa": 101.6
+          },
+          "natepark99": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 121.43,
+            "pa": 97.17
+          },
+          "bsohn00": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 114.02,
+            "pa": 79.51
+          },
+          "jamescho0829": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 131.31,
+            "pa": 137.78
+          },
+          "PattyMahomiee": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 172.84,
+            "pa": 131.47
+          },
+          "Paul_Yoon": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 148.87,
+            "pa": 184.53
+          },
+          "GibbyMyTD": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 103.8,
+            "pa": 138.63
+          }
+        },
+        "SeunghoSama": {
+          "willie425": {
+            "wins": 0,
+            "losses": 2,
+            "ties": 0,
+            "pf": 218.87,
+            "pa": 277.69
+          },
+          "justinpark99": {
+            "wins": 2,
+            "losses": 0,
+            "ties": 0,
+            "pf": 179.75,
+            "pa": 150.13
+          },
+          "jay0jay1jay2": {
+            "wins": 0,
+            "losses": 2,
+            "ties": 0,
+            "pf": 238.27,
+            "pa": 297.14
+          },
+          "cheigh": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 103.73,
+            "pa": 131.48
+          },
+          "daevn": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 110.16,
+            "pa": 108.92
+          },
+          "bsohn00": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 83.61,
+            "pa": 114.57
+          },
+          "natepark99": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 123.53,
+            "pa": 104.83
+          },
+          "PattyMahomiee": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 85.09,
+            "pa": 108.22
+          },
+          "jamescho0829": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 80.52,
+            "pa": 147.95
+          },
+          "GibbyMyTD": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 114.24,
+            "pa": 110.42
+          },
+          "Paul_Yoon": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 135.99,
+            "pa": 122.03
           }
         },
         "justinpark99": {
           "jay0jay1jay2": {
             "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 2,
+            "ties": 0,
+            "pf": 182.5,
+            "pa": 260.2
           },
-          "seunghosama": {
+          "SeunghoSama": {
             "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 2,
+            "ties": 0,
+            "pf": 150.13,
+            "pa": 179.75
           },
           "willie425": {
             "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 2,
+            "ties": 0,
+            "pf": 144.43,
+            "pa": 241.73
           },
           "GibbyMyTD": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 115.67,
+            "pa": 153.8
           },
           "Paul_Yoon": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 108.63,
+            "pa": 150.97
           },
           "cheigh": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 110.51,
+            "pa": 95.0
           },
           "daevn": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 119.46,
+            "pa": 89.15
           },
           "bsohn00": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 117.35,
+            "pa": 101.58
           },
           "natepark99": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 75.94,
+            "pa": 106.28
           },
           "PattyMahomiee": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 40.24,
+            "pa": 159.81
           },
           "jamescho0829": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 81.12,
+            "pa": 88.29
           }
         },
         "jay0jay1jay2": {
           "justinpark99": {
-            "wins": 0,
+            "wins": 2,
             "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 260.2,
+            "pa": 182.5
           },
           "willie425": {
             "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 2,
+            "ties": 0,
+            "pf": 226.05,
+            "pa": 317.21
           },
-          "seunghosama": {
-            "wins": 0,
+          "SeunghoSama": {
+            "wins": 2,
             "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 297.14,
+            "pa": 238.27
           },
           "Paul_Yoon": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 149.61,
+            "pa": 145.17
           },
           "GibbyMyTD": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 151.66,
+            "pa": 148.13
           },
           "daevn": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 93.78,
+            "pa": 128.05
           },
           "cheigh": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 108.6,
+            "pa": 165.23
           },
           "natepark99": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 116.86,
+            "pa": 78.2
           },
           "bsohn00": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 151.92,
+            "pa": 106.01
           },
           "jamescho0829": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 179.68,
+            "pa": 85.46
           },
           "PattyMahomiee": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 157.25,
+            "pa": 135.95
           }
         }
       }
     },
     "all_time": {
       "PattyMahomiee": {
-        "seunghosama": {
-          "wins": 1,
+        "SeunghoSama": {
+          "wins": 2,
           "losses": 1,
-          "ties": 1,
-          "pf": 221.53,
-          "pa": 211.1
+          "ties": 0,
+          "pf": 329.75,
+          "pa": 296.19
         },
         "Paul_Yoon": {
           "wins": 2,
-          "losses": 0,
-          "ties": 1,
-          "pf": 281.54,
-          "pa": 206.63
+          "losses": 1,
+          "ties": 0,
+          "pf": 405.19,
+          "pa": 336.57
         },
         "willie425": {
           "wins": 1,
-          "losses": 1,
-          "ties": 1,
-          "pf": 232.6,
-          "pa": 246.34
+          "losses": 2,
+          "ties": 0,
+          "pf": 364.07,
+          "pa": 419.18
         },
         "justinpark99": {
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
-          "ties": 1,
-          "pf": 170.53,
-          "pa": 113.3
+          "ties": 0,
+          "pf": 330.34,
+          "pa": 153.54
         },
         "jay0jay1jay2": {
-          "wins": 0,
-          "losses": 1,
-          "ties": 1,
-          "pf": 95.78,
-          "pa": 148.15
-        },
-        "GibbyMyTD": {
-          "wins": 1,
-          "losses": 0,
-          "ties": 1,
-          "pf": 157.73,
-          "pa": 85.49
-        },
-        "jamescho0829": {
-          "wins": 1,
-          "losses": 0,
-          "ties": 2,
-          "pf": 156.14,
-          "pa": 142.32
-        },
-        "bsohn00": {
-          "wins": 1,
-          "losses": 0,
-          "ties": 1,
-          "pf": 101.69,
-          "pa": 97.2
-        },
-        "cheigh": {
-          "wins": 0,
-          "losses": 1,
-          "ties": 2,
-          "pf": 100.78,
-          "pa": 121.48
-        },
-        "daevn": {
-          "wins": 1,
-          "losses": 0,
-          "ties": 2,
-          "pf": 103.43,
-          "pa": 91.0
-        },
-        "natepark99": {
-          "wins": 1,
-          "losses": 0,
-          "ties": 1,
-          "pf": 132.93,
-          "pa": 63.55
-        }
-      },
-      "seunghosama": {
-        "PattyMahomiee": {
-          "wins": 1,
-          "losses": 1,
-          "ties": 1,
-          "pf": 211.1,
-          "pa": 221.53
-        },
-        "willie425": {
           "wins": 0,
           "losses": 2,
-          "ties": 2,
-          "pf": 153.28,
-          "pa": 292.5
+          "ties": 0,
+          "pf": 231.73,
+          "pa": 305.4
         },
-        "Paul_Yoon": {
+        "GibbyMyTD": {
           "wins": 1,
           "losses": 1,
-          "ties": 1,
-          "pf": 214.78,
-          "pa": 217.68
+          "ties": 0,
+          "pf": 255.79,
+          "pa": 199.27
+        },
+        "jamescho0829": {
+          "wins": 3,
+          "losses": 0,
+          "ties": 0,
+          "pf": 412.78,
+          "pa": 366.07
+        },
+        "bsohn00": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 0,
+          "pf": 207.4,
+          "pa": 225.64
+        },
+        "cheigh": {
+          "wins": 1,
+          "losses": 2,
+          "ties": 0,
+          "pf": 293.86,
+          "pa": 353.3
+        },
+        "daevn": {
+          "wins": 2,
+          "losses": 1,
+          "ties": 0,
+          "pf": 338.41,
+          "pa": 319.07
+        },
+        "natepark99": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 0,
+          "pf": 249.07,
+          "pa": 161.39
+        }
+      },
+      "SeunghoSama": {
+        "PattyMahomiee": {
+          "wins": 1,
+          "losses": 2,
+          "ties": 0,
+          "pf": 296.19,
+          "pa": 329.75
+        },
+        "willie425": {
+          "wins": 0,
+          "losses": 4,
+          "ties": 0,
+          "pf": 372.15,
+          "pa": 570.19
+        },
+        "Paul_Yoon": {
+          "wins": 2,
+          "losses": 1,
+          "ties": 0,
+          "pf": 350.77,
+          "pa": 339.71
         },
         "jay0jay1jay2": {
           "wins": 0,
-          "losses": 1,
-          "ties": 2,
-          "pf": 87.24,
-          "pa": 103.85
+          "losses": 3,
+          "ties": 0,
+          "pf": 325.51,
+          "pa": 400.99
         },
         "justinpark99": {
-          "wins": 1,
+          "wins": 3,
           "losses": 0,
-          "ties": 2,
-          "pf": 118.58,
-          "pa": 108.69
+          "ties": 0,
+          "pf": 298.33,
+          "pa": 258.82
         },
         "jamescho0829": {
           "wins": 0,
-          "losses": 1,
-          "ties": 1,
-          "pf": 119.85,
-          "pa": 143.44
+          "losses": 2,
+          "ties": 0,
+          "pf": 200.37,
+          "pa": 291.39
         },
         "GibbyMyTD": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
-          "ties": 1,
-          "pf": 70.29,
-          "pa": 139.49
+          "ties": 0,
+          "pf": 184.53,
+          "pa": 249.91
         },
         "cheigh": {
           "wins": 0,
-          "losses": 1,
-          "ties": 1,
-          "pf": 131.57,
-          "pa": 143.3
+          "losses": 2,
+          "ties": 0,
+          "pf": 235.3,
+          "pa": 274.78
         },
         "bsohn00": {
           "wins": 0,
-          "losses": 1,
-          "ties": 1,
-          "pf": 91.9,
-          "pa": 116.71
+          "losses": 2,
+          "ties": 0,
+          "pf": 175.51,
+          "pa": 231.28
         },
         "natepark99": {
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
-          "ties": 1,
-          "pf": 145.32,
-          "pa": 116.41
+          "ties": 0,
+          "pf": 268.85,
+          "pa": 221.24
         },
         "daevn": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
-          "ties": 1,
-          "pf": 97.63,
-          "pa": 105.48
+          "ties": 0,
+          "pf": 207.79,
+          "pa": 214.4
         }
       },
       "willie425": {
         "Paul_Yoon": {
           "wins": 1,
-          "losses": 1,
-          "ties": 1,
-          "pf": 238.21,
-          "pa": 242.98
+          "losses": 2,
+          "ties": 0,
+          "pf": 387.08,
+          "pa": 427.51
         },
-        "seunghosama": {
-          "wins": 2,
+        "SeunghoSama": {
+          "wins": 4,
           "losses": 0,
-          "ties": 2,
-          "pf": 292.5,
-          "pa": 153.28
+          "ties": 0,
+          "pf": 570.19,
+          "pa": 372.15
         },
         "PattyMahomiee": {
-          "wins": 1,
+          "wins": 2,
           "losses": 1,
-          "ties": 1,
-          "pf": 246.34,
-          "pa": 232.6
+          "ties": 0,
+          "pf": 419.18,
+          "pa": 364.07
         },
         "cheigh": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
-          "ties": 1,
-          "pf": 115.49,
-          "pa": 126.22
+          "ties": 0,
+          "pf": 258.78,
+          "pa": 227.82
         },
         "bsohn00": {
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
-          "ties": 1,
-          "pf": 145.11,
-          "pa": 94.38
+          "ties": 0,
+          "pf": 259.13,
+          "pa": 173.89
         },
         "jay0jay1jay2": {
-          "wins": 1,
+          "wins": 3,
           "losses": 0,
-          "ties": 2,
-          "pf": 145.32,
-          "pa": 118.28
+          "ties": 0,
+          "pf": 462.53,
+          "pa": 344.33
         },
         "justinpark99": {
-          "wins": 1,
+          "wins": 3,
           "losses": 0,
-          "ties": 2,
-          "pf": 169.38,
-          "pa": 94.87
+          "ties": 0,
+          "pf": 411.11,
+          "pa": 239.3
         },
         "natepark99": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
-          "ties": 1,
-          "pf": 115.98,
-          "pa": 135.66
+          "ties": 0,
+          "pf": 237.41,
+          "pa": 232.83
         },
         "daevn": {
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
-          "ties": 1,
-          "pf": 153.31,
-          "pa": 98.78
+          "ties": 0,
+          "pf": 279.28,
+          "pa": 208.14
         },
         "jamescho0829": {
           "wins": 0,
-          "losses": 1,
-          "ties": 1,
-          "pf": 95.61,
-          "pa": 103.74
+          "losses": 2,
+          "ties": 0,
+          "pf": 226.92,
+          "pa": 241.52
         },
         "GibbyMyTD": {
           "wins": 1,
-          "losses": 0,
-          "ties": 1,
-          "pf": 118.15,
-          "pa": 99.67
+          "losses": 1,
+          "ties": 0,
+          "pf": 221.95,
+          "pa": 238.3
         }
       },
       "Paul_Yoon": {
         "willie425": {
-          "wins": 1,
+          "wins": 2,
           "losses": 1,
-          "ties": 1,
-          "pf": 242.98,
-          "pa": 238.21
+          "ties": 0,
+          "pf": 427.51,
+          "pa": 387.08
         },
         "PattyMahomiee": {
-          "wins": 0,
-          "losses": 2,
-          "ties": 1,
-          "pf": 206.63,
-          "pa": 281.54
-        },
-        "seunghosama": {
           "wins": 1,
-          "losses": 1,
-          "ties": 1,
-          "pf": 217.68,
-          "pa": 214.78
+          "losses": 2,
+          "ties": 0,
+          "pf": 336.57,
+          "pa": 405.19
+        },
+        "SeunghoSama": {
+          "wins": 1,
+          "losses": 2,
+          "ties": 0,
+          "pf": 339.71,
+          "pa": 350.77
         },
         "bsohn00": {
-          "wins": 0,
+          "wins": 2,
           "losses": 1,
-          "ties": 2,
-          "pf": 94.44,
-          "pa": 145.77
+          "ties": 0,
+          "pf": 393.33,
+          "pa": 347.03
         },
         "cheigh": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
-          "ties": 1,
-          "pf": 94.0,
-          "pa": 123.01
+          "ties": 0,
+          "pf": 236.22,
+          "pa": 225.19
         },
         "justinpark99": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
-          "ties": 1,
-          "pf": 103.02,
-          "pa": 131.46
+          "ties": 0,
+          "pf": 253.99,
+          "pa": 240.09
         },
         "jay0jay1jay2": {
           "wins": 1,
-          "losses": 0,
-          "ties": 1,
-          "pf": 144.71,
-          "pa": 88.78
+          "losses": 1,
+          "ties": 0,
+          "pf": 289.88,
+          "pa": 238.39
         },
         "daevn": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
-          "ties": 1,
-          "pf": 91.04,
-          "pa": 182.05
+          "ties": 0,
+          "pf": 225.68,
+          "pa": 307.22
         },
         "natepark99": {
-          "wins": 0,
+          "wins": 2,
           "losses": 1,
-          "ties": 2,
-          "pf": 99.56,
-          "pa": 137.21
+          "ties": 0,
+          "pf": 378.74,
+          "pa": 353.72
         },
         "GibbyMyTD": {
           "wins": 0,
-          "losses": 1,
-          "ties": 2,
-          "pf": 97.79,
-          "pa": 171.31
+          "losses": 3,
+          "ties": 0,
+          "pf": 420.89,
+          "pa": 540.43
         },
         "jamescho0829": {
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
-          "ties": 1,
-          "pf": 106.7,
-          "pa": 99.33
+          "ties": 0,
+          "pf": 220.93,
+          "pa": 211.07
         }
       },
       "jamescho0829": {
         "GibbyMyTD": {
           "wins": 1,
-          "losses": 1,
-          "ties": 1,
-          "pf": 252.56,
-          "pa": 241.76
+          "losses": 2,
+          "ties": 0,
+          "pf": 373.23,
+          "pa": 368.29
         },
         "cheigh": {
-          "wins": 2,
-          "losses": 0,
-          "ties": 2,
-          "pf": 257.65,
-          "pa": 172.64
+          "wins": 3,
+          "losses": 1,
+          "ties": 0,
+          "pf": 501.4,
+          "pa": 389.46
         },
         "bsohn00": {
-          "wins": 2,
+          "wins": 3,
           "losses": 0,
-          "ties": 1,
-          "pf": 228.14,
-          "pa": 173.15
+          "ties": 0,
+          "pf": 366.85,
+          "pa": 275.9
         },
         "natepark99": {
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
-          "ties": 1,
-          "pf": 167.09,
-          "pa": 109.23
+          "ties": 0,
+          "pf": 271.89,
+          "pa": 174.8
         },
         "daevn": {
-          "wins": 1,
-          "losses": 0,
-          "ties": 2,
-          "pf": 155.41,
-          "pa": 149.66
+          "wins": 2,
+          "losses": 1,
+          "ties": 0,
+          "pf": 354.99,
+          "pa": 362.86
         },
-        "seunghosama": {
-          "wins": 1,
+        "SeunghoSama": {
+          "wins": 2,
           "losses": 0,
-          "ties": 1,
-          "pf": 143.44,
-          "pa": 119.85
+          "ties": 0,
+          "pf": 291.39,
+          "pa": 200.37
         },
         "PattyMahomiee": {
           "wins": 0,
-          "losses": 1,
-          "ties": 2,
-          "pf": 142.32,
-          "pa": 156.14
+          "losses": 3,
+          "ties": 0,
+          "pf": 366.07,
+          "pa": 412.78
         },
         "jay0jay1jay2": {
           "wins": 1,
-          "losses": 0,
-          "ties": 1,
-          "pf": 134.84,
-          "pa": 67.62
+          "losses": 1,
+          "ties": 0,
+          "pf": 220.3,
+          "pa": 247.3
         },
         "justinpark99": {
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
-          "ties": 1,
-          "pf": 150.0,
-          "pa": 85.75
+          "ties": 0,
+          "pf": 238.29,
+          "pa": 166.87
         },
         "willie425": {
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
-          "ties": 1,
-          "pf": 103.74,
-          "pa": 95.61
+          "ties": 0,
+          "pf": 241.52,
+          "pa": 226.92
         },
         "Paul_Yoon": {
           "wins": 0,
-          "losses": 1,
-          "ties": 1,
-          "pf": 99.33,
-          "pa": 106.7
+          "losses": 2,
+          "ties": 0,
+          "pf": 211.07,
+          "pa": 220.93
         }
       },
       "GibbyMyTD": {
         "jamescho0829": {
-          "wins": 1,
+          "wins": 2,
           "losses": 1,
-          "ties": 1,
-          "pf": 241.76,
-          "pa": 252.56
+          "ties": 0,
+          "pf": 368.29,
+          "pa": 373.23
         },
         "bsohn00": {
-          "wins": 2,
-          "losses": 0,
-          "ties": 2,
-          "pf": 247.65,
-          "pa": 205.11
+          "wins": 3,
+          "losses": 1,
+          "ties": 0,
+          "pf": 472.19,
+          "pa": 411.37
         },
         "cheigh": {
           "wins": 0,
-          "losses": 2,
-          "ties": 1,
-          "pf": 275.47,
-          "pa": 339.31
+          "losses": 3,
+          "ties": 0,
+          "pf": 409.99,
+          "pa": 501.57
         },
         "daevn": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
-          "ties": 1,
-          "pf": 100.9,
-          "pa": 139.21
+          "ties": 0,
+          "pf": 219.58,
+          "pa": 218.13
         },
         "natepark99": {
-          "wins": 0,
-          "losses": 1,
-          "ties": 2,
-          "pf": 136.98,
-          "pa": 138.54
+          "wins": 1,
+          "losses": 2,
+          "ties": 0,
+          "pf": 404.79,
+          "pa": 355.64
         },
         "PattyMahomiee": {
-          "wins": 0,
-          "losses": 1,
-          "ties": 1,
-          "pf": 85.49,
-          "pa": 157.73
-        },
-        "seunghosama": {
           "wins": 1,
-          "losses": 0,
-          "ties": 1,
-          "pf": 139.49,
-          "pa": 70.29
+          "losses": 1,
+          "ties": 0,
+          "pf": 199.27,
+          "pa": 255.79
+        },
+        "SeunghoSama": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 0,
+          "pf": 249.91,
+          "pa": 184.53
         },
         "justinpark99": {
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
-          "ties": 1,
-          "pf": 129.83,
-          "pa": 77.22
+          "ties": 0,
+          "pf": 283.63,
+          "pa": 192.89
         },
         "jay0jay1jay2": {
           "wins": 0,
-          "losses": 1,
-          "ties": 1,
-          "pf": 93.85,
-          "pa": 137.67
+          "losses": 2,
+          "ties": 0,
+          "pf": 241.98,
+          "pa": 289.33
         },
         "Paul_Yoon": {
-          "wins": 1,
+          "wins": 3,
           "losses": 0,
-          "ties": 2,
-          "pf": 171.31,
-          "pa": 97.79
+          "ties": 0,
+          "pf": 540.43,
+          "pa": 420.89
         },
         "willie425": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
-          "ties": 1,
-          "pf": 99.67,
-          "pa": 118.15
+          "ties": 0,
+          "pf": 238.3,
+          "pa": 221.95
         }
       },
       "natepark99": {
         "daevn": {
           "wins": 0,
-          "losses": 2,
-          "ties": 1,
-          "pf": 173.34,
-          "pa": 262.86
+          "losses": 3,
+          "ties": 0,
+          "pf": 248.86,
+          "pa": 370.08
         },
         "jay0jay1jay2": {
           "wins": 0,
-          "losses": 2,
-          "ties": 1,
-          "pf": 194.85,
-          "pa": 232.55
+          "losses": 3,
+          "ties": 0,
+          "pf": 273.05,
+          "pa": 349.41
         },
         "justinpark99": {
-          "wins": 1,
+          "wins": 2,
           "losses": 1,
-          "ties": 1,
-          "pf": 185.45,
-          "pa": 234.65
+          "ties": 0,
+          "pf": 291.73,
+          "pa": 310.59
         },
         "jamescho0829": {
           "wins": 0,
-          "losses": 1,
-          "ties": 1,
-          "pf": 109.23,
-          "pa": 167.09
+          "losses": 2,
+          "ties": 0,
+          "pf": 174.8,
+          "pa": 271.89
         },
         "GibbyMyTD": {
-          "wins": 1,
-          "losses": 0,
-          "ties": 2,
-          "pf": 138.54,
-          "pa": 136.98
+          "wins": 2,
+          "losses": 1,
+          "ties": 0,
+          "pf": 355.64,
+          "pa": 404.79
         },
         "cheigh": {
           "wins": 0,
-          "losses": 1,
-          "ties": 1,
-          "pf": 58.71,
-          "pa": 94.26
+          "losses": 2,
+          "ties": 0,
+          "pf": 106.29,
+          "pa": 165.44
         },
         "bsohn00": {
           "wins": 1,
-          "losses": 0,
-          "ties": 2,
-          "pf": 153.24,
-          "pa": 84.9
+          "losses": 2,
+          "ties": 0,
+          "pf": 303.9,
+          "pa": 303.45
         },
         "willie425": {
           "wins": 1,
-          "losses": 0,
-          "ties": 1,
-          "pf": 135.66,
-          "pa": 115.98
+          "losses": 1,
+          "ties": 0,
+          "pf": 232.83,
+          "pa": 237.41
         },
         "Paul_Yoon": {
           "wins": 1,
-          "losses": 0,
-          "ties": 2,
-          "pf": 137.21,
-          "pa": 99.56
+          "losses": 2,
+          "ties": 0,
+          "pf": 353.72,
+          "pa": 378.74
         },
-        "seunghosama": {
+        "SeunghoSama": {
           "wins": 0,
-          "losses": 1,
-          "ties": 1,
-          "pf": 116.41,
-          "pa": 145.32
+          "losses": 2,
+          "ties": 0,
+          "pf": 221.24,
+          "pa": 268.85
         },
         "PattyMahomiee": {
           "wins": 0,
-          "losses": 1,
-          "ties": 1,
-          "pf": 63.55,
-          "pa": 132.93
+          "losses": 2,
+          "ties": 0,
+          "pf": 161.39,
+          "pa": 249.07
         }
       },
       "daevn": {
         "natepark99": {
-          "wins": 2,
+          "wins": 3,
           "losses": 0,
-          "ties": 1,
-          "pf": 262.86,
-          "pa": 173.34
+          "ties": 0,
+          "pf": 370.08,
+          "pa": 248.86
         },
         "justinpark99": {
           "wins": 1,
-          "losses": 1,
-          "ties": 1,
-          "pf": 217.7,
-          "pa": 238.82
+          "losses": 2,
+          "ties": 0,
+          "pf": 306.85,
+          "pa": 358.28
         },
         "jay0jay1jay2": {
-          "wins": 0,
+          "wins": 1,
           "losses": 2,
-          "ties": 1,
-          "pf": 213.08,
-          "pa": 262.08
+          "ties": 0,
+          "pf": 341.13,
+          "pa": 355.86
         },
         "GibbyMyTD": {
           "wins": 1,
-          "losses": 0,
-          "ties": 1,
-          "pf": 139.21,
-          "pa": 100.9
+          "losses": 1,
+          "ties": 0,
+          "pf": 218.13,
+          "pa": 219.58
         },
         "jamescho0829": {
-          "wins": 0,
-          "losses": 1,
-          "ties": 2,
-          "pf": 149.66,
-          "pa": 155.41
+          "wins": 1,
+          "losses": 2,
+          "ties": 0,
+          "pf": 362.86,
+          "pa": 354.99
         },
         "bsohn00": {
           "wins": 1,
-          "losses": 0,
-          "ties": 1,
-          "pf": 136.48,
-          "pa": 64.87
+          "losses": 1,
+          "ties": 0,
+          "pf": 223.03,
+          "pa": 201.08
         },
         "cheigh": {
           "wins": 1,
-          "losses": 0,
-          "ties": 2,
-          "pf": 111.49,
-          "pa": 73.91
+          "losses": 2,
+          "ties": 0,
+          "pf": 301.52,
+          "pa": 336.89
         },
         "Paul_Yoon": {
           "wins": 1,
-          "losses": 0,
-          "ties": 1,
-          "pf": 182.05,
-          "pa": 91.04
+          "losses": 1,
+          "ties": 0,
+          "pf": 307.22,
+          "pa": 225.68
         },
         "willie425": {
           "wins": 0,
-          "losses": 1,
-          "ties": 1,
-          "pf": 98.78,
-          "pa": 153.31
+          "losses": 2,
+          "ties": 0,
+          "pf": 208.14,
+          "pa": 279.28
         },
         "PattyMahomiee": {
-          "wins": 0,
-          "losses": 1,
-          "ties": 2,
-          "pf": 91.0,
-          "pa": 103.43
-        },
-        "seunghosama": {
           "wins": 1,
-          "losses": 0,
-          "ties": 1,
-          "pf": 105.48,
-          "pa": 97.63
+          "losses": 2,
+          "ties": 0,
+          "pf": 319.07,
+          "pa": 338.41
+        },
+        "SeunghoSama": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 0,
+          "pf": 214.4,
+          "pa": 207.79
         }
       },
       "cheigh": {
         "bsohn00": {
-          "wins": 0,
+          "wins": 1,
           "losses": 2,
-          "ties": 1,
-          "pf": 196.4,
-          "pa": 250.14
+          "ties": 0,
+          "pf": 343.41,
+          "pa": 347.21
         },
         "jamescho0829": {
-          "wins": 0,
-          "losses": 2,
-          "ties": 2,
-          "pf": 172.64,
-          "pa": 257.65
+          "wins": 1,
+          "losses": 3,
+          "ties": 0,
+          "pf": 389.46,
+          "pa": 501.4
         },
         "GibbyMyTD": {
-          "wins": 2,
+          "wins": 3,
           "losses": 0,
-          "ties": 1,
-          "pf": 339.31,
-          "pa": 275.47
+          "ties": 0,
+          "pf": 501.57,
+          "pa": 409.99
         },
         "willie425": {
           "wins": 1,
-          "losses": 0,
-          "ties": 1,
-          "pf": 126.22,
-          "pa": 115.49
+          "losses": 1,
+          "ties": 0,
+          "pf": 227.82,
+          "pa": 258.78
         },
         "Paul_Yoon": {
           "wins": 1,
-          "losses": 0,
-          "ties": 1,
-          "pf": 123.01,
-          "pa": 94.0
+          "losses": 1,
+          "ties": 0,
+          "pf": 225.19,
+          "pa": 236.22
         },
         "natepark99": {
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
-          "ties": 1,
-          "pf": 94.26,
-          "pa": 58.71
+          "ties": 0,
+          "pf": 165.44,
+          "pa": 106.29
         },
         "daevn": {
-          "wins": 0,
+          "wins": 2,
           "losses": 1,
-          "ties": 2,
-          "pf": 73.91,
-          "pa": 111.49
+          "ties": 0,
+          "pf": 336.89,
+          "pa": 301.52
         },
-        "seunghosama": {
-          "wins": 1,
+        "SeunghoSama": {
+          "wins": 2,
           "losses": 0,
-          "ties": 1,
-          "pf": 143.3,
-          "pa": 131.57
+          "ties": 0,
+          "pf": 274.78,
+          "pa": 235.3
         },
         "PattyMahomiee": {
-          "wins": 1,
-          "losses": 0,
-          "ties": 2,
-          "pf": 121.48,
-          "pa": 100.78
+          "wins": 2,
+          "losses": 1,
+          "ties": 0,
+          "pf": 353.3,
+          "pa": 293.86
         },
         "jay0jay1jay2": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
-          "ties": 1,
-          "pf": 105.64,
-          "pa": 111.27
+          "ties": 0,
+          "pf": 270.87,
+          "pa": 219.87
         },
         "justinpark99": {
           "wins": 1,
-          "losses": 0,
-          "ties": 1,
-          "pf": 115.19,
-          "pa": 97.93
+          "losses": 1,
+          "ties": 0,
+          "pf": 210.19,
+          "pa": 208.44
         }
       },
       "bsohn00": {
         "cheigh": {
           "wins": 2,
-          "losses": 0,
-          "ties": 1,
-          "pf": 250.14,
-          "pa": 196.4
+          "losses": 1,
+          "ties": 0,
+          "pf": 347.21,
+          "pa": 343.41
         },
         "GibbyMyTD": {
-          "wins": 0,
-          "losses": 2,
-          "ties": 2,
-          "pf": 205.11,
-          "pa": 247.65
+          "wins": 1,
+          "losses": 3,
+          "ties": 0,
+          "pf": 411.37,
+          "pa": 472.19
         },
         "jamescho0829": {
           "wins": 0,
-          "losses": 2,
-          "ties": 1,
-          "pf": 173.15,
-          "pa": 228.14
+          "losses": 3,
+          "ties": 0,
+          "pf": 275.9,
+          "pa": 366.85
         },
         "Paul_Yoon": {
           "wins": 1,
-          "losses": 0,
-          "ties": 2,
-          "pf": 145.77,
-          "pa": 94.44
+          "losses": 2,
+          "ties": 0,
+          "pf": 347.03,
+          "pa": 393.33
         },
         "willie425": {
           "wins": 0,
-          "losses": 1,
-          "ties": 1,
-          "pf": 94.38,
-          "pa": 145.11
+          "losses": 2,
+          "ties": 0,
+          "pf": 173.89,
+          "pa": 259.13
         },
         "daevn": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
-          "ties": 1,
-          "pf": 64.87,
-          "pa": 136.48
+          "ties": 0,
+          "pf": 201.08,
+          "pa": 223.03
         },
         "natepark99": {
-          "wins": 0,
+          "wins": 2,
           "losses": 1,
-          "ties": 2,
-          "pf": 84.9,
-          "pa": 153.24
+          "ties": 0,
+          "pf": 303.45,
+          "pa": 303.9
         },
         "PattyMahomiee": {
-          "wins": 0,
-          "losses": 1,
-          "ties": 1,
-          "pf": 97.2,
-          "pa": 101.69
-        },
-        "seunghosama": {
           "wins": 1,
+          "losses": 1,
+          "ties": 0,
+          "pf": 225.64,
+          "pa": 207.4
+        },
+        "SeunghoSama": {
+          "wins": 2,
           "losses": 0,
-          "ties": 1,
-          "pf": 116.71,
-          "pa": 91.9
+          "ties": 0,
+          "pf": 231.28,
+          "pa": 175.51
         },
         "justinpark99": {
           "wins": 0,
-          "losses": 1,
-          "ties": 1,
-          "pf": 73.7,
-          "pa": 153.1
+          "losses": 2,
+          "ties": 0,
+          "pf": 175.28,
+          "pa": 270.45
         },
         "jay0jay1jay2": {
           "wins": 1,
-          "losses": 0,
-          "ties": 1,
-          "pf": 146.07,
-          "pa": 120.13
+          "losses": 1,
+          "ties": 0,
+          "pf": 252.08,
+          "pa": 272.05
         }
       },
       "justinpark99": {
         "jay0jay1jay2": {
           "wins": 0,
-          "losses": 2,
-          "ties": 2,
-          "pf": 192.89,
-          "pa": 216.05
+          "losses": 4,
+          "ties": 0,
+          "pf": 375.39,
+          "pa": 476.25
         },
         "daevn": {
-          "wins": 1,
+          "wins": 2,
           "losses": 1,
-          "ties": 1,
-          "pf": 238.82,
-          "pa": 217.7
+          "ties": 0,
+          "pf": 358.28,
+          "pa": 306.85
         },
         "natepark99": {
           "wins": 1,
-          "losses": 1,
-          "ties": 1,
-          "pf": 234.65,
-          "pa": 185.45
+          "losses": 2,
+          "ties": 0,
+          "pf": 310.59,
+          "pa": 291.73
         },
         "PattyMahomiee": {
           "wins": 0,
-          "losses": 1,
-          "ties": 1,
-          "pf": 113.3,
-          "pa": 170.53
+          "losses": 2,
+          "ties": 0,
+          "pf": 153.54,
+          "pa": 330.34
         },
-        "seunghosama": {
+        "SeunghoSama": {
           "wins": 0,
-          "losses": 1,
-          "ties": 2,
-          "pf": 108.69,
-          "pa": 118.58
+          "losses": 3,
+          "ties": 0,
+          "pf": 258.82,
+          "pa": 298.33
         },
         "Paul_Yoon": {
           "wins": 1,
-          "losses": 0,
-          "ties": 1,
-          "pf": 131.46,
-          "pa": 103.02
+          "losses": 1,
+          "ties": 0,
+          "pf": 240.09,
+          "pa": 253.99
         },
         "willie425": {
           "wins": 0,
-          "losses": 1,
-          "ties": 2,
-          "pf": 94.87,
-          "pa": 169.38
+          "losses": 3,
+          "ties": 0,
+          "pf": 239.3,
+          "pa": 411.11
         },
         "GibbyMyTD": {
           "wins": 0,
-          "losses": 1,
-          "ties": 1,
-          "pf": 77.22,
-          "pa": 129.83
+          "losses": 2,
+          "ties": 0,
+          "pf": 192.89,
+          "pa": 283.63
         },
         "jamescho0829": {
           "wins": 0,
-          "losses": 1,
-          "ties": 1,
-          "pf": 85.75,
-          "pa": 150.0
+          "losses": 2,
+          "ties": 0,
+          "pf": 166.87,
+          "pa": 238.29
         },
         "bsohn00": {
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
-          "ties": 1,
-          "pf": 153.1,
-          "pa": 73.7
+          "ties": 0,
+          "pf": 270.45,
+          "pa": 175.28
         },
         "cheigh": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
-          "ties": 1,
-          "pf": 97.93,
-          "pa": 115.19
+          "ties": 0,
+          "pf": 208.44,
+          "pa": 210.19
         }
       },
       "jay0jay1jay2": {
         "justinpark99": {
-          "wins": 2,
+          "wins": 4,
           "losses": 0,
-          "ties": 2,
-          "pf": 216.05,
-          "pa": 192.89
+          "ties": 0,
+          "pf": 476.25,
+          "pa": 375.39
         },
         "natepark99": {
-          "wins": 2,
+          "wins": 3,
           "losses": 0,
-          "ties": 1,
-          "pf": 232.55,
-          "pa": 194.85
+          "ties": 0,
+          "pf": 349.41,
+          "pa": 273.05
         },
         "daevn": {
           "wins": 2,
-          "losses": 0,
-          "ties": 1,
-          "pf": 262.08,
-          "pa": 213.08
+          "losses": 1,
+          "ties": 0,
+          "pf": 355.86,
+          "pa": 341.13
         },
-        "seunghosama": {
-          "wins": 1,
+        "SeunghoSama": {
+          "wins": 3,
           "losses": 0,
-          "ties": 2,
-          "pf": 103.85,
-          "pa": 87.24
+          "ties": 0,
+          "pf": 400.99,
+          "pa": 325.51
         },
         "PattyMahomiee": {
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
-          "ties": 1,
-          "pf": 148.15,
-          "pa": 95.78
+          "ties": 0,
+          "pf": 305.4,
+          "pa": 231.73
         },
         "willie425": {
           "wins": 0,
-          "losses": 1,
-          "ties": 2,
-          "pf": 118.28,
-          "pa": 145.32
+          "losses": 3,
+          "ties": 0,
+          "pf": 344.33,
+          "pa": 462.53
         },
         "Paul_Yoon": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
-          "ties": 1,
-          "pf": 88.78,
-          "pa": 144.71
+          "ties": 0,
+          "pf": 238.39,
+          "pa": 289.88
         },
         "jamescho0829": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
-          "ties": 1,
-          "pf": 67.62,
-          "pa": 134.84
+          "ties": 0,
+          "pf": 247.3,
+          "pa": 220.3
         },
         "GibbyMyTD": {
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
-          "ties": 1,
-          "pf": 137.67,
-          "pa": 93.85
+          "ties": 0,
+          "pf": 289.33,
+          "pa": 241.98
         },
         "cheigh": {
           "wins": 1,
-          "losses": 0,
-          "ties": 1,
-          "pf": 111.27,
-          "pa": 105.64
+          "losses": 1,
+          "ties": 0,
+          "pf": 219.87,
+          "pa": 270.87
         },
         "bsohn00": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
-          "ties": 1,
-          "pf": 120.13,
-          "pa": 146.07
+          "ties": 0,
+          "pf": 272.05,
+          "pa": 252.08
         }
       }
     }
@@ -36877,7 +36877,7 @@ window.__STATIC_DATA__ = {
           "rank": 11
         },
         {
-          "name": "seunghosama",
+          "name": "SeunghoSama",
           "wins": 4,
           "losses": 10,
           "pf": 1441.54,
@@ -36984,9 +36984,9 @@ window.__STATIC_DATA__ = {
         {
           "match": 3,
           "round": 2,
-          "team1": "seunghosama",
+          "team1": "SeunghoSama",
           "team2": "GibbyMyTD",
-          "winner": "seunghosama",
+          "winner": "SeunghoSama",
           "loser": "GibbyMyTD",
           "team1_pts": 118.9,
           "team2_pts": 124.2
@@ -37015,10 +37015,10 @@ window.__STATIC_DATA__ = {
         {
           "match": 6,
           "round": 3,
-          "team1": "seunghosama",
+          "team1": "SeunghoSama",
           "team2": "Paul_Yoon",
           "winner": "Paul_Yoon",
-          "loser": "seunghosama",
+          "loser": "SeunghoSama",
           "team1_pts": 102.89,
           "team2_pts": 84.78,
           "place": 1
@@ -37397,7 +37397,61 @@ window.__STATIC_DATA__ = {
     "Jeremy McNichols": "4219",
     "Parker Washington": "9487",
     "Los Angeles Rams": "LAR",
-    "New Orleans Saints": "NO"
+    "New Orleans Saints": "NO",
+    "Jawhar Jordan": "11588",
+    "Kevin Coleman Jr.": "13338",
+    "Josh Cameron": "13394",
+    "Tyrone Tracy Jr.": "11655",
+    "Josh Williams": "12787",
+    "Mike Washington Jr.": "13305",
+    "Matt Gay": "6083",
+    "Kenneth Walker III": "8151",
+    "Brian Robinson Jr.": "8154",
+    "Joe Milton": "11557",
+    "Spencer Shrader": "12185",
+    "Luther Burden III": "12519",
+    "Travis Etienne Jr.": "7543",
+    "Marvin Harrison Jr.": "11628",
+    "Harold Fannin Jr.": "12506",
+    "Ted Hurst III": "13317",
+    "Anthony Richardson Sr.": "9229",
+    "Will Reichard": "11792",
+    "Ollie Gordon II": "12495",
+    "Ryan Fitzgerald": "12961",
+    "Carson Beck": "13272",
+    "Reggie Virgil": "13297",
+    "KC Concepcion Jr.": "13298",
+    "Harrison Wallace III": "13670",
+    "Deebo Samuel Sr.": "5872",
+    "Michael Pittman Jr.": "6819",
+    "Chris Rodriguez Jr.": "10219",
+    "Drew Stevens": "13968",
+    "Aaron Jones Sr.": "4199",
+    "Jason Sanders": "5119",
+    "James Cook III": "8138",
+    "Brian Thomas Jr.": "11631",
+    "Kirk Cousins": "1166",
+    "Trey Smack": "13545",
+    "Mack Hollins": "4177",
+    "Mike Gesicki": "4993",
+    "Xavier Hutchinson": "10218",
+    "Chris Brazzell II": "13353",
+    "Samaje Perine": "4147",
+    "Kyle Pitts Sr.": "7553",
+    "Tommy Tremble": "7694",
+    "Jahan Dotson": "8119",
+    "Raheim Sanders": "12472",
+    "Dont'e Thornton Jr.": "12541",
+    "Konata Mumpfield": "12718",
+    "Omar Cooper Jr.": "13276"
   },
-  "player_values": {}
+  "player_values": {},
+  "years": [
+    "2025",
+    "2026"
+  ],
+  "completed_years": [
+    "2025"
+  ],
+  "finished_week": 15
 };
