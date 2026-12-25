@@ -5788,7 +5788,7 @@ window.__STATIC_DATA__ = {
           "weight": "224",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "search_rank": 173
         },
         {
