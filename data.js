@@ -8077,6 +8077,34 @@ window.__STATIC_DATA__ = {
     {
       "season": "2026",
       "week": 16,
+      "created": "Dec 25, 2026 • 12:31 PM PT",
+      "transaction_id": "1442287639855120384",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "bsohn00"
+      ],
+      "added": [
+        {
+          "name": "Calvin Ridley",
+          "position": "WR",
+          "team": "TEN"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Kimani Vidal",
+          "position": "RB",
+          "team": "LAC"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 16,
       "created": "Dec 25, 2026 • 3:09 AM PT",
       "transaction_id": "1442146316959379456",
       "type": "free_agent",
