@@ -6785,21 +6785,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 75
         },
         {
-          "player_id": "11647",
-          "espn_id": null,
-          "name": "Kimani Vidal",
-          "position": "RB",
-          "team": "LAC",
-          "birth_date": "2001-08-28",
-          "college": "Troy",
-          "height": "68",
-          "weight": "215",
-          "years_exp": 2,
-          "status": "Active",
-          "injury_status": "Questionable",
-          "search_rank": 141
-        },
-        {
           "player_id": "12462",
           "espn_id": null,
           "name": "Damien Martinez",
@@ -6993,6 +6978,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 697
+        },
+        {
+          "player_id": "4981",
+          "espn_id": 3925357,
+          "name": "Calvin Ridley",
+          "position": "WR",
+          "team": "TEN",
+          "birth_date": "1994-12-20",
+          "college": "Alabama",
+          "height": "73",
+          "weight": "190",
+          "years_exp": 8,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 180
         },
         {
           "player_id": "4993",
