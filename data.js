@@ -6143,6 +6143,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 630
         },
         {
+          "player_id": "4035",
+          "espn_id": 3054850,
+          "name": "Alvin Kamara",
+          "position": "RB",
+          "team": "NO",
+          "birth_date": "1995-07-25",
+          "college": "Tennessee",
+          "height": "70",
+          "weight": "215",
+          "years_exp": 9,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 119
+        },
+        {
           "player_id": "4199",
           "espn_id": 3042519,
           "name": "Aaron Jones Sr.",
@@ -8059,6 +8074,28 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 25, 2026 • 3:09 AM PT",
+      "transaction_id": "1442146316959379456",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "Paul_Yoon"
+      ],
+      "added": [
+        {
+          "name": "Alvin Kamara",
+          "position": "RB",
+          "team": "NO"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 16,
