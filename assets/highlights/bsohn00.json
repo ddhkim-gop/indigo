@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/NFL/status/2136563868545454185",
+      "player": "Trey Smack",
+      "meta": "K \u00b7 GB",
+      "date": "2026-12-25",
+      "author": "NFL",
+      "text": "Trey Smack nails the 49-yard attempt and makes it a one-possession game with less than 4 minutes left.\n\nGBvsCHI on Netflix",
+      "verified": true,
+      "faves": 189,
+      "secs": 7,
+      "game_id": "401873141",
+      "game_time": "Q4 3:51",
+      "play_key": "401873141:4018731413804",
+      "played_at": "2026-12-25T20:42:58Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2136563491917955072/img/_PN5aH_522gv3FTI.jpg",
+      "published": "2026-12-25T20:44:56Z",
+      "video": "https://video.twimg.com/amplify_video/2136563491917955072/vid/avc1/1920x1080/mkqMS3Cvi8lQi4Bd.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/HoustonTexans/status/2136313010914263210",
       "player": "C.J. Stroud",
       "meta": "QB \u00b7 HOU",
