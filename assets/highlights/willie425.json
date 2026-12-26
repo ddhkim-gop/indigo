@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50880702/bo-nix-delivers-go-ahead-td-pat-bryant",
+      "player": "Pat Bryant",
+      "meta": "WR \u00b7 DEN",
+      "date": "2026-12-26",
+      "author": "ESPN",
+      "text": "Bo Nix delivers a go-ahead TD to Pat Bryant",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873142",
+      "game_id": "401873142",
+      "game_time": "Q4 10:40",
+      "play_key": "401873142:4018731423408",
+      "played_at": "2026-12-26T00:01:16Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/3f36778871994e48aa700acb4000484a1161/3f36778871994e48aa700acb4000484a1161.jpg",
+      "published": "2026-12-26T00:11:26Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/3f367788-7199-4e48-aa70-0acb4000484a/3f367788-7199-4e48-aa70-0acb4000484a.mp4"
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50879212/caleb-williams-finds-rome-odunze-td-bears-strike-first",
       "player": "Rome Odunze & Caleb Williams",
       "meta": "QB \u00b7 CHI",
@@ -78,27 +97,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/d2ad95678b24429f94b1f1da02ca3b7f1261/d2ad95678b24429f94b1f1da02ca3b7f1261.jpg",
       "published": "2026-12-22T01:48:33Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/d2ad9567-8b24-429f-94b1-f1da02ca3b7f/d2ad9567-8b24-429f-94b1-f1da02ca3b7f.mp4"
-    },
-    {
-      "url": "https://x.com/Broncos/status/2134779493760008593",
-      "player": "Pat Bryant",
-      "meta": "WR \u00b7 DEN",
-      "date": "2026-12-20",
-      "author": "Broncos",
-      "text": "That's a TD\u203c\ufe0f\n\n#ProBowlVote + @PatBryant",
-      "verified": true,
-      "faves": 1173,
-      "secs": 18,
-      "game_id": "401873137",
-      "game_time": "Q2 3:46",
-      "play_key": "401873137:4018731371719",
-      "played_at": "2026-12-20T22:31:21Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134778893597081600/img/BlaqsBqWcfoc7HCG.jpg",
-      "published": "2026-12-20T22:34:28Z",
-      "video": "https://video.twimg.com/amplify_video/2134778893597081600/vid/avc1/1920x1080/-kPOAB2lORv8KF5S.mp4",
-      "author_name": "Denver Broncos",
-      "avatar": "https://pbs.twimg.com/profile_images/2112577385640116224/VdpaQL_v_normal.jpg",
-      "author_verified": true
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50840145/tyrone-tracy-jr-finds-end-zone-put-giants-ahead",
