@@ -1,6 +1,6 @@
 {
   "team": "justinpark99",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -185,25 +185,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/f1f3426b4b5f43c2b99af0ca126dac871247/f1f3426b4b5f43c2b99af0ca126dac871247.jpg",
       "published": "2026-12-20T01:33:25Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/f1f3426b-4b5f-43c2-b99a-f0ca126dac87/f1f3426b-4b5f-43c2-b99a-f0ca126dac87.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50814318/kaelon-black-speeds-49ers-td",
-      "player": "Kaelon Black",
-      "meta": "RB \u00b7 SF",
-      "date": "2026-12-18",
-      "author": "ESPN",
-      "text": "Kaelon Black speeds in for a 49ers TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873124",
-      "game_id": "401873124",
-      "game_time": "Q1 1:40",
-      "play_key": "401873124:401873124864",
-      "played_at": "2026-12-18T01:47:03Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ad5e1bcd958646ed83e8713e77c22ef41270/ad5e1bcd958646ed83e8713e77c22ef41270.jpg",
-      "published": "2026-12-18T01:56:50Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1218/ad5e1bcd-9586-46ed-83e8-713e77c22ef4/ad5e1bcd-9586-46ed-83e8-713e77c22ef4.mp4"
     },
     {
       "url": "https://x.com/NFL/status/2134853313669841125",
