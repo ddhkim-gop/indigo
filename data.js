@@ -6950,6 +6950,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 46
         },
         {
+          "player_id": "3286",
+          "espn_id": 3043116,
+          "name": "Demarcus Robinson",
+          "position": "WR",
+          "team": "SF",
+          "birth_date": "1994-09-21",
+          "college": "Florida",
+          "height": "73",
+          "weight": "202",
+          "years_exp": 10,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 679
+        },
+        {
           "player_id": "4039",
           "espn_id": 2977187,
           "name": "Cooper Kupp",
@@ -6963,21 +6978,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 196
-        },
-        {
-          "player_id": "4177",
-          "espn_id": 2991662,
-          "name": "Mack Hollins",
-          "position": "WR",
-          "team": "NE",
-          "birth_date": "1993-09-16",
-          "college": "North Carolina",
-          "height": "76",
-          "weight": "221",
-          "years_exp": 9,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 697
         },
         {
           "player_id": "4981",
@@ -8074,6 +8074,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 26, 2026 • 3:00 PM PT",
+      "transaction_id": "1442687670726701056",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "bsohn00"
+      ],
+      "added": [
+        {
+          "name": "Demarcus Robinson",
+          "position": "WR",
+          "team": "SF"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Mack Hollins",
+          "position": "WR",
+          "team": "NE"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 16,
@@ -37508,7 +37536,8 @@ window.__STATIC_DATA__ = {
     "Raheim Sanders": "12472",
     "Dont'e Thornton Jr.": "12541",
     "Konata Mumpfield": "12718",
-    "Omar Cooper Jr.": "13276"
+    "Omar Cooper Jr.": "13276",
+    "Demarcus Robinson": "3286"
   },
   "player_values": {},
   "years": [
