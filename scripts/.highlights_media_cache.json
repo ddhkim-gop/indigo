@@ -7205,6 +7205,16 @@
   "published": "2026-12-27T03:02:50Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/717660d1-9c73-4556-8706-1bb0ee4ebfaa/717660d1-9c73-4556-8706-1bb0ee4ebfaa.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50888794/antonio-williams-hits-gas-go-ahead-commanders-td": {
+  "espn_game": "401873147",
+  "game_id": "401873147",
+  "game_time": "Q4 6:25",
+  "play_key": "401873147:4018731473352",
+  "played_at": "2026-12-27T03:37:05Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/fd45aa23a2704230926b124ed62d55111379/fd45aa23a2704230926b124ed62d55111379.jpg",
+  "published": "2026-12-27T03:48:10Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/fd45aa23-a270-4230-926b-124ed62d5511/fd45aa23-a270-4230-926b-124ed62d5511.mp4"
+ },
  "https://www.youtube.com/shorts/-3eIqRHdETk": {
   "game_id": "401873019",
   "game_time": "Q2 3:43",
@@ -17554,6 +17564,24 @@
   "published": "2026-12-06T20:32:04Z",
   "video": "https://video.twimg.com/amplify_video/2129675026584506370/vid/avc1/1920x1080/YUL5mYqkcMKhtE65.mp4"
  },
+ "https://x.com/Commanders/status/2137018203490431464": {
+  "game_id": "401873147",
+  "game_time": "Q3 10:46",
+  "play_key": "401873147:4018731472231",
+  "played_at": "2026-12-27T02:49:13Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2137018082488946688/img/XL5KIWprkpWEkq1e.jpg",
+  "published": "2026-12-27T02:50:18Z",
+  "video": "https://video.twimg.com/amplify_video/2137018082488946688/vid/avc1/1920x1080/6sSxp09KkzGtDkA1.mp4"
+ },
+ "https://x.com/Commanders/status/2137030330292879377": {
+  "game_id": "401873147",
+  "game_time": "Q4 6:25",
+  "play_key": "401873147:4018731473352",
+  "played_at": "2026-12-27T03:37:05Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2137030134448181248/img/4LliFO4t0ObAEPPf.jpg",
+  "published": "2026-12-27T03:38:29Z",
+  "video": "https://video.twimg.com/amplify_video/2137030134448181248/vid/avc1/1920x1080/zs9Ff4hwCojONiBh.mp4"
+ },
  "https://x.com/CommandersLead/status/2095582297110012226": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2095582113433366528/img/hBAN3cgSmR2C0nCS.jpg?name=orig",
   "video": "https://video.twimg.com/amplify_video/2095582113433366528/vid/avc1/1290x724/pIUFUchdSRnG1iY_.mp4?tag=29"
@@ -26271,6 +26299,20 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2137018173564342272/img/IQQwF3IliiO277eG.jpg",
   "published": "2026-12-27T02:53:29Z",
   "video": "https://video.twimg.com/amplify_video/2137018173564342272/vid/avc1/1920x1080/l1zZGoCO2zJ6gNq7.mp4"
+ },
+ "https://x.com/NFL/status/2137029766004011480": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2137029628040749056/img/T2dRZfT83qlhEtby.jpg",
+  "published": "2026-12-27T03:36:14Z",
+  "video": "https://video.twimg.com/amplify_video/2137029628040749056/vid/avc1/1920x1080/t3xC1wKkkqvSy-N7.mp4"
+ },
+ "https://x.com/NFL/status/2137030396873408645": {
+  "game_id": "401873147",
+  "game_time": "Q3 1:14",
+  "play_key": "401873147:4018731472816",
+  "played_at": "2026-12-27T03:15:22Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2137030111044263936/img/X9JfCye8HruJ6Ri_.jpg",
+  "published": "2026-12-27T03:38:45Z",
+  "video": "https://video.twimg.com/amplify_video/2137030111044263936/vid/avc1/1920x1080/Fth_AizFUYZPQjyK.mp4"
  },
  "https://x.com/NFLBrasil/status/2093514185812431184": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2093514163834269696/img/j7GWyppCmf8GOls3.jpg?name=orig",
