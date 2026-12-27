@@ -6113,6 +6113,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 179
         },
         {
+          "player_id": "12634",
+          "espn_id": null,
+          "name": "Jordan Watkins",
+          "position": "WR",
+          "team": "SF",
+          "birth_date": "2002-02-15",
+          "college": "Ole Miss",
+          "height": "71",
+          "weight": "196",
+          "years_exp": 1,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 999
+        },
+        {
           "player_id": "13411",
           "espn_id": null,
           "name": "Zavion Thomas",
@@ -6141,21 +6156,6 @@ window.__STATIC_DATA__ = {
           "status": "Inactive",
           "injury_status": "IR",
           "search_rank": 630
-        },
-        {
-          "player_id": "4035",
-          "espn_id": 3054850,
-          "name": "Alvin Kamara",
-          "position": "RB",
-          "team": "NO",
-          "birth_date": "1995-07-25",
-          "college": "Tennessee",
-          "height": "70",
-          "weight": "215",
-          "years_exp": 9,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 119
         },
         {
           "player_id": "4199",
@@ -8074,6 +8074,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 26, 2026 • 11:47 PM PT",
+      "transaction_id": "1442820218823925760",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "Paul_Yoon"
+      ],
+      "added": [
+        {
+          "name": "Jordan Watkins",
+          "position": "WR",
+          "team": "SF"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Alvin Kamara",
+          "position": "RB",
+          "team": "NO"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 16,
@@ -37537,7 +37565,8 @@ window.__STATIC_DATA__ = {
     "Dont'e Thornton Jr.": "12541",
     "Konata Mumpfield": "12718",
     "Omar Cooper Jr.": "13276",
-    "Demarcus Robinson": "3286"
+    "Demarcus Robinson": "3286",
+    "Jordan Watkins": "12634"
   },
   "player_values": {},
   "years": [
