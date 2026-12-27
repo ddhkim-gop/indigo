@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/AtlantaFalcons/status/2137252541146480926",
+      "player": "Zachariah Branch",
+      "meta": "WR \u00b7 ATL",
+      "date": "2026-12-27",
+      "author": "AtlantaFalcons",
+      "text": "Gotta be quicker than that \ud83d\ude43\n\n@zachariahbranch \n\nCBS | NFL+",
+      "verified": true,
+      "faves": 413,
+      "secs": 6,
+      "game_id": "401873146",
+      "game_time": "Q1 5:40",
+      "play_key": "401873146:401873146486",
+      "played_at": "2026-12-27T18:18:42Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2137252523098415104/img/E9e7B6qmM4zPSBvl.jpg",
+      "published": "2026-12-27T18:21:28Z",
+      "video": "https://video.twimg.com/amplify_video/2137252523098415104/vid/avc1/576x720/LG3Y35nZ1crEgsbo.mp4?tag=16",
+      "author_name": "Atlanta Falcons",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50888192/justin-jefferson-reaches-1000-yards-seventh-straight-season",
       "player": "Kyler Murray",
       "meta": "QB \u00b7 MIN",
@@ -164,6 +185,23 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/db02777f344847a3a9c92215b3b4d0f71195/db02777f344847a3a9c92215b3b4d0f71195.jpg",
       "published": "2026-12-20T00:31:01Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/db02777f-3448-47a3-a9c9-2215b3b4d0f7/db02777f-3448-47a3-a9c9-2215b3b4d0f7.mp4"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/CNnXGrLUihU",
+      "player": "Zachariah Branch",
+      "meta": "WR \u00b7 ATL",
+      "date": "2026-12-27",
+      "author": "AtlantaFalcons",
+      "text": "Zachariah branch\u2019s juke stat is a 99 CBS | NFL+ #nfl #atlantafalcons",
+      "verified": false,
+      "faves": 32,
+      "secs": 12,
+      "poster": "https://i.ytimg.com/vi/CNnXGrLUihU/hqdefault.jpg",
+      "published": "2026-12-27T18:57:17Z",
+      "youtube": "CNnXGrLUihU",
+      "author_name": "Atlanta Falcons",
+      "avatar": "",
+      "author_verified": true
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50870056/davante-adams-ruled-showdown-seahawks",
