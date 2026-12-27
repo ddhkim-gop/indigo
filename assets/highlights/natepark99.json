@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/NFL/status/2137288151345627509",
+      "player": "Jalen Coker",
+      "meta": "WR \u00b7 CAR",
+      "date": "2026-12-27",
+      "author": "NFL",
+      "text": "Bryce Young &amp; Jalen Coker connect on 4th down!\n\nCARvsPIT on FOX/FOX One\nStream on @NFLPlus",
+      "verified": true,
+      "faves": 600,
+      "secs": 12,
+      "game_id": "401873144",
+      "game_time": "Q4 8:19",
+      "play_key": "401873144:4018731443783",
+      "played_at": "2026-12-27T20:41:40Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2137287965164597248/img/1_CuxAb2EG_SzN-g.jpg",
+      "published": "2026-12-27T20:42:58Z",
+      "video": "https://video.twimg.com/amplify_video/2137287965164597248/vid/avc1/1920x1080/Ec9UGCpm5BlvTEpZ.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/NFL/status/2137263778429616498",
       "player": "Justin Herbert",
       "meta": "QB \u00b7 LAC",
