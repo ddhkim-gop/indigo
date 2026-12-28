@@ -7237,6 +7237,22 @@
   "published": "2026-12-27T18:21:04Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/320031b8-4abd-4539-b4e4-ae8e240c94e8/320031b8-4abd-4539-b4e4-ae8e240c94e8.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50892572/jakobi-lane-makes-sensational-one-handed-snag": {
+  "espn_game": "401873149",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/748804c6-ea50-419e-a933-02228586dfb7/748804c6-ea50-419e-a933-02228586dfb7.jpg",
+  "published": "2026-12-27T18:21:13Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/748804c6-ea50-419e-a933-02228586dfb7/748804c6-ea50-419e-a933-02228586dfb7.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50892619/justice-hill-uses-speed-24-yard-rushing-td": {
+  "espn_game": "401873149",
+  "game_id": "401873149",
+  "game_time": "Q1 10:15",
+  "play_key": "401873149:401873149331",
+  "played_at": "2026-12-27T18:13:12Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/ec233915-1dfe-4eb0-a84a-692d882c5e47/ec233915-1dfe-4eb0-a84a-692d882c5e47.jpg",
+  "published": "2026-12-27T18:27:14Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/ec233915-1dfe-4eb0-a84a-692d882c5e47/ec233915-1dfe-4eb0-a84a-692d882c5e47.mp4"
+ },
  "https://www.espn.com/video/clip/_/id/50893010/aaron-glenn-blast-throwing-challenge-flag-garrett-wilson-grab": {
   "espn_game": "401873151",
   "game_id": "401873151",
@@ -7346,6 +7362,12 @@
   "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/e2cb638a-856d-4774-b1e0-3620f1f4f3c7/e2cb638a-856d-4774-b1e0-3620f1f4f3c7.jpg",
   "published": "2026-12-27T20:29:20Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/e2cb638a-856d-4774-b1e0-3620f1f4f3c7/e2cb638a-856d-4774-b1e0-3620f1f4f3c7.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50894013/kaytron-allen-runs-lane-put-miami-ahead": {
+  "espn_game": "401873150",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/4d05632a209848ca917bb36102802454987/4d05632a209848ca917bb36102802454987.jpg",
+  "published": "2026-12-27T20:54:06Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/4d05632a-2098-48ca-917b-b36102802454/4d05632a-2098-48ca-917b-b36102802454.mp4"
  },
  "https://www.espn.com/video/clip/_/id/50894143/shedeur-sanders-hits-denzel-boston-5-yard-td-pass": {
   "espn_game": "401873149",
