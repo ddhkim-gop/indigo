@@ -6700,7 +6700,7 @@ window.__STATIC_DATA__ = {
           "weight": "225",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 122
         },
         {
@@ -11181,7 +11181,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jauan Jennings",
           "position": "WR",
-          "team": "WAS"
+          "team": null
         }
       ],
       "faab": 0,
