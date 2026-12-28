@@ -1,6 +1,6 @@
 {
   "team": "bsohn00",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -187,67 +187,6 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/02380d39-cecc-4715-b063-0b7d511f5dcb/02380d39-cecc-4715-b063-0b7d511f5dcb.mp4"
     },
     {
-      "url": "https://x.com/Raiders/status/2134783011866763556",
-      "player": "Ashton Jeanty",
-      "meta": "RB \u00b7 LV",
-      "date": "2026-12-20",
-      "author": "Raiders",
-      "text": "Deuce cuttin' loose \u270c\ufe0f\n\n#ProBowlVote + Ashton Jeanty\n\n#DENvsLV | \ud83d\udcfa CBS",
-      "verified": true,
-      "faves": 1198,
-      "secs": 14,
-      "game_id": "401873137",
-      "game_time": "Q2 0:29",
-      "play_key": "401873137:4018731372012",
-      "played_at": "2026-12-20T22:47:04Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134782841573793792/img/sS4a8yRAUhAsvUCD.jpg",
-      "published": "2026-12-20T22:48:27Z",
-      "video": "https://video.twimg.com/amplify_video/2134782841573793792/vid/avc1/1920x1080/0010U8idDsrCVH-e.mp4",
-      "author_name": "Raiders",
-      "avatar": "",
-      "author_verified": true
-    },
-    {
-      "url": "https://www.youtube.com/shorts/2eKuhjS3KIs",
-      "player": "Zachariah Branch",
-      "meta": "WR \u00b7 ATL",
-      "date": "2026-12-20",
-      "author": "AtlantaFalcons",
-      "text": "Drake London hype for the rookie Zachariah Branch after his first career touchdown! #nfl #atlanta",
-      "verified": true,
-      "faves": 527,
-      "secs": 14,
-      "game_id": "401873127",
-      "game_time": "Q4 0:25",
-      "play_key": "401873127:4018731274022",
-      "played_at": "2026-12-20T20:55:56Z",
-      "poster": "https://i.ytimg.com/vi/2eKuhjS3KIs/hqdefault.jpg",
-      "published": "2026-12-20T21:49:15Z",
-      "youtube": "2eKuhjS3KIs",
-      "author_name": "Atlanta Falcons",
-      "avatar": "",
-      "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50832405/sam-darnold-finds-cooper-kupp-go-ahead-seahawks-td",
-      "player": "Cooper Kupp",
-      "meta": "WR \u00b7 SEA",
-      "date": "2026-12-20",
-      "author": "ESPN",
-      "text": "Sam Darnold finds Cooper Kupp for go-ahead Seahawks TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873125",
-      "game_id": "401873125",
-      "game_time": "Q4 10:07",
-      "play_key": "401873125:4018731253007",
-      "played_at": "2026-12-20T00:17:18Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/db02777f344847a3a9c92215b3b4d0f71195/db02777f344847a3a9c92215b3b4d0f71195.jpg",
-      "published": "2026-12-20T00:31:01Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/db02777f-3448-47a3-a9c9-2215b3b4d0f7/db02777f-3448-47a3-a9c9-2215b3b4d0f7.mp4"
-    },
-    {
       "url": "https://www.youtube.com/shorts/CNnXGrLUihU",
       "player": "Zachariah Branch",
       "meta": "WR \u00b7 ATL",
@@ -278,21 +217,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_rams_ia/dm_261223_rams_ia.jpg",
       "published": "2026-12-24T00:42:33Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1223/dm_261223_rams_ia/dm_261223_rams_ia.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50839108/carnell-tate-exits-game-1st-quarter",
-      "player": "Carnell Tate",
-      "meta": "WR \u00b7 TEN",
-      "date": "2026-12-20",
-      "author": "ESPN",
-      "text": "Carnell Tate exits game in 1st quarter",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873131",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/6dae9a6e80e84ee8bd080f427c68cd62998/6dae9a6e80e84ee8bd080f427c68cd62998.jpg",
-      "published": "2026-12-20T18:50:03Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/6dae9a6e-80e8-4ee8-bd08-0f427c68cd62/6dae9a6e-80e8-4ee8-bd08-0f427c68cd62.mp4"
     }
   ]
 }
