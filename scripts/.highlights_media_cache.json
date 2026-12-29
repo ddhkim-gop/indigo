@@ -7489,6 +7489,12 @@
   "published": "2026-12-28T04:16:27Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/f5831722-6cda-4ec2-a4ef-d20fb60c20dd/f5831722-6cda-4ec2-a4ef-d20fb60c20dd.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50898022/dak-prescott-comes-short-fourth-jags-hold-on": {
+  "espn_game": "401873154",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1228/a6c1df73-b27c-4907-b8dc-d90fb3685ab9/a6c1df73-b27c-4907-b8dc-d90fb3685ab9.jpg",
+  "published": "2026-12-28T04:50:47Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/a6c1df73-b27c-4907-b8dc-d90fb3685ab9/a6c1df73-b27c-4907-b8dc-d90fb3685ab9.mp4"
+ },
  "https://www.youtube.com/shorts/-3eIqRHdETk": {
   "game_id": "401873019",
   "game_time": "Q2 3:43",
@@ -12656,6 +12662,11 @@
   "published": "2026-10-07T02:00:26Z",
   "youtube": "bFaNY1q7Mso"
  },
+ "https://www.youtube.com/shorts/bHdh9bGcs4g": {
+  "poster": "https://i.ytimg.com/vi/bHdh9bGcs4g/hqdefault.jpg",
+  "published": "2026-12-28T21:00:44Z",
+  "youtube": "bHdh9bGcs4g"
+ },
  "https://www.youtube.com/shorts/bIztlHIUf-M": {
   "poster": "https://i.ytimg.com/vi/bIztlHIUf-M/hqdefault.jpg",
   "published": "2026-11-20T19:10:41Z",
@@ -13639,6 +13650,11 @@
   "poster": "https://i.ytimg.com/vi/iBW0DG4LMNg/hqdefault.jpg",
   "published": "2026-12-06T21:52:33Z",
   "youtube": "iBW0DG4LMNg"
+ },
+ "https://www.youtube.com/shorts/iBnRzh9xADc": {
+  "poster": "https://i.ytimg.com/vi/iBnRzh9xADc/hqdefault.jpg",
+  "published": "2026-12-29T00:40:55Z",
+  "youtube": "iBnRzh9xADc"
  },
  "https://www.youtube.com/shorts/iDPo7mu2biA": {
   "poster": "https://i.ytimg.com/vi/iDPo7mu2biA/hqdefault.jpg",
@@ -15329,6 +15345,11 @@
   "poster": "https://i.ytimg.com/vi/vUa3dWOOGf0/hqdefault.jpg",
   "published": "2026-12-13T18:49:53Z",
   "youtube": "vUa3dWOOGf0"
+ },
+ "https://www.youtube.com/shorts/vYv6RhSczlU": {
+  "poster": "https://i.ytimg.com/vi/vYv6RhSczlU/hqdefault.jpg",
+  "published": "2026-12-28T22:26:14Z",
+  "youtube": "vYv6RhSczlU"
  },
  "https://www.youtube.com/shorts/vcnGtjJOqoE": {
   "game_id": "401873144",
@@ -19360,6 +19381,11 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2134847312434278400/img/3sHAE6kv9_Yc8eIk.jpg",
   "published": "2026-12-21T03:04:54Z",
   "video": "https://video.twimg.com/amplify_video/2134847312434278400/vid/avc1/1920x1080/AkFG-UgSl2bi9Q2l.mp4"
+ },
+ "https://x.com/Lions/status/2137718488374329666": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2137718166574780417/img/e_JcMSxk_yKvfTxl.jpg",
+  "published": "2026-12-29T01:12:59Z",
+  "video": "https://video.twimg.com/amplify_video/2137718166574780417/vid/avc1/720x1280/GWuHRDsT9dyjTls2.mp4"
  },
  "https://x.com/LombardiHimself/status/2089805810197201371": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2089805579942584320/img/Ld9_5tBLY5AYjEbJ.jpg?name=orig",
