@@ -8063,7 +8063,7 @@ window.__STATIC_DATA__ = {
     {
       "user_id": "1267141287522357248",
       "username": "daevn",
-      "avatar_url": "https://sleepercdn.com/avatars/thumbs/18c41d9ea4889ec3129db1fb2d1b9694",
+      "avatar_url": "https://sleepercdn.com/avatars/thumbs/d0c492a61fca5d310ecbc3419b0c1f0d",
       "is_active": true
     },
     {
