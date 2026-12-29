@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Lions/status/2137730331281162366",
+      "player": "Amon-Ra St. Brown",
+      "meta": "WR \u00b7 DET",
+      "date": "2026-12-29",
+      "author": "Lions",
+      "text": "A dart from JG to ARSB for 30",
+      "verified": true,
+      "faves": 227,
+      "secs": 35,
+      "game_id": "401873155",
+      "game_time": "Q2 13:47",
+      "play_key": "401873155:4018731551077",
+      "played_at": "2026-12-29T01:58:07Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2137730112548110336/img/dxAHl1gVel004xQr.jpg",
+      "published": "2026-12-29T02:00:02Z",
+      "video": "https://video.twimg.com/amplify_video/2137730112548110336/vid/avc1/1920x1080/MV7iZbu66L6-yJEF.mp4",
+      "author_name": "Detroit Lions",
+      "avatar": "https://pbs.twimg.com/profile_images/2135230692241924096/lma38-wy_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50896025/tony-pollard-1-yard-td-brings-titans-six",
       "player": "Tony Pollard",
       "meta": "RB \u00b7 TEN",
