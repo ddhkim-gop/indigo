@@ -37576,5 +37576,5 @@ window.__STATIC_DATA__ = {
   "completed_years": [
     "2025"
   ],
-  "finished_week": 15
+  "finished_week": 16
 };
