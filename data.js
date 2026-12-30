@@ -6143,19 +6143,19 @@ window.__STATIC_DATA__ = {
           "search_rank": 364
         },
         {
-          "player_id": "13968",
-          "espn_id": null,
-          "name": "Drew Stevens",
+          "player_id": "2747",
+          "espn_id": 2473037,
+          "name": "Jason Myers",
           "position": "K",
-          "team": "WAS",
-          "birth_date": "2003-12-09",
-          "college": "Iowa",
-          "height": "73",
-          "weight": "213",
-          "years_exp": 0,
-          "status": "Inactive",
-          "injury_status": "IR",
-          "search_rank": 630
+          "team": "SEA",
+          "birth_date": "1991-05-12",
+          "college": "Marist",
+          "height": "70",
+          "weight": "190",
+          "years_exp": 11,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 124
         },
         {
           "player_id": "4199",
@@ -8074,6 +8074,50 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 30, 2026 • 10:53 AM PT",
+      "transaction_id": "1444074903660675072",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "Paul_Yoon"
+      ],
+      "added": [
+        {
+          "name": "Jason Myers",
+          "position": "K",
+          "team": "SEA"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 30, 2026 • 10:52 AM PT",
+      "transaction_id": "1444074807640485888",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "Paul_Yoon"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Drew Stevens",
+          "position": "K",
+          "team": "WAS"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 17,
