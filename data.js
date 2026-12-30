@@ -4082,21 +4082,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 38
         },
         {
-          "player_id": "12787",
-          "espn_id": null,
-          "name": "Josh Williams",
-          "position": "RB",
-          "team": "TB",
-          "birth_date": "2001-06-09",
-          "college": "LSU",
-          "height": "69",
-          "weight": "210",
-          "years_exp": 1,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 655
-        },
-        {
           "player_id": "13296",
           "espn_id": null,
           "name": "Caleb Douglas",
@@ -4312,6 +4297,21 @@ window.__STATIC_DATA__ = {
           "name": "Houston Texans",
           "position": "DEF",
           "team": "HOU",
+          "birth_date": null,
+          "college": null,
+          "height": null,
+          "weight": null,
+          "years_exp": null,
+          "status": null,
+          "injury_status": null,
+          "search_rank": null
+        },
+        {
+          "player_id": "LV",
+          "espn_id": null,
+          "name": "Las Vegas Raiders",
+          "position": "DEF",
+          "team": "LV",
           "birth_date": null,
           "college": null,
           "height": null,
@@ -8074,6 +8074,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 30, 2026 • 12:15 AM PT",
+      "transaction_id": "1443914394516873216",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "willie425"
+      ],
+      "added": [
+        {
+          "name": "Las Vegas Raiders",
+          "position": "DEF",
+          "team": "LV"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Josh Williams",
+          "position": "RB",
+          "team": "TB"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 16,
