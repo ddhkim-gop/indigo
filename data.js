@@ -3671,19 +3671,19 @@ window.__STATIC_DATA__ = {
           "search_rank": 32
         },
         {
-          "player_id": "11588",
+          "player_id": "12482",
           "espn_id": null,
-          "name": "Jawhar Jordan",
-          "position": "RB",
-          "team": "HOU",
-          "birth_date": "1999-08-18",
-          "college": "Louisville",
-          "height": "70",
-          "weight": "185",
-          "years_exp": 2,
+          "name": "Savion Williams",
+          "position": "WR",
+          "team": "GB",
+          "birth_date": "2001-11-22",
+          "college": "TCU",
+          "height": "76",
+          "weight": "222",
+          "years_exp": 1,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 643
+          "search_rank": 679
         },
         {
           "player_id": "12524",
@@ -5330,11 +5330,11 @@ window.__STATIC_DATA__ = {
           "search_rank": 104
         },
         {
-          "player_id": "DET",
+          "player_id": "CLE",
           "espn_id": null,
-          "name": "Detroit Lions",
+          "name": "Cleveland Browns",
           "position": "DEF",
-          "team": "DET",
+          "team": "CLE",
           "birth_date": null,
           "college": null,
           "height": null,
@@ -5471,21 +5471,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 327
         },
         {
-          "player_id": "13272",
-          "espn_id": null,
-          "name": "Carson Beck",
-          "position": "QB",
-          "team": "ARI",
-          "birth_date": "2002-11-19",
-          "college": "Miami (FL)",
-          "height": "76",
-          "weight": "233",
-          "years_exp": 0,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 287
-        },
-        {
           "player_id": "13285",
           "espn_id": null,
           "name": "Malachi Fields",
@@ -5514,6 +5499,21 @@ window.__STATIC_DATA__ = {
           "status": "Inactive",
           "injury_status": "IR",
           "search_rank": 52
+        },
+        {
+          "player_id": "13289",
+          "espn_id": null,
+          "name": "Drew Allar",
+          "position": "QB",
+          "team": "PIT",
+          "birth_date": "2004-03-08",
+          "college": "Penn State",
+          "height": "77",
+          "weight": "228",
+          "years_exp": 0,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 362
         },
         {
           "player_id": "13293",
@@ -8077,6 +8077,112 @@ window.__STATIC_DATA__ = {
     {
       "season": "2026",
       "week": 16,
+      "created": "Dec 29, 2026 • 11:27 PM PT",
+      "transaction_id": "1443902339311230976",
+      "type": "waiver",
+      "status": "complete",
+      "teams": [
+        "GibbyMyTD"
+      ],
+      "added": [
+        {
+          "name": "Cleveland Browns",
+          "position": "DEF",
+          "team": "CLE"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Detroit Lions",
+          "position": "DEF",
+          "team": "DET"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": "Your waiver claim was processed successfully!"
+    },
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 29, 2026 • 6:09 PM PT",
+      "transaction_id": "1443822388960571392",
+      "type": "waiver",
+      "status": "failed",
+      "teams": [
+        "jamescho0829"
+      ],
+      "added": [
+        {
+          "name": "Savion Williams",
+          "position": "WR",
+          "team": "GB"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": "This player was claimed by another owner."
+    },
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 27, 2026 • 7:35 PM PT",
+      "transaction_id": "1443119184815882240",
+      "type": "waiver",
+      "status": "complete",
+      "teams": [
+        "natepark99"
+      ],
+      "added": [
+        {
+          "name": "Drew Allar",
+          "position": "QB",
+          "team": "PIT"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Carson Beck",
+          "position": "QB",
+          "team": "ARI"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 1,
+      "notes": "Your waiver claim was processed successfully!"
+    },
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 27, 2026 • 9:50 AM PT",
+      "transaction_id": "1442971990876000256",
+      "type": "waiver",
+      "status": "complete",
+      "teams": [
+        "PattyMahomiee"
+      ],
+      "added": [
+        {
+          "name": "Savion Williams",
+          "position": "WR",
+          "team": "GB"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Jawhar Jordan",
+          "position": "RB",
+          "team": "HOU"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 5,
+      "notes": "Your waiver claim was processed successfully!"
+    },
+    {
+      "season": "2026",
+      "week": 16,
       "created": "Dec 26, 2026 • 11:47 PM PT",
       "transaction_id": "1442820218823925760",
       "type": "free_agent",
@@ -8129,6 +8235,50 @@ window.__STATIC_DATA__ = {
       "faab": 0,
       "waiver_bid": 0,
       "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 25, 2026 • 1:27 PM PT",
+      "transaction_id": "1442301873485791232",
+      "type": "waiver",
+      "status": "failed",
+      "teams": [
+        "willie425"
+      ],
+      "added": [
+        {
+          "name": "Savion Williams",
+          "position": "WR",
+          "team": "GB"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 4,
+      "notes": "This player was claimed by another owner."
+    },
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 25, 2026 • 1:03 PM PT",
+      "transaction_id": "1442295700166574080",
+      "type": "waiver",
+      "status": "failed",
+      "teams": [
+        "SeunghoSama"
+      ],
+      "added": [
+        {
+          "name": "Savion Williams",
+          "position": "WR",
+          "team": "GB"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": "This player was claimed by another owner."
     },
     {
       "season": "2026",
