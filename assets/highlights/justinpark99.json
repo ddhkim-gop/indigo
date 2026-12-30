@@ -1,6 +1,6 @@
 {
   "team": "justinpark99",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -105,25 +105,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/5b05edceba984fe683a50929fdcc08451236/5b05edceba984fe683a50929fdcc08451236.jpg",
       "published": "2026-12-27T01:30:11Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/5b05edce-ba98-4fe6-83a5-0929fdcc0845/5b05edce-ba98-4fe6-83a5-0929fdcc0845.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50853467/tommy-devito-finds-wide-open-eli-raridon-opening-patriots-td",
-      "player": "Eli Raridon & Drake Maye",
-      "meta": "QB \u00b7 NE",
-      "date": "2026-12-22",
-      "author": "ESPN",
-      "text": "Tommy DeVito finds a wide open Eli Raridon for opening Patriots TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873139",
-      "game_id": "401873139",
-      "game_time": "Q1 9:49",
-      "play_key": "401873139:401873139329",
-      "played_at": "2026-12-22T01:23:53Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/eac9f205b40b41aa8c55663a7a65942a1262/eac9f205b40b41aa8c55663a7a65942a1262.jpg",
-      "published": "2026-12-22T01:36:26Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/eac9f205-b40b-41aa-8c55-663a7a65942a/eac9f205-b40b-41aa-8c55-663a7a65942a.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50894013/kaytron-allen-runs-lane-put-miami-ahead",
