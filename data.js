@@ -5456,19 +5456,19 @@ window.__STATIC_DATA__ = {
           "search_rank": 49
         },
         {
-          "player_id": "12961",
-          "espn_id": null,
-          "name": "Ryan Fitzgerald",
+          "player_id": "1264",
+          "espn_id": 15683,
+          "name": "Justin Tucker",
           "position": "K",
-          "team": "CAR",
-          "birth_date": "2000-08-13",
-          "college": "Florida State",
-          "height": "71",
-          "weight": "201",
-          "years_exp": 1,
+          "team": "KC",
+          "birth_date": "1989-11-21",
+          "college": "Texas",
+          "height": "72",
+          "weight": "191",
+          "years_exp": 14,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 327
+          "search_rank": 660
         },
         {
           "player_id": "13285",
@@ -8074,6 +8074,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 30, 2026 • 8:25 AM PT",
+      "transaction_id": "1444037700926595072",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "natepark99"
+      ],
+      "added": [
+        {
+          "name": "Justin Tucker",
+          "position": "K",
+          "team": "KC"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Ryan Fitzgerald",
+          "position": "K",
+          "team": "CAR"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 17,
@@ -37744,7 +37772,8 @@ window.__STATIC_DATA__ = {
     "Konata Mumpfield": "12718",
     "Omar Cooper Jr.": "13276",
     "Demarcus Robinson": "3286",
-    "Jordan Watkins": "12634"
+    "Jordan Watkins": "12634",
+    "Justin Tucker": "1264"
   },
   "player_values": {},
   "years": [
