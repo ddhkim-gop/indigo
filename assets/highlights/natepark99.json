@@ -1,6 +1,6 @@
 {
   "team": "natepark99",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -22,6 +22,27 @@
       "video": "https://video.twimg.com/amplify_video/2137322128147976192/vid/avc1/1920x1080/gKoDFFpoj9BQSmUh.mp4",
       "author_name": "Kansas City Chiefs",
       "avatar": "https://pbs.twimg.com/profile_images/2007106813859184640/FWg8XWsT_normal.jpg",
+      "author_verified": true
+    },
+    {
+      "url": "https://x.com/NFL/status/2137289983572762879",
+      "player": "Drew Allar",
+      "meta": "QB \u00b7 PIT",
+      "date": "2026-12-27",
+      "author": "NFL",
+      "text": "DREW ALLAR RUSHING TOUCHDOWN!\n\nCARvsPIT on FOX/FOX One\nStream on @NFLPlus",
+      "verified": true,
+      "faves": 1030,
+      "secs": 11,
+      "game_id": "401873144",
+      "game_time": "Q4 5:03",
+      "play_key": "401873144:4018731444044",
+      "played_at": "2026-12-27T20:49:20Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2137289881055576064/img/trdIEuM6B-8MLGMN.jpg",
+      "published": "2026-12-27T20:50:15Z",
+      "video": "https://video.twimg.com/amplify_video/2137289881055576064/vid/avc1/1920x1080/CX2NQRaE96IYbFUt.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
       "author_verified": true
     },
     {
