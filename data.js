@@ -4478,6 +4478,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 108
         },
         {
+          "player_id": "13303",
+          "espn_id": null,
+          "name": "Cade Klubnik",
+          "position": "QB",
+          "team": "NYJ",
+          "birth_date": "2003-10-10",
+          "college": "Clemson",
+          "height": "74",
+          "weight": "207",
+          "years_exp": 0,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 398
+        },
+        {
           "player_id": "13311",
           "espn_id": null,
           "name": "Chris Bell",
@@ -4611,21 +4626,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 64
-        },
-        {
-          "player_id": "8172",
-          "espn_id": null,
-          "name": "Greg Dulcich",
-          "position": "TE",
-          "team": "MIA",
-          "birth_date": "2000-03-26",
-          "college": "UCLA",
-          "height": "76",
-          "weight": "245",
-          "years_exp": 4,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 230
         },
         {
           "player_id": "8228",
@@ -8074,6 +8074,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 31, 2026 • 12:24 AM PT",
+      "transaction_id": "1444279095029399552",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "jamescho0829"
+      ],
+      "added": [
+        {
+          "name": "Cade Klubnik",
+          "position": "QB",
+          "team": "NYJ"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Greg Dulcich",
+          "position": "TE",
+          "team": "MIA"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 17,
@@ -37817,7 +37845,8 @@ window.__STATIC_DATA__ = {
     "Omar Cooper Jr.": "13276",
     "Demarcus Robinson": "3286",
     "Jordan Watkins": "12634",
-    "Justin Tucker": "1264"
+    "Justin Tucker": "1264",
+    "Cade Klubnik": "13303"
   },
   "player_values": {},
   "years": [
