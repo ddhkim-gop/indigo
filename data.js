@@ -3671,6 +3671,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 32
         },
         {
+          "player_id": "11593",
+          "espn_id": null,
+          "name": "Brevyn Spann-Ford",
+          "position": "TE",
+          "team": "DAL",
+          "birth_date": "1999-12-27",
+          "college": "Minnesota",
+          "height": "78",
+          "weight": "265",
+          "years_exp": 2,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 634
+        },
+        {
           "player_id": "12482",
           "espn_id": null,
           "name": "Savion Williams",
@@ -3946,21 +3961,6 @@ window.__STATIC_DATA__ = {
           "name": "Buffalo Bills",
           "position": "DEF",
           "team": "BUF",
-          "birth_date": null,
-          "college": null,
-          "height": null,
-          "weight": null,
-          "years_exp": null,
-          "status": null,
-          "injury_status": null,
-          "search_rank": null
-        },
-        {
-          "player_id": "GB",
-          "espn_id": null,
-          "name": "Green Bay Packers",
-          "position": "DEF",
-          "team": "GB",
           "birth_date": null,
           "college": null,
           "height": null,
@@ -8074,6 +8074,50 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Jan 1, 2027 • 3:33 PM PT",
+      "transaction_id": "1444870303120379904",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "PattyMahomiee"
+      ],
+      "added": [
+        {
+          "name": "Brevyn Spann-Ford",
+          "position": "TE",
+          "team": "DAL"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Jan 1, 2027 • 3:33 PM PT",
+      "transaction_id": "1444870291850297344",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "PattyMahomiee"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Green Bay Packers",
+          "position": "DEF",
+          "team": "GB"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 17,
@@ -37875,7 +37919,8 @@ window.__STATIC_DATA__ = {
     "Jordan Watkins": "12634",
     "Justin Tucker": "1264",
     "Cade Klubnik": "13303",
-    "Spencer Rattler": "11562"
+    "Spencer Rattler": "11562",
+    "Brevyn Spann-Ford": "11593"
   },
   "player_values": {},
   "years": [
