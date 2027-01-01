@@ -5366,6 +5366,21 @@ window.__STATIC_DATA__ = {
       "roster_id": 6,
       "players": [
         {
+          "player_id": "11562",
+          "espn_id": null,
+          "name": "Spencer Rattler",
+          "position": "QB",
+          "team": "NO",
+          "birth_date": "2000-09-28",
+          "college": "South Carolina",
+          "height": "72",
+          "weight": "211",
+          "years_exp": 2,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 686
+        },
+        {
           "player_id": "11638",
           "espn_id": null,
           "name": "Ricky Pearsall",
@@ -5619,21 +5634,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 615
-        },
-        {
-          "player_id": "3321",
-          "espn_id": 3116406,
-          "name": "Tyreek Hill",
-          "position": "WR",
-          "team": null,
-          "birth_date": "1994-03-01",
-          "college": "West Alabama",
-          "height": "70",
-          "weight": "191",
-          "years_exp": 10,
-          "status": "Active",
-          "injury_status": "Sus",
-          "search_rank": 145
         },
         {
           "player_id": "4881",
@@ -8074,6 +8074,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 31, 2026 • 10:29 PM PT",
+      "transaction_id": "1444612545901002752",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "natepark99"
+      ],
+      "added": [
+        {
+          "name": "Spencer Rattler",
+          "position": "QB",
+          "team": "NO"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Tyreek Hill",
+          "position": "WR",
+          "team": null
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 17,
@@ -37846,7 +37874,8 @@ window.__STATIC_DATA__ = {
     "Demarcus Robinson": "3286",
     "Jordan Watkins": "12634",
     "Justin Tucker": "1264",
-    "Cade Klubnik": "13303"
+    "Cade Klubnik": "13303",
+    "Spencer Rattler": "11562"
   },
   "player_values": {},
   "years": [
