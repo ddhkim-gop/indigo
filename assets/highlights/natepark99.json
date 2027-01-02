@@ -1,6 +1,6 @@
 {
   "team": "natepark99",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -183,27 +183,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/35587e89-49a2-424d-b231-a42a8fb8054c/35587e89-49a2-424d-b231-a42a8fb8054c.jpg",
       "published": "2026-12-27T00:35:02Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/35587e89-49a2-424d-b231-a42a8fb8054c/35587e89-49a2-424d-b231-a42a8fb8054c.mp4"
-    },
-    {
-      "url": "https://x.com/packers/status/2136540003215855893",
-      "player": "Matthew Golden",
-      "meta": "WR \u00b7 GB",
-      "date": "2026-12-25",
-      "author": "packers",
-      "text": "MATTHEW GOLDEN.\n\n#ProBowlVote | Jordan Love\n\n\ud83d\udcfa: Netflix",
-      "verified": true,
-      "faves": 1837,
-      "secs": 11,
-      "game_id": "401873141",
-      "game_time": "Q2 5:00",
-      "play_key": "401873141:4018731411751",
-      "played_at": "2026-12-25T19:08:38Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2136539824425197568/img/-1x7PEwvGCF_FJH9.jpg",
-      "published": "2026-12-25T19:10:06Z",
-      "video": "https://video.twimg.com/amplify_video/2136539824425197568/vid/avc1/1920x1080/Pa0oeTYY68UgUJcW.mp4",
-      "author_name": "Green Bay Packers",
-      "avatar": "https://pbs.twimg.com/profile_images/2132537994246508544/NjWElK-U_normal.jpg",
-      "author_verified": true
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50892572/jakobi-lane-makes-sensational-one-handed-snag",

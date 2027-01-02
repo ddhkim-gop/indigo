@@ -1,6 +1,6 @@
 {
   "team": "willie425",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -162,44 +162,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/3f36778871994e48aa700acb4000484a1161/3f36778871994e48aa700acb4000484a1161.jpg",
       "published": "2026-12-26T00:11:26Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/3f367788-7199-4e48-aa70-0acb4000484a/3f367788-7199-4e48-aa70-0acb4000484a.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50879212/caleb-williams-finds-rome-odunze-td-bears-strike-first",
-      "player": "Rome Odunze & Caleb Williams",
-      "meta": "QB \u00b7 CHI",
-      "date": "2026-12-25",
-      "author": "ESPN",
-      "text": "Caleb Williams finds Rome Odunze for a TD as Bears strike first",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873141",
-      "game_id": "401873141",
-      "game_time": "Q1 3:27",
-      "play_key": "401873141:401873141798",
-      "played_at": "2026-12-25T18:28:06Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/91c7806f701247f9bfe750e933270309866/91c7806f701247f9bfe750e933270309866.jpg",
-      "published": "2026-12-25T18:41:15Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/91c7806f-7012-47f9-bfe7-50e933270309/91c7806f-7012-47f9-bfe7-50e933270309.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50876332/tank-bigsby-marches-eagles-rushing-td",
-      "player": "Tank Bigsby",
-      "meta": "RB \u00b7 PHI",
-      "date": "2026-12-25",
-      "author": "ESPN",
-      "text": "Tank Bigsby marches in for an Eagles rushing TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873140",
-      "game_id": "401873140",
-      "game_time": "Q2 8:36",
-      "play_key": "401873140:4018731401270",
-      "played_at": "2026-12-25T02:03:03Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/f03b334f8dcb4311a6965bd27b142f531419/f03b334f8dcb4311a6965bd27b142f531419.jpg",
-      "published": "2026-12-25T02:11:16Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/f03b334f-8dcb-4311-a696-5bd27b142f53/f03b334f-8dcb-4311-a696-5bd27b142f53.mp4"
     }
   ]
 }

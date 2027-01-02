@@ -1,6 +1,6 @@
 {
   "team": "jamescho0829",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -164,27 +164,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/3f36778871994e48aa700acb4000484a1161/3f36778871994e48aa700acb4000484a1161.jpg",
       "published": "2026-12-26T00:11:26Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/3f367788-7199-4e48-aa70-0acb4000484a/3f367788-7199-4e48-aa70-0acb4000484a.mp4"
-    },
-    {
-      "url": "https://x.com/packers/status/2136532421927473323",
-      "player": "Christian Watson",
-      "meta": "WR \u00b7 GB",
-      "date": "2026-12-25",
-      "author": "packers",
-      "text": "What a play!!\n\n#ProBowlVote | Jordan Love | Christian Watson\n\n\ud83d\udcfa: Netflix",
-      "verified": true,
-      "faves": 839,
-      "secs": 10,
-      "game_id": "401873141",
-      "game_time": "Q1 0:34",
-      "play_key": "401873141:4018731411024",
-      "played_at": "2026-12-25T18:39:19Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2136532306219171840/img/85w2xq8lJ2d74xPi.jpg",
-      "published": "2026-12-25T18:39:58Z",
-      "video": "https://video.twimg.com/amplify_video/2136532306219171840/vid/avc1/1920x1080/HRShiVDB_jwr_P9i.mp4",
-      "author_name": "Green Bay Packers",
-      "avatar": "https://pbs.twimg.com/profile_images/2132537994246508544/NjWElK-U_normal.jpg",
-      "author_verified": true
     },
     {
       "url": "https://x.com/NFLonFOX/status/2137342709350518804",
